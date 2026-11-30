@@ -1,0 +1,19 @@
+{
+  "label": "King 2019 S7_testis (DDT F3)",
+  "n_dmrs_input": 178,
+  "n_dmrs_canonical": 178,
+  "dmr_length_median": 300.0,
+  "dmr_cpg_per_100bp_median": 1.0,
+  "cpg_density_bin_edges": [
+    0.5,
+    1.0,
+    1.2239316239316242,
+    1.8294117647058823
+  ],
+  "n_perm": 1000,
+  "H2_dmrs_topped_up": 0,
+  "n_dmrs_covered": 33,
+  "pct_dmrs_covered": 18.54,
+  "gd18_cpgs": 6432536,
+  "H1_dmrs_topped_up": 0
+}

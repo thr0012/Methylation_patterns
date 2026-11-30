@@ -1,0 +1,19 @@
+{
+  "label": "Skinner 2018 F2 (DDT vs control)",
+  "n_dmrs_input": 4886,
+  "n_dmrs_canonical": 4884,
+  "dmr_length_median": 1100.0,
+  "dmr_cpg_per_100bp_median": 0.7158385093167702,
+  "cpg_density_bin_edges": [
+    0.2857142857142857,
+    0.5714285714285714,
+    0.875,
+    1.25
+  ],
+  "n_perm": 1000,
+  "H2_dmrs_topped_up": 0,
+  "n_dmrs_covered": 1197,
+  "pct_dmrs_covered": 24.51,
+  "gd18_cpgs": 6432536,
+  "H1_dmrs_topped_up": 1
+}

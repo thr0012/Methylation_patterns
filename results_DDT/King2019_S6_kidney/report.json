@@ -1,0 +1,19 @@
+{
+  "label": "King 2019 S6_kidney (DDT F3)",
+  "n_dmrs_input": 154,
+  "n_dmrs_canonical": 154,
+  "dmr_length_median": 400.0,
+  "dmr_cpg_per_100bp_median": 0.8660714285714286,
+  "cpg_density_bin_edges": [
+    0.3938461538461539,
+    0.6666666666666666,
+    1.0,
+    1.3658536585365857
+  ],
+  "n_perm": 1000,
+  "H2_dmrs_topped_up": 0,
+  "n_dmrs_covered": 23,
+  "pct_dmrs_covered": 14.94,
+  "gd18_cpgs": 6432536,
+  "H1_dmrs_topped_up": 0
+}

@@ -1,0 +1,19 @@
+{
+  "label": "King 2019 S9_multiple (DDT F3)",
+  "n_dmrs_input": 416,
+  "n_dmrs_canonical": 416,
+  "dmr_length_median": 500.0,
+  "dmr_cpg_per_100bp_median": 1.0,
+  "cpg_density_bin_edges": [
+    0.5,
+    1.0,
+    1.25,
+    1.7692307692307692
+  ],
+  "n_perm": 1000,
+  "H2_dmrs_topped_up": 0,
+  "n_dmrs_covered": 95,
+  "pct_dmrs_covered": 22.84,
+  "gd18_cpgs": 6432536,
+  "H1_dmrs_topped_up": 0
+}

@@ -1,0 +1,19 @@
+{
+  "label": "Thorson S4_testis, testable-fraction matched",
+  "n_dmrs_input": 693,
+  "n_dmrs_canonical": 693,
+  "n_dmrs_tested": 500,
+  "dmr_length_median": 1000.0,
+  "dmr_cpg_per_100bp_median": 0.9,
+  "cpg_density_bin_edges": [
+    0.5,
+    0.75,
+    1.1,
+    1.6
+  ],
+  "n_perm": 1000,
+  "testable_universe": "results_medip_thorson/testable_windows.bed.gz",
+  "coverage_matched": false,
+  "coverage_bin_edges": null,
+  "H2_dmrs_topped_up": 0
+}

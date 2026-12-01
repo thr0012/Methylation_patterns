@@ -1,0 +1,23 @@
+{
+  "label": "Nilsson2020_S4_obesity",
+  "n_dmrs_input": 180,
+  "n_dmrs_canonical": 180,
+  "n_dmrs_tested": 180,
+  "dmr_length_median": 1000.0,
+  "dmr_cpg_per_100bp_median": 1.15,
+  "cpg_density_bin_edges": [
+    0.6,
+    0.9800000000000004,
+    1.4,
+    1.8
+  ],
+  "n_perm": 1000,
+  "testable_universe": null,
+  "coverage_matched": false,
+  "coverage_bin_edges": null,
+  "H2_dmrs_topped_up": 0,
+  "n_dmrs_covered": 74,
+  "pct_dmrs_covered": 41.11,
+  "gd18_cpgs": 6432536,
+  "H1_dmrs_topped_up": 0
+}

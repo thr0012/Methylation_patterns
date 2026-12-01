@@ -1,0 +1,24 @@
+{
+  "label": "Nilsson2020_S5_multiple, testable-fraction + coverage matched",
+  "n_dmrs_input": 404,
+  "n_dmrs_canonical": 404,
+  "n_dmrs_tested": 177,
+  "dmr_length_median": 1000.0,
+  "dmr_cpg_per_100bp_median": 1.4,
+  "cpg_density_bin_edges": [
+    0.8,
+    1.2,
+    1.6600000000000004,
+    2.3800000000000012
+  ],
+  "n_perm": 1000,
+  "testable_universe": "results_medip_mxc/testable_windows.bed.gz",
+  "coverage_matched": true,
+  "coverage_bin_edges": [
+    11.7,
+    13.260000000003492,
+    16.33000000000466,
+    21.93999999999069
+  ],
+  "H2_dmrs_topped_up": 6
+}

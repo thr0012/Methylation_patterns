@@ -1,0 +1,11 @@
+table	n_dmrs	n_counted	given_pct_exact	given_pct_within1	given_r	plus1_pct_exact	plus1_pct_within1	plus1_r	minus1_pct_exact	minus1_pct_within1	minus1_r	verdict
+Beck2022_Dioxin_F3_DMRs.tsv	17864	17864	98.71	100.0	1.0	95.99	100.0	1.0	98.67	100.0	1.0	rn6
+Beck2022_Permethrin_F3_DMRs.tsv	8093	8093	98.53	100.0	1.0	96.05	100.0	1.0	98.67	100.0	1.0	rn6
+BenMaamar2021_Dioxin_F3_prostate_DMRs.tsv	177	177	97.74	100.0	1.0	96.05	100.0	0.9999	100.0	100.0	1.0	rn6
+BenMaamar2021_Dioxin_F3_kidney_DMRs.tsv	130	130	98.46	100.0	0.9999	94.62	100.0	0.9998	99.23	100.0	1.0	rn6
+BenMaamar2021_Dioxin_F3_obesity_DMRs.tsv	165	165	98.79	100.0	0.9999	95.76	100.0	0.9997	98.79	100.0	0.9999	rn6
+BenMaamar2021_Dioxin_F3_testis_DMRs.tsv	123	123	98.37	100.0	0.9999	96.75	100.0	0.9997	98.37	100.0	0.9999	rn6
+Thorson2020_Permethrin_F3_prostate_DMRs.tsv	218	218	99.08	100.0	1.0	95.87	100.0	0.9998	99.08	100.0	1.0	rn6
+Thorson2020_Permethrin_F3_kidney_DMRs.tsv	463	463	99.14	100.0	1.0	95.68	100.0	1.0	98.7	100.0	1.0	rn6
+Thorson2020_Permethrin_F3_testis_DMRs.tsv	163	163	98.77	100.0	1.0	95.09	100.0	0.9998	99.39	100.0	1.0	rn6
+Thorson2020_Permethrin_F3_multiple_DMRs.tsv	2100	2100	99.19	100.0	1.0	97.0	100.0	1.0	98.95	100.0	1.0	rn6

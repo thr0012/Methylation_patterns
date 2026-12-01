@@ -1,0 +1,25 @@
+TABLE: data/Dioxin/Within_Dioxin/BenMaamar2021_Dioxin_F3_prostate_DMRs.tsv
+
+First 6 rows as read:
+              0     1         2         3       4              5         6           7        8            9               10             11
+0           name   chr     start      stop  length  n_sig_windows     min_p     max_lfc  cpg_num  cpg_density            gene  gene_category
+1   DMR1:5833001  chr1   5833001   5834000    1000              1  9.82e-05  -1.3343037        6          0.6             NaN            NaN
+2   DMR1:8265001  chr1   8265001   8266000    1000              1  4.53e-05   0.5657778       25          2.5             NaN            NaN
+3  DMR1:17920001  chr1  17920001  17921000    1000              1  7.67e-05  -1.6592805       14          1.4           Ptprk      Signaling
+4  DMR1:47211001  chr1  47211001  47212000    1000              1  9.26e-05   0.8313245       16          1.6  Tmem181;Dynlt1    Development
+5  DMR1:96409001  chr1  96409001  96410000    1000              1  8.82e-05   0.6387662       18          1.8             NaN            NaN
+
+Header found on row 0. Columns: ['name', 'chr', 'start', 'stop', 'length', 'n_sig_windows', 'min_p', 'max_lfc', 'cpg_num', 'cpg_density', 'gene', 'gene_category']
+Using: chr = 'chr', start = 'start', end = 'stop'
+
+DMRs with valid coordinates: 177 (rows after header: 177)
+Chromosomes: {'chr1': 17, 'chr2': 16, 'chr6': 16, 'chr10': 14, 'chr3': 12, 'chr8': 12, 'chr4': 10, 'chr7': 10, 'chr19': 10, 'chr17': 9, 'chr14': 7, 'chr5': 6, 'chr9': 6, 'chr20': 6, 'chr12': 5, 'chr16': 5, 'chr11': 4, 'chr13': 4, 'chr15': 4, 'chr18': 4}
+Length (bp): {'min': 1000.0, '25%': 1000.0, '50%': 1000.0, '75%': 1000.0, 'max': 7000.0}
+CpG density ('cpg_density'): {'min': 0.2, '50%': 1.3, 'max': 5.2}
+
+Chromosomes not in rn6: none
+DMRs ending past the chromosome end: 0
+
+Most common start mod 1000: {1: 177}
+Most common end   mod 1000: {0: 177}
+=> 1-BASED coordinates (MEDIPS windows). Default of dmr_escape.py is correct.

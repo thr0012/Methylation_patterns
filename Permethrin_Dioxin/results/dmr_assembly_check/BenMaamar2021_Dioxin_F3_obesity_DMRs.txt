@@ -1,0 +1,9 @@
+TABLE: /home/aubnxn001/finalcoll/data/Dioxin/Within_Dioxin/BenMaamar2021_Dioxin_F3_obesity_DMRs.tsv
+FASTA: /home/aubnxn001/finalcoll/ref/genome/rn6.fa.gz
+165 DMRs on 21 chromosomes; reading those chromosomes from /home/aubnxn001/finalcoll/ref/genome/rn6.fa.gz ...
+missing chromosomes in FASTA: none
+as given (1-based start)   exact match  98.8%   within 1 CpG 100.0%   r = 1.000
+shifted +1                 exact match  95.8%   within 1 CpG 100.0%   r = 1.000
+shifted -1                 exact match  98.8%   within 1 CpG 100.0%   r = 1.000
+
+=> Coordinates are on rn6. Use the table as is.

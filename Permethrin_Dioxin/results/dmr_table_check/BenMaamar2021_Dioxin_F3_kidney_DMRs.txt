@@ -1,0 +1,25 @@
+TABLE: data/Dioxin/Within_Dioxin/BenMaamar2021_Dioxin_F3_kidney_DMRs.tsv
+
+First 6 rows as read:
+               0     1          2          3       4              5         6           7        8            9               10             11
+0            name   chr      start       stop  length  n_sig_windows     min_p     max_lfc  cpg_num  cpg_density            gene  gene_category
+1   DMR1:26609001  chr1   26609001   26610000    1000              1   9.1e-05  -1.0668694        7          0.7             NaN            NaN
+2   DMR1:84044001  chr1   84044001   84045000    1000              1  9.15e-06   0.8979562       40          4.0     Itpkc;Coq8b      Signaling
+3  DMR1:124314001  chr1  124314001  124315000    1000              1  5.35e-05   0.9251134       17          1.7  AABR07004090.1            NaN
+4  DMR1:125588001  chr1  125588001  125590000    2000              1     5e-05   0.7041551       15         0.75        Fam189a1        Unknown
+5  DMR1:126250001  chr1  126250001  126251000    1000              1  6.44e-05    0.590199       19          1.9             NaN            NaN
+
+Header found on row 0. Columns: ['name', 'chr', 'start', 'stop', 'length', 'n_sig_windows', 'min_p', 'max_lfc', 'cpg_num', 'cpg_density', 'gene', 'gene_category']
+Using: chr = 'chr', start = 'start', end = 'stop'
+
+DMRs with valid coordinates: 130 (rows after header: 130)
+Chromosomes: {'chr1': 12, 'chr2': 11, 'chr5': 11, 'chr10': 9, 'chr16': 9, 'chr6': 8, 'chr13': 8, 'chr3': 7, 'chr4': 7, 'chr8': 7, 'chr20': 7, 'chr18': 6, 'chr17': 5, 'chr12': 4, 'chr14': 4, 'chr7': 3, 'chr11': 3, 'chr15': 3, 'chr19': 3, 'chr9': 2, 'chrX': 1}
+Length (bp): {'min': 1000.0, '25%': 1000.0, '50%': 1000.0, '75%': 1000.0, 'max': 4000.0}
+CpG density ('cpg_density'): {'min': 0.3, '50%': 1.2, 'max': 4.0}
+
+Chromosomes not in rn6: none
+DMRs ending past the chromosome end: 0
+
+Most common start mod 1000: {1: 130}
+Most common end   mod 1000: {0: 130}
+=> 1-BASED coordinates (MEDIPS windows). Default of dmr_escape.py is correct.

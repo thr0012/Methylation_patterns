@@ -1,0 +1,20 @@
+set	level	name	chr	start	end	cpg_num	cpg_per_100bp	min_p	max_lfc	gene	gene_category	types_50	types_10
+Dioxin_testis	partial (10-50%)	DMR4:12361001	chr4	12361001	12362000	4	0.4	1.13e-06	-1.0817062	AABR07059258.1		-	TRF,Simple_repeat
+Dioxin_testis	partial (10-50%)	DMR4:53769001	chr4	53769001	53770000	9	0.9	9.25e-06	-0.8408241			-	TRF,Low_complexity
+Dioxin_testis	partial (10-50%)	DMR4:170526001	chr4	170526001	170527000	5	0.5	9.25e-06	-0.8117603	Atf7ip		-	Simple_repeat
+Dioxin_testis	partial (10-50%)	DMR2:47949001	chr2	47949001	47950000	10	1.0	1.27e-05	-0.8959558			-	TRF
+Dioxin_testis	partial (10-50%)	DMR10:63500001	chr10	63500001	63501000	14	1.4	1.39e-05	0.5676834	Trarg1;Bhlha9	Transcription	-	TRF,Low_complexity
+Dioxin_testis	partial (10-50%)	DMR13:28132001	chr13	28132001	28133000	7	0.7	1.9e-05	-1.0265831			-	TRF,Simple_repeat
+Dioxin_testis	partial (10-50%)	DMR10:48805001	chr10	48805001	48806000	5	0.5	2.5e-05	-0.7099008	Pigl	Metabolism	-	TRF,Simple_repeat
+Dioxin_testis	partial (10-50%)	DMR7:60473001	chr7	60473001	60474000	11	1.1	2.51e-05	0.6787079			-	TRF
+Dioxin_testis	partial (10-50%)	DMR19:48134001	chr19	48134001	48135000	9	0.9	3.26e-05	-0.7417181			-	TRF,Simple_repeat
+Dioxin_testis	partial (10-50%)	DMR9:40429001	chr9	40429001	40430000	2	0.2	5.14e-05	0.7770004			-	TRF
+Dioxin_testis	partial (10-50%)	DMR15:52681001	chr15	52681001	52683000	10	0.5	5.46e-05	-0.8166652			-	TRF
+Dioxin_testis	partial (10-50%)	DMR9:90659001	chr9	90659001	90660000	1	0.1	5.64e-05	-0.8205154	AABR07068203.1		-	Simple_repeat
+Dioxin_testis	partial (10-50%)	DMR5:21340001	chr5	21340001	21341000	9	0.9	5.79e-05	-0.6478108	Ca8		-	TRF
+Dioxin_testis	partial (10-50%)	DMR1:231009001	chr1	231009001	231010000	2	0.2	6.18e-05	-1.1544129			-	TRF,Simple_repeat
+Dioxin_testis	partial (10-50%)	DMR11:71105001	chr11	71105001	71106000	4	0.4	6.44e-05	0.6624201	Iqcg;Lrch3	Unknown	-	Simple_repeat
+Dioxin_testis	partial (10-50%)	DMR9:73059001	chr9	73059001	73061000	18	0.9	6.78e-05	0.8503539			-	TRF
+Dioxin_testis	partial (10-50%)	DMR7:140114001	chr7	140114001	140115000	15	1.5	8.9e-05	-0.8008501	Olr1111		-	TRF,Simple_repeat
+Dioxin_testis	partial (10-50%)	DMR2:41213001	chr2	41213001	41214000	11	1.1	9.22e-05	-0.5606677	Pde4d	Metabolism	-	Simple_repeat
+Dioxin_testis	partial (10-50%)	DMR14:10145001	chr14	10145001	10146000	16	1.6	9.55e-05	-0.6799463			-	TRF,Simple_repeat

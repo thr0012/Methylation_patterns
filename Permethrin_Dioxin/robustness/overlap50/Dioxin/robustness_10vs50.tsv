@@ -1,0 +1,41 @@
+set	label	feature	n_dmrs	obs_10	null_10	fold_10	p_10	n_hit_10	obs_50	null_50	fold_50	p_50	n_hit_50
+Dioxin_between	Beck 2022 dioxin F3 vs control (p<1e-6)	Artifact-prone (union)	17864	0.2541	0.1429	1.778	0.001998	4539	0.01786	0.009421	1.896	0.001998	319
+Dioxin_between	Beck 2022 dioxin F3 vs control (p<1e-6)	Tandem repeat (TRF)	17864	0.2015	0.1027	1.961	0.001998	3600	0.01623	0.007959	2.04	0.001998	290
+Dioxin_between	Beck 2022 dioxin F3 vs control (p<1e-6)	Simple repeat	17864	0.1162	0.05573	2.084	0.001998	2076	0.002743	0.0007381	3.716	0.001998	49
+Dioxin_between	Beck 2022 dioxin F3 vs control (p<1e-6)	Low complexity	17864	0.02133	0.004863	4.386	0.001998	381	0.0007277	5.542e-05	13.13	0.001998	13
+Dioxin_between	Beck 2022 dioxin F3 vs control (p<1e-6)	Satellite	17864	0.003751	0.00559	0.671	0.001998	67	0.001232	0.002505	0.4916	0.001998	22
+Dioxin_between	Beck 2022 dioxin F3 vs control (p<1e-6)	ERVK	17864	0.09567	0.09749	0.9813	0.3856	1709	0.01775	0.02047	0.8669	0.01399	317
+Dioxin_between	Beck 2022 dioxin F3 vs control (p<1e-6)	LINE	17864	0.2514	0.257	0.9784	0.06793	4491	0.1027	0.08445	1.216	0.001998	1835
+Dioxin_between	Beck 2022 dioxin F3 vs control (p<1e-6)	CpG island	17864	0.01657	0.04717	0.3512	0.001998	296	0.001455	0.006338	0.2297	0.001998	26
+Dioxin_prostate	Ben Maamar 2021 dioxin F3 prostate vs none (p<1e-4)	Artifact-prone (union)	177	0.1638	0.1448	1.131	0.5514	29	0.0339	0.01268	2.674	0.05195	6
+Dioxin_prostate	Ben Maamar 2021 dioxin F3 prostate vs none (p<1e-4)	Tandem repeat (TRF)	177	0.1299	0.104	1.25	0.3457	23	0.01695	0.01066	1.59	0.5974	3
+Dioxin_prostate	Ben Maamar 2021 dioxin F3 prostate vs none (p<1e-4)	Simple repeat	177	0.05085	0.06865	0.7407	0.4655	9	0.00565	0.001412	4	0.4276	1
+Dioxin_prostate	Ben Maamar 2021 dioxin F3 prostate vs none (p<1e-4)	Low complexity	177	0.0113	0.007401	1.527	0.7453	2	0	9.04e-05	0	1	0
+Dioxin_prostate	Ben Maamar 2021 dioxin F3 prostate vs none (p<1e-4)	Satellite	177	0.02825	0.004508	6.266	0.003996	5	0.01695	0.002277	7.444	0.01598	3
+Dioxin_prostate	Ben Maamar 2021 dioxin F3 prostate vs none (p<1e-4)	ERVK	177	0.1073	0.08119	1.322	0.2637	19	0.0565	0.02495	2.264	0.03596	10
+Dioxin_prostate	Ben Maamar 2021 dioxin F3 prostate vs none (p<1e-4)	LINE	177	0.3107	0.2496	1.245	0.06793	55	0.1582	0.1082	1.462	0.04995	28
+Dioxin_prostate	Ben Maamar 2021 dioxin F3 prostate vs none (p<1e-4)	CpG island	177	0.00565	0.03288	0.1718	0.02797	1	0	0.008107	0	0.4436	0
+Dioxin_kidney	Ben Maamar 2021 dioxin F3 kidney vs none (p<1e-4)	Artifact-prone (union)	130	0.1385	0.1454	0.9524	0.963	18	0	0.01274	0	0.3976	0
+Dioxin_kidney	Ben Maamar 2021 dioxin F3 kidney vs none (p<1e-4)	Tandem repeat (TRF)	130	0.09231	0.1059	0.8715	0.7532	12	0	0.01076	0	0.5015	0
+Dioxin_kidney	Ben Maamar 2021 dioxin F3 kidney vs none (p<1e-4)	Simple repeat	130	0.06154	0.07026	0.8758	0.8691	8	0	0.001615	0	1	0
+Dioxin_kidney	Ben Maamar 2021 dioxin F3 kidney vs none (p<1e-4)	Low complexity	130	0.01538	0.007492	2.053	0.4975	2	0	0.0001308	0	1	0
+Dioxin_kidney	Ben Maamar 2021 dioxin F3 kidney vs none (p<1e-4)	Satellite	130	0	0.004638	0	1	0	0	0.0021	0	1	0
+Dioxin_kidney	Ben Maamar 2021 dioxin F3 kidney vs none (p<1e-4)	ERVK	130	0.1077	0.08243	1.306	0.3696	14	0.03846	0.02542	1.513	0.4336	5
+Dioxin_kidney	Ben Maamar 2021 dioxin F3 kidney vs none (p<1e-4)	LINE	130	0.2538	0.27	0.9402	0.7632	33	0.1154	0.119	0.9693	1	15
+Dioxin_kidney	Ben Maamar 2021 dioxin F3 kidney vs none (p<1e-4)	CpG island	130	0	0.01888	0	0.1558	0	0	0.005015	0	1	0
+Dioxin_obesity	Ben Maamar 2021 dioxin F3 obesity vs none (p<1e-4)	Artifact-prone (union)	165	0.2242	0.1447	1.55	0.007992	37	0.02424	0.01249	1.941	0.3257	4
+Dioxin_obesity	Ben Maamar 2021 dioxin F3 obesity vs none (p<1e-4)	Tandem repeat (TRF)	165	0.1818	0.105	1.731	0.003996	30	0.01818	0.01046	1.738	0.5355	3
+Dioxin_obesity	Ben Maamar 2021 dioxin F3 obesity vs none (p<1e-4)	Simple repeat	165	0.1576	0.06979	2.258	0.001998	26	0.006061	0.001594	3.802	0.4575	1
+Dioxin_obesity	Ben Maamar 2021 dioxin F3 obesity vs none (p<1e-4)	Low complexity	165	0.006061	0.007491	0.8091	1	1	0	8.485e-05	0	1	0
+Dioxin_obesity	Ben Maamar 2021 dioxin F3 obesity vs none (p<1e-4)	Satellite	165	0	0.004539	0	0.9131	0	0	0.002352	0	1	0
+Dioxin_obesity	Ben Maamar 2021 dioxin F3 obesity vs none (p<1e-4)	ERVK	165	0.06667	0.08318	0.8015	0.5415	11	0.02424	0.02535	0.9565	1	4
+Dioxin_obesity	Ben Maamar 2021 dioxin F3 obesity vs none (p<1e-4)	LINE	165	0.2909	0.2629	1.107	0.4476	48	0.103	0.1148	0.8976	0.7453	17
+Dioxin_obesity	Ben Maamar 2021 dioxin F3 obesity vs none (p<1e-4)	CpG island	165	0	0.01638	0	0.1339	0	0	0.004533	0	0.9191	0
+Dioxin_testis	Ben Maamar 2021 dioxin F3 testis vs none (p<1e-4)	Artifact-prone (union)	123	0.1545	0.1392	1.109	0.7253	19	0	0.01202	0	0.4476	0
+Dioxin_testis	Ben Maamar 2021 dioxin F3 testis vs none (p<1e-4)	Tandem repeat (TRF)	123	0.122	0.09938	1.227	0.4975	15	0	0.009943	0	0.5634	0
+Dioxin_testis	Ben Maamar 2021 dioxin F3 testis vs none (p<1e-4)	Simple repeat	123	0.08943	0.06784	1.318	0.4356	11	0	0.001415	0	1	0
+Dioxin_testis	Ben Maamar 2021 dioxin F3 testis vs none (p<1e-4)	Low complexity	123	0.01626	0.006715	2.421	0.4056	2	0	9.756e-05	0	1	0
+Dioxin_testis	Ben Maamar 2021 dioxin F3 testis vs none (p<1e-4)	Satellite	123	0	0.004146	0	1	0	0	0.002236	0	1	0
+Dioxin_testis	Ben Maamar 2021 dioxin F3 testis vs none (p<1e-4)	ERVK	123	0.07317	0.08329	0.8785	0.8611	9	0.00813	0.02489	0.3266	0.3696	1
+Dioxin_testis	Ben Maamar 2021 dioxin F3 testis vs none (p<1e-4)	LINE	123	0.439	0.3054	1.438	0.005994	54	0.1951	0.1428	1.367	0.1299	24
+Dioxin_testis	Ben Maamar 2021 dioxin F3 testis vs none (p<1e-4)	CpG island	123	0	0.01459	0	0.3157	0	0	0.004325	0	1	0

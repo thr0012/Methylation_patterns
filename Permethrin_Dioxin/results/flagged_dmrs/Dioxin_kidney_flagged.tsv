@@ -1,0 +1,19 @@
+set	level	name	chr	start	end	cpg_num	cpg_per_100bp	min_p	max_lfc	gene	gene_category	types_50	types_10
+Dioxin_kidney	partial (10-50%)	DMR12:15432001	chr12	15432001	15433000	11	1.1	1.86e-07	0.6253055			-	TRF,Simple_repeat
+Dioxin_kidney	partial (10-50%)	DMR3:28555001	chr3	28555001	28556000	8	0.8	2.12e-06	-1.2090725	Kynu	Metabolism	-	Simple_repeat
+Dioxin_kidney	partial (10-50%)	DMR1:84044001	chr1	84044001	84045000	40	4.0	9.15e-06	0.8979562	Itpkc;Coq8b	Signaling	-	Low_complexity
+Dioxin_kidney	partial (10-50%)	DMR20:17218001	chr20	17218001	17219000	11	1.1	2.96e-05	0.6009305	AABR07044685.1		-	TRF,Simple_repeat
+Dioxin_kidney	partial (10-50%)	DMR10:4705001	chr10	4705001	4706000	21	2.1	3.08e-05	0.527484			-	-
+Dioxin_kidney	partial (10-50%)	DMR1:170619001	chr1	170619001	170620000	16	1.6	3.42e-05	0.4007726	Dchs1	Signaling	-	Simple_repeat
+Dioxin_kidney	partial (10-50%)	DMR13:69459001	chr13	69459001	69460000	9	0.9	4.37e-05	0.533714			-	-
+Dioxin_kidney	partial (10-50%)	DMR1:125588001	chr1	125588001	125590000	15	0.75	5e-05	0.7041551	Fam189a1	Unknown	-	TRF
+Dioxin_kidney	partial (10-50%)	DMR4:106155001	chr4	106155001	106156000	3	0.3	5.56e-05	0.6315392			-	TRF,Low_complexity
+Dioxin_kidney	partial (10-50%)	DMR9:119663001	chr9	119663001	119665000	27	1.35	5.88e-05	0.5382302	Emilin2	Extracellular Matrix	-	TRF,Simple_repeat
+Dioxin_kidney	partial (10-50%)	DMR2:252212001	chr2	252212001	252213000	17	1.7	6.51e-05	-1.1673649			-	TRF
+Dioxin_kidney	partial (10-50%)	DMR10:50198001	chr10	50198001	50199000	14	1.4	7.09e-05	-0.5583542	U6		-	TRF
+Dioxin_kidney	partial (10-50%)	DMR8:79728001	chr8	79728001	79729000	3	0.3	7.92e-05	0.6960078	Rab27a	Signaling	-	TRF,Simple_repeat
+Dioxin_kidney	partial (10-50%)	DMR5:146038001	chr5	146038001	146039000	10	1.0	8.4e-05	0.613032	LOC682102		-	TRF,Simple_repeat
+Dioxin_kidney	partial (10-50%)	DMR5:159978001	chr5	159978001	159980000	22	1.1	8.51e-05	-0.7568103	Hspb7;AC120594.1	Protein Binding	-	-
+Dioxin_kidney	partial (10-50%)	DMR20:25866001	chr20	25866001	25867000	3	0.3	8.79e-05	0.4824531			-	TRF,Simple_repeat
+Dioxin_kidney	partial (10-50%)	DMR1:26609001	chr1	26609001	26610000	7	0.7	9.1e-05	-1.0668694			-	TRF
+Dioxin_kidney	partial (10-50%)	DMR15:45766001	chr15	45766001	45767000	8	0.8	9.89e-05	0.7458036	Fam124a		-	TRF

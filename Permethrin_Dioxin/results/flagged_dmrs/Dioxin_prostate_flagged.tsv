@@ -1,0 +1,30 @@
+set	level	name	chr	start	end	cpg_num	cpg_per_100bp	min_p	max_lfc	gene	gene_category	types_50	types_10
+Dioxin_prostate	core (>=50%)	DMR5:121119001	chr5	121119001	121120000	11	1.1	3.14e-06	-0.9940068			Satellite	Satellite
+Dioxin_prostate	core (>=50%)	DMR4:149940001	chr4	149940001	149941000	20	2.0	1.67e-05	0.9300867			TRF	TRF
+Dioxin_prostate	core (>=50%)	DMR9:5340001	chr9	5340001	5341000	5	0.5	4.82e-05	-1.3587308	Slc5a7	Metabolism	Simple_repeat	TRF,Simple_repeat
+Dioxin_prostate	core (>=50%)	DMR14:101988001	chr14	101988001	101995000	109	1.557	5.73e-05	1.5158745			TRF,Satellite	TRF,Satellite
+Dioxin_prostate	core (>=50%)	DMR12:35694001	chr12	35694001	35695000	10	1.0	6.37e-05	-1.1578693			Satellite	Satellite
+Dioxin_prostate	core (>=50%)	DMR15:102125001	chr15	102125001	102126000	51	5.1	9.54e-05	0.7987342			TRF	TRF
+Dioxin_prostate	partial (10-50%)	DMR1:243888001	chr1	243888001	243889000	4	0.4	7.08e-07	-1.8136139			-	TRF
+Dioxin_prostate	partial (10-50%)	DMR9:13800001	chr9	13800001	13801000	4	0.4	2.25e-06	0.9751909			-	TRF,Simple_repeat
+Dioxin_prostate	partial (10-50%)	DMR7:15788001	chr7	15788001	15789000	6	0.6	9.26e-06	-1.3898374	Zfp955a		-	Satellite
+Dioxin_prostate	partial (10-50%)	DMR20:9544001	chr20	9544001	9546000	38	1.9	1.27e-05	1.056815	Dnah8	Cytoskeleton	-	TRF,Simple_repeat
+Dioxin_prostate	partial (10-50%)	DMR19:7973001	chr19	7973001	7974000	6	0.6	1.31e-05	0.7009797			-	TRF,Low_complexity
+Dioxin_prostate	partial (10-50%)	DMR2:160711001	chr2	160711001	160714000	42	1.4	1.62e-05	1.0512108			-	TRF,Satellite
+Dioxin_prostate	partial (10-50%)	DMR8:68685001	chr8	68685001	68686000	5	0.5	2.17e-05	-1.2194578	Smad3	Transcription	-	TRF
+Dioxin_prostate	partial (10-50%)	DMR20:14226001	chr20	14226001	14227000	22	2.2	2.46e-05	0.620992			-	Low_complexity
+Dioxin_prostate	partial (10-50%)	DMR4:6030001	chr4	6030001	6031000	15	1.5	2.92e-05	0.8554368	LOC100363537		-	TRF
+Dioxin_prostate	partial (10-50%)	DMR6:56771001	chr6	56771001	56772000	3	0.3	3.07e-05	1.0823833	Vom2r49	Receptor	-	TRF,Simple_repeat
+Dioxin_prostate	partial (10-50%)	DMR19:32594001	chr19	32594001	32595000	19	1.9	3.17e-05	0.9442314			-	TRF,Simple_repeat
+Dioxin_prostate	partial (10-50%)	DMR1:183337001	chr1	183337001	183339000	15	0.75	3.38e-05	-1.2689579			-	TRF,Simple_repeat
+Dioxin_prostate	partial (10-50%)	DMR14:94812001	chr14	94812001	94813000	14	1.4	3.74e-05	-0.8141654			-	-
+Dioxin_prostate	partial (10-50%)	DMR12:34427001	chr12	34427001	34428000	9	0.9	3.89e-05	-0.8734985			-	TRF
+Dioxin_prostate	partial (10-50%)	DMR8:66991001	chr8	66991001	66992000	11	1.1	4.39e-05	-0.9417272			-	TRF
+Dioxin_prostate	partial (10-50%)	DMR3:6391001	chr3	6391001	6392000	10	1.0	4.63e-05	-1.6783955			-	TRF
+Dioxin_prostate	partial (10-50%)	DMR12:37379001	chr12	37379001	37380000	32	3.2	4.8e-05	0.6159133	Atp6v0a2	Metabolism	-	TRF,Simple_repeat
+Dioxin_prostate	partial (10-50%)	DMR6:110264001	chr6	110264001	110265000	8	0.8	5.06e-05	0.6912134	AABR07065113.2		-	TRF,Simple_repeat
+Dioxin_prostate	partial (10-50%)	DMR1:199207001	chr1	199207001	199208000	20	2.0	5.21e-05	0.6994345	Fbxl19;Orai3		-	TRF
+Dioxin_prostate	partial (10-50%)	DMR9:27859001	chr9	27859001	27860000	8	0.8	6.67e-05	-1.3023599			-	TRF
+Dioxin_prostate	partial (10-50%)	DMR7:34191001	chr7	34191001	34193000	25	1.25	6.84e-05	-1.5978135			-	-
+Dioxin_prostate	partial (10-50%)	DMR10:101376001	chr10	101376001	101377000	10	1.0	8.63e-05	-1.3637471			-	TRF,Simple_repeat
+Dioxin_prostate	partial (10-50%)	DMR19:10531001	chr19	10531001	10533000	54	2.7	9.7e-05	0.6214301	Ccdc102a		-	TRF

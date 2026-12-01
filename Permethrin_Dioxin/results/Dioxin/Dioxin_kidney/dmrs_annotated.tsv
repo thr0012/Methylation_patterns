@@ -1,0 +1,131 @@
+chr	start	end	name	cpg_per_100bp	N_frac	hit: Any repeat	hit: rmsk: LINE	hit: rmsk: SINE	hit: rmsk: LTR	hit: rmsk: DNA	hit: rmsk: Satellite	hit: rmsk: Simple_repeat	hit: rmsk: Low_complexity	hit: family: ERVK	hit: family: ERV1	hit: family: ERVL	hit: family: ERVL-MaLR	hit: family: L1	hit: Tandem repeat (TRF)	hit: CpG island	hit: Artifact-prone (union)	GD18_n_cpg	GD18_meth	sperm_meth
+chr1	26609000	26610000	DMR1:26609001	0.7	0	True	True	False	True	False	False	False	False	False	False	False	True	True	True	False	True	0		
+chr1	84044000	84045000	DMR1:84044001	4	0	True	False	False	False	False	False	False	True	False	False	False	False	False	False	False	True	25	0.003655	0.01512
+chr1	124314000	124315000	DMR1:124314001	1.7	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	16	0.0327	0.9763
+chr1	125588000	125590000	DMR1:125588001	0.75	0	True	False	False	False	False	False	False	False	False	False	False	False	False	True	False	True	0		1
+chr1	126250000	126251000	DMR1:126250001	1.9	0	True	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	0		
+chr1	132451000	132452000	DMR1:132451001	1.1	0	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	0		
+chr1	140694000	140695000	DMR1:140694001	0.8	0	True	False	False	True	False	False	False	False	True	False	False	False	False	False	False	False	0		
+chr1	170619000	170620000	DMR1:170619001	1.6	0	True	False	False	False	False	False	True	False	False	False	False	False	False	False	False	True	1	0	
+chr1	225132000	225134000	DMR1:225132001	1.8	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	31	0.05766	0.9596
+chr1	240780000	240781000	DMR1:240780001	0.4	0	True	False	False	True	False	False	False	False	False	False	False	True	False	False	False	False	1	0	
+chr1	266481000	266482000	DMR1:266481001	1.5	0	True	False	True	True	False	False	False	False	True	False	False	False	False	False	False	False	1	0.0493	0.7324
+chr1	280039000	280040000	DMR1:280039001	1	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5	0	0.5
+chr2	18655000	18656000	DMR2:18655001	1.4	0	True	False	False	True	False	False	False	False	True	False	False	False	False	False	False	False	0		
+chr2	52668000	52670000	DMR2:52668001	0.8	0	True	True	False	True	False	False	False	False	True	False	False	False	True	False	False	False	0		
+chr2	63478000	63479000	DMR2:63478001	0.5	0	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	0		
+chr2	102108000	102109000	DMR2:102108001	0.9	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3	0	1
+chr2	169344000	169345000	DMR2:169344001	3.9	0	True	False	False	True	False	False	False	False	False	True	False	False	False	False	False	False	0		
+chr2	172033000	172034000	DMR2:172033001	0.8	0	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	0		
+chr2	180603000	180604000	DMR2:180603001	0.8	0	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	0		
+chr2	214851000	214853000	DMR2:214851001	0.65	0	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	0		
+chr2	235482000	235483000	DMR2:235482001	0.9	0	True	True	True	False	False	False	False	False	False	False	False	False	True	False	False	False	1	0.05882	
+chr2	236087000	236088000	DMR2:236087001	1.6	0	True	False	False	True	False	False	False	False	False	False	False	True	False	False	False	False	7	0	
+chr2	252212000	252213000	DMR2:252212001	1.7	0	True	False	False	True	False	False	False	False	False	True	False	False	False	True	False	True	0		
+chr3	28555000	28556000	DMR3:28555001	0.8	0	True	False	False	False	False	False	True	False	False	False	False	False	False	False	False	True	0		1
+chr3	56882000	56883000	DMR3:56882001	1	0	True	False	False	False	True	False	False	False	False	False	False	False	False	False	False	False	6	0.1286	0.875
+chr3	63062000	63063000	DMR3:63062001	1	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	9	0	
+chr3	100895000	100896000	DMR3:100895001	0.7	0	True	True	False	True	False	False	False	False	False	False	False	True	True	False	False	False	0		
+chr3	110391000	110392000	DMR3:110391001	1	0	True	False	False	True	False	False	False	False	True	False	False	True	False	False	False	False	0		
+chr3	142606000	142607000	DMR3:142606001	1.2	0	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	0		
+chr3	153119000	153120000	DMR3:153119001	1	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	7	0.1429	
+chr4	7546000	7547000	DMR4:7546001	0.8	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	0		
+chr4	24067000	24068000	DMR4:24067001	1.3	0	True	False	False	True	False	False	False	False	True	False	False	False	False	False	False	False	0		
+chr4	32091000	32092000	DMR4:32091001	2	0	True	True	False	True	False	False	False	False	False	False	False	True	True	False	False	False	4	0.02632	0.2315
+chr4	46747000	46748000	DMR4:46747001	0.4	0	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	0		
+chr4	70909000	70910000	DMR4:70909001	0.7	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5	0.1486	
+chr4	106155000	106156000	DMR4:106155001	0.3	0	True	True	False	True	False	False	False	True	True	False	False	False	True	True	False	True	0		
+chr4	170225000	170226000	DMR4:170225001	1.4	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	0		1
+chr5	25329000	25330000	DMR5:25329001	1.3	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	0		
+chr5	60116000	60117000	DMR5:60116001	2.4	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	17	0.06707	0.9703
+chr5	60993000	60994000	DMR5:60993001	1.8	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	15	0.05982	0.9699
+chr5	76216000	76218000	DMR5:76216001	1.2	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	1	0.02857	
+chr5	82375000	82376000	DMR5:82375001	0.4	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	0		
+chr5	88560000	88561000	DMR5:88560001	0.7	0	True	False	False	True	False	False	False	False	False	False	True	False	False	False	False	False	4	0	
+chr5	124311000	124315000	DMR5:124311001	1.325	0	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	27	0.009259	1
+chr5	134947000	134948000	DMR5:134947001	2.1	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	11	0.0662	0.9803
+chr5	146038000	146039000	DMR5:146038001	1	0	True	False	False	False	False	False	True	False	False	False	False	False	False	True	False	True	9	0.06652	
+chr5	156789000	156790000	DMR5:156789001	1.2	0	True	False	True	True	False	False	False	False	False	False	False	True	False	False	False	False	0		
+chr5	159978000	159980000	DMR5:159978001	1.1	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	True	2	0.1	0.8302
+chr6	11021000	11022000	DMR6:11021001	2	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	9	0.0303	
+chr6	31546000	31547000	DMR6:31546001	0.5	0.001	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	0		
+chr6	36034000	36035000	DMR6:36034001	0.6	0	True	False	False	True	False	False	False	False	True	False	False	False	False	False	False	False	4	0	
+chr6	43292000	43294000	DMR6:43292001	1.55	0	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	14	0.1006	1
+chr6	66500000	66501000	DMR6:66500001	1.3	0	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	4	0	
+chr6	92517000	92518000	DMR6:92517001	1.5	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3	0	
+chr6	102160000	102161000	DMR6:102160001	0.6	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	2	0	1
+chr6	133271000	133272000	DMR6:133271001	0.8	0	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	0		
+chr7	36842000	36843000	DMR7:36842001	1.3	0	True	False	False	True	False	False	False	False	False	False	True	False	False	False	False	False	0		
+chr7	124601000	124602000	DMR7:124601001	2	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	14	0	
+chr7	125786000	125787000	DMR7:125786001	1.5	0	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	8	0	1
+chr8	22951000	22952000	DMR8:22951001	3.6	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	11	0.009664	0.834
+chr8	56618000	56619000	DMR8:56618001	1.3	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	13	0.05069	0.9493
+chr8	79728000	79729000	DMR8:79728001	0.3	0	True	False	True	False	False	False	True	False	False	False	False	False	False	True	False	True	2	0	
+chr8	113915000	113916000	DMR8:113915001	1.3	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	2	0.0646	0.9911
+chr8	115058000	115059000	DMR8:115058001	1.5	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3	0	
+chr8	121448000	121449000	DMR8:121448001	2	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	10	0	0.6667
+chr8	132993000	132994000	DMR8:132993001	0.5	0	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	0		
+chr9	18006000	18008000	DMR9:18006001	2.1	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	13	0.05443	0.4537
+chr9	119663000	119665000	DMR9:119663001	1.35	0.0815	True	True	True	False	False	False	True	False	False	False	False	False	True	True	False	True	0		
+chr10	4705000	4706000	DMR10:4705001	2.1	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	True	0		1
+chr10	29359000	29360000	DMR10:29359001	1.5	0	True	False	True	True	False	False	False	False	False	False	True	False	False	False	False	False	4	0.1659	
+chr10	45231000	45232000	DMR10:45231001	1.8	0	True	False	False	True	False	False	False	False	False	True	False	False	False	False	False	False	0		
+chr10	50198000	50199000	DMR10:50198001	1.4	0	False	False	False	False	False	False	False	False	False	False	False	False	False	True	False	True	7	0.03161	0.9789
+chr10	53948000	53949000	DMR10:53948001	0.7	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	5	0.03636	
+chr10	65525000	65526000	DMR10:65525001	0.9	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	3	0.3333	
+chr10	67383000	67386000	DMR10:67383001	1.467	0	True	False	True	True	False	False	False	False	True	False	False	False	False	False	False	False	9	0	1
+chr10	78519000	78522000	DMR10:78519001	0.8333	0	True	True	True	False	False	False	False	False	False	False	False	False	True	False	False	False	4	0	
+chr10	87975000	87976000	DMR10:87975001	0.8	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	2	0	
+chr11	1053000	1054000	DMR11:1053001	0.9	0	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	0		
+chr11	29630000	29631000	DMR11:29630001	0.8	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	0		
+chr11	34484000	34485000	DMR11:34484001	2.9	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	3	0	0.975
+chr12	11489000	11490000	DMR12:11489001	1.2	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	6	0	
+chr12	15432000	15433000	DMR12:15432001	1.1	0	True	False	False	True	False	False	True	False	False	False	False	True	False	True	False	True	2	0.07143	
+chr12	22015000	22016000	DMR12:22015001	0.9	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	0		
+chr12	51224000	51226000	DMR12:51224001	1.4	0	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	13	0	1
+chr13	51419000	51420000	DMR13:51419001	1.7	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6	0.1128	1
+chr13	51630000	51631000	DMR13:51630001	1.8	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	15	0.06947	0.9702
+chr13	65108000	65109000	DMR13:65108001	1	0	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	0		
+chr13	69459000	69460000	DMR13:69459001	0.9	0	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	True	3	0	1
+chr13	74408000	74409000	DMR13:74408001	1.9	0	True	False	False	False	True	False	False	False	False	False	False	False	False	False	False	False	3	0	
+chr13	95062000	95063000	DMR13:95062001	1.5	0	True	False	False	True	False	False	False	False	False	False	False	True	False	False	False	False	2	0	
+chr13	100390000	100391000	DMR13:100390001	1.2	0	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	0		
+chr13	107191000	107192000	DMR13:107191001	1	0	True	False	True	True	False	False	False	False	False	False	False	True	False	False	False	False	0		
+chr14	6246000	6247000	DMR14:6246001	2.5	0	True	False	False	True	False	False	False	False	True	False	False	False	False	False	False	False	0		
+chr14	18628000	18629000	DMR14:18628001	1.1	0	True	False	False	True	False	False	False	False	False	False	True	False	False	False	False	False	2	0	
+chr14	37087000	37088000	DMR14:37087001	0.6	0	True	False	True	False	True	False	False	False	False	False	False	False	False	False	False	False	5	0.07697	0.9928
+chr14	39797000	39798000	DMR14:39797001	1.3	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	7	0.04884	
+chr15	418000	419000	DMR15:418001	1.2	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6	0.01282	1
+chr15	25195000	25196000	DMR15:25195001	1.4	0	True	False	True	True	False	False	False	False	True	True	False	False	False	False	False	False	0		
+chr15	45766000	45767000	DMR15:45766001	0.8	0.128	True	False	True	False	False	False	False	False	False	False	False	False	False	True	False	True	1	1	
+chr16	187000	188000	DMR16:187001	0.6	0	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	0		
+chr16	1252000	1253000	DMR16:1252001	0.8	0	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	1	0	
+chr16	4122000	4123000	DMR16:4122001	1.1	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	10	0.3742	0.9964
+chr16	6606000	6607000	DMR16:6606001	1	0	True	False	False	True	False	False	False	False	False	False	False	True	False	False	False	False	5	0.5259	
+chr16	7384000	7386000	DMR16:7384001	1.8	0	True	False	False	True	False	False	False	False	False	False	False	True	False	False	False	False	22	0.03554	0.889
+chr16	51299000	51300000	DMR16:51299001	0.3	0	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	0		
+chr16	52005000	52006000	DMR16:52005001	1.4	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	3	0	
+chr16	72705000	72707000	DMR16:72705001	0.65	0	True	True	False	True	False	False	False	False	False	False	True	False	True	False	False	False	0		1
+chr16	81490000	81491000	DMR16:81490001	1.7	0	True	False	True	True	False	False	False	False	False	False	False	True	False	False	False	False	0		
+chr17	1014000	1015000	DMR17:1014001	0.9	0	True	False	False	True	False	False	False	False	False	False	False	True	False	False	False	False	0		
+chr17	8125000	8126000	DMR17:8125001	2.3	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	19	0.01761	0.6837
+chr17	40406000	40407000	DMR17:40406001	0.7	0	True	True	False	True	False	False	False	False	False	False	False	True	True	False	False	False	0		
+chr17	51269000	51270000	DMR17:51269001	1.8	0	True	False	False	True	False	False	False	False	True	False	False	False	False	False	False	False	0		
+chr17	52298000	52299000	DMR17:52298001	0.9	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	6	0	1
+chr18	27362000	27363000	DMR18:27362001	1	0	True	False	True	True	False	False	False	False	False	False	True	True	False	False	False	False	0		
+chr18	33319000	33320000	DMR18:33319001	0.6	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	0		
+chr18	34960000	34961000	DMR18:34960001	0.7	0	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	0		
+chr18	65204000	65205000	DMR18:65204001	2	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	14	0.06022	0.9839
+chr18	71015000	71016000	DMR18:71015001	1.6	0	True	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	12	0.03436	0.967
+chr18	78306000	78308000	DMR18:78306001	2.1	0	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	False	26	0.0141	
+chr19	19479000	19480000	DMR19:19479001	1.5	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	3	0	
+chr19	23137000	23138000	DMR19:23137001	1.6	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	4	0	
+chr19	42276000	42277000	DMR19:42276001	2.3	0	True	False	False	True	False	False	False	False	False	False	False	True	False	False	False	False	4	0.03243	0.3474
+chr20	3581000	3583000	DMR20:3581001	2.6	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	34	0.01311	0.1798
+chr20	6765000	6768000	DMR20:6765001	1.667	0	True	False	True	False	False	False	False	False	False	False	False	False	False	False	False	False	13	0.004808	0.9524
+chr20	17218000	17219000	DMR20:17218001	1.1	0	True	False	False	True	False	False	True	False	True	False	False	False	False	True	False	True	1	0	1
+chr20	18719000	18720000	DMR20:18719001	1.3	0	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	0		1
+chr20	22720000	22721000	DMR20:22720001	1.3	0	True	True	False	False	False	False	False	False	False	False	False	False	True	False	False	False	0		
+chr20	25866000	25867000	DMR20:25866001	0.3	0	True	True	True	False	False	False	True	False	False	False	False	False	True	True	False	True	0		
+chr20	31154000	31155000	DMR20:31154001	1.3	0	True	False	True	True	False	False	False	False	False	False	False	True	False	False	False	False	3	0	1
+chrX	98857000	98858000	DMRX:98857001	1.7	0	True	False	False	True	False	False	False	False	True	False	False	False	False	False	False	False	0		

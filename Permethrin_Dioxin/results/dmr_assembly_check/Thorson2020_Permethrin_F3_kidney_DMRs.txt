@@ -1,0 +1,9 @@
+TABLE: /home/aubnxn001/finalcoll/data/Permethrin/Within_Permethrin/Thorson2020_Permethrin_F3_kidney_DMRs.tsv
+FASTA: /home/aubnxn001/finalcoll/ref/genome/rn6.fa.gz
+463 DMRs on 21 chromosomes; reading those chromosomes from /home/aubnxn001/finalcoll/ref/genome/rn6.fa.gz ...
+missing chromosomes in FASTA: none
+as given (1-based start)   exact match  99.1%   within 1 CpG 100.0%   r = 1.000
+shifted +1                 exact match  95.7%   within 1 CpG 100.0%   r = 1.000
+shifted -1                 exact match  98.7%   within 1 CpG 100.0%   r = 1.000
+
+=> Coordinates are on rn6. Use the table as is.

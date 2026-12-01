@@ -1,0 +1,1565 @@
+set	level	name	chr	start	end	cpg_num	cpg_per_100bp	min_p	max_lfc	gene	gene_category	types_50	types_10
+Permethrin_between	core (>=50%)	DMR1:242676001	chr1	242676001	242680000	30	0.75	3.3e-28	0.71	Pgm5	Metabolism	TRF	TRF
+Permethrin_between	core (>=50%)	DMR2:4422001	chr2	4422001	4424000	43	2.15	1.3e-25	-0.88	RGD1560883		TRF	TRF
+Permethrin_between	core (>=50%)	DMR18:74336001	chr18	74336001	74338000	35	1.75	3e-25	0.82	Epg5		TRF	TRF
+Permethrin_between	core (>=50%)	DMR16:37748001	chr16	37748001	37779000	281	0.9065	5.1e-22	0.37	Glra3	Ion Channel	TRF	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR20:11883001	chr20	11883001	11885000	40	2.0	1.5e-20	0.5	Fam207a		TRF	TRF
+Permethrin_between	core (>=50%)	DMR20:50231001	chr20	50231001	50236000	133	2.66	2.1e-20	1.09	Prep	Protease	TRF	TRF
+Permethrin_between	core (>=50%)	DMR4:175673001	chr4	175673001	175674000	13	1.3	1.2e-18	-0.93	Pde3a	Signaling	TRF	TRF
+Permethrin_between	core (>=50%)	DMR1:80355001	chr1	80355001	80358000	31	1.033	1.6e-18	1.26	Mark4	Signaling	TRF	TRF
+Permethrin_between	core (>=50%)	DMR8:25636001	chr8	25636001	25640000	103	2.575	6.7e-17	0.62	Dpy19l1		TRF	TRF
+Permethrin_between	core (>=50%)	DMR10:17461001	chr10	17461001	17464000	25	0.8333	2e-16	0.88	Stk10		TRF	TRF
+Permethrin_between	core (>=50%)	DMR1:214609001	chr1	214609001	214616000	149	2.129	3.8e-16	0.45	Ap2a2;Muc6	Transport;Extracellular Matrix	TRF	TRF
+Permethrin_between	core (>=50%)	DMR13:101552001	chr13	101552001	101553000	4	0.4	4.1e-16	0.7	Disp1		TRF	TRF
+Permethrin_between	core (>=50%)	DMR15:108653001	chr15	108653001	108655000	4	0.2	5.7e-16	0.72	Clybl	Metabolism	TRF	TRF
+Permethrin_between	core (>=50%)	DMR2:46470001	chr2	46470001	46471000	53	5.3	6e-16	0.52	Ndufs4	Metabolism	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMRX:73399001	chrX	73399001	73402000	16	0.5333	7.6e-16	0.89	Zfp449	Transcription	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR2:145124001	chr2	145124001	145126000	111	5.55	1.9e-15	0.59	Nbea		-	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMRX:106172001	chrX	106172001	106185000	55	0.4231	7.5e-15	0.48	Tcp11x2	Cytoskeleton	TRF	TRF
+Permethrin_between	core (>=50%)	DMR2:195713001	chr2	195713001	195715000	117	5.85	6.9e-14	0.49	Riiad1;Celf3		-	TRF
+Permethrin_between	core (>=50%)	DMR20:46016001	chr20	46016001	46018000	152	7.6	8.2e-14	0.56	Fig4	Signaling	TRF	TRF
+Permethrin_between	core (>=50%)	DMR1:125458001	chr1	125458001	125462000	101	2.525	1e-13	0.49	Apba2	Transport	TRF	TRF
+Permethrin_between	core (>=50%)	DMR13:26740001	chr13	26740001	26743000	96	3.2	1.6e-13	0.66	Bcl2		TRF	TRF
+Permethrin_between	core (>=50%)	DMRX:106167001	chrX	106167001	106169000	16	0.8	2.2e-13	0.44	Tcp11x2	Cytoskeleton	TRF	TRF
+Permethrin_between	core (>=50%)	DMR15:7729001	chr15	7729001	7731000	34	1.7	5e-13	0.67	Ube2e2	Proteolysis	TRF	TRF
+Permethrin_between	core (>=50%)	DMR6:98329001	chr6	98329001	98332000	43	1.433	5.7e-13	0.63	Rhoj	Signaling	TRF	TRF
+Permethrin_between	core (>=50%)	DMR1:20929001	chr1	20929001	20930000	3	0.3	5.8e-13	0.56	Epb41l2		TRF	TRF
+Permethrin_between	core (>=50%)	DMR8:33261001	chr8	33261001	33262000	13	1.3	6.7e-13	0.46	Arhgap32	Signaling	TRF	TRF
+Permethrin_between	core (>=50%)	DMR9:54332001	chr9	54332001	54333000	83	8.3	1.4e-12	0.55	Stat1;Stat4	Transcription	TRF	TRF
+Permethrin_between	core (>=50%)	DMR10:78148001	chr10	78148001	78150000	32	1.6	1.5e-12	0.5	Stxbp4;Cox11	Transcription	TRF	TRF
+Permethrin_between	core (>=50%)	DMR5:134659001	chr5	134659001	134662000	60	2.0	1.6e-12	0.54	Atpaf1;LOC103692454	Transcription	TRF	TRF
+Permethrin_between	core (>=50%)	DMR14:104827001	chr14	104827001	104829000	13	0.65	1.6e-12	0.52	Sertad2	Transcription	TRF	TRF
+Permethrin_between	core (>=50%)	DMR6:1297001	chr6	1297001	1298000	22	2.2	2.6e-12	0.56	Strn		TRF	TRF
+Permethrin_between	core (>=50%)	DMR20:6595001	chr20	6595001	6596000	84	8.4	4.8e-12	0.47	Ppil1;LOC102551729;LOC102551791	Transcription	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR16:20745001	chr16	20745001	20748000	67	2.233	7.1e-12	0.58	Crtc1;LOC102549994	Transcription	TRF	TRF
+Permethrin_between	core (>=50%)	DMR3:164756001	chr3	164756001	164757000	19	1.9	7.6e-12	0.48	Fam65c		TRF	TRF
+Permethrin_between	core (>=50%)	DMR19:56703001	chr19	56703001	56704000	4	0.4	1e-11	0.57	Nup133		TRF	TRF
+Permethrin_between	core (>=50%)	DMR11:33940001	chr11	33940001	33941000	11	1.1	1.1e-11	0.41	Dopey2;LOC103693520		TRF	TRF
+Permethrin_between	core (>=50%)	DMR19:55108001	chr19	55108001	55110000	8	0.4	1.5e-11	0.86	Zfpm1	Transcription	TRF	TRF
+Permethrin_between	core (>=50%)	DMR1:15530001	chr1	15530001	15531000	31	3.1	1.6e-11	0.45	Map3k5	Signaling	TRF	TRF
+Permethrin_between	core (>=50%)	DMR11:34675001	chr11	34675001	34677000	12	0.6	2e-11	0.58	Ttc3	Proteolysis	TRF	TRF
+Permethrin_between	core (>=50%)	DMR8:23351001	chr8	23351001	23357000	9	0.15	3.1e-11	0.45	Anln	Cytoskeleton	TRF	TRF
+Permethrin_between	core (>=50%)	DMR11:86316001	chr11	86316001	86319000	21	0.7	3.1e-11	0.37	Ufd1l;Cdc45	Cell Cycle	TRF	TRF
+Permethrin_between	core (>=50%)	DMR1:207941001	chr1	207941001	207943000	21	1.05	3.9e-11	0.74	Ptpre;LOC108349658;LOC102551963	Signaling	TRF	TRF
+Permethrin_between	core (>=50%)	DMR9:113659001	chr9	113659001	113660000	70	7.0	3.9e-11	0.53	Ankrd12		TRF	TRF
+Permethrin_between	core (>=50%)	DMR4:26352001	chr4	26352001	26353000	0	0.0	4.5e-11	0.7	Cdk14	Signaling	-	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR11:84434001	chr11	84434001	84435000	16	1.6	9e-11	0.38	Yeats2;Abcc5	Transcription;Transport	TRF	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR1:125190001	chr1	125190001	125193000	66	2.2	1e-10	0.59	Fan1		TRF	TRF
+Permethrin_between	core (>=50%)	DMR5:71750001	chr5	71750001	71751000	70	7.0	1.3e-10	0.41	Zfp462	Transcription	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR12:37326001	chr12	37326001	37328000	129	6.45	1.3e-10	0.47	Dnah10;LOC103691347		TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR14:80323001	chr14	80323001	80328000	70	1.4	1.5e-10	0.39	Acox3	Metabolism	TRF	TRF
+Permethrin_between	core (>=50%)	DMR20:47530001	chr20	47530001	47531000	85	8.5	1.5e-10	0.51	Sec63	Cytoskeleton	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR4:29653001	chr4	29653001	29656000	12	0.4	1.6e-10	0.39	Casd1;LOC108350670	Metabolism	TRF	TRF
+Permethrin_between	core (>=50%)	DMR9:3131001	chr9	3131001	3132000	17	1.7	2.4e-10	-0.51	Kcnh8;LOC103690491	Transport	TRF	TRF
+Permethrin_between	core (>=50%)	DMR1:99048001	chr1	99048001	99058000	95	0.95	2.6e-10	0.63	Vom2r38;Vom2r37;LOC100911353;LOC108349760	Signaling	TRF	TRF
+Permethrin_between	core (>=50%)	DMR8:48585001	chr8	48585001	48587000	56	2.8	2.6e-10	0.65	Ccdc153;Pdzd3;Nlrx1	Cytoskeleton	TRF	TRF
+Permethrin_between	core (>=50%)	DMR18:26179001	chr18	26179001	26183000	132	3.3	3.2e-10	0.66	Nrep		TRF	TRF
+Permethrin_between	core (>=50%)	DMR18:31973001	chr18	31973001	31974000	1	0.1	3.2e-10	0.59	Nr3c1;Arhgap26	Signaling	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR12:8749001	chr12	8749001	8750000	35	3.5	3.3e-10	0.77	Slc46a3;Pomp	Transcription	TRF	TRF
+Permethrin_between	core (>=50%)	DMR6:22218001	chr6	22218001	22219000	2	0.2	4.2e-10	0.81	Slc30a6;LOC103692563	Transport	TRF	TRF
+Permethrin_between	core (>=50%)	DMR9:10237001	chr9	10237001	10238000	2	0.2	4.6e-10	0.49	Rfx2	Transcription	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR13:72817001	chr13	72817001	72820000	80	2.667	5.5e-10	0.51	Stx6	Transcription	TRF	TRF
+Permethrin_between	core (>=50%)	DMR14:86037001	chr14	86037001	86039000	15	0.75	5.5e-10	0.67	Dbnl;Pgam2	Cytoskeleton;Metabolism	TRF	TRF
+Permethrin_between	core (>=50%)	DMR19:54996001	chr19	54996001	54998000	42	2.1	5.6e-10	0.46	Zfp469		TRF	TRF
+Permethrin_between	core (>=50%)	DMR18:3678001	chr18	3678001	3679000	13	1.3	5.8e-10	0.46	Ankrd29		TRF	TRF
+Permethrin_between	core (>=50%)	DMR4:29649001	chr4	29649001	29651000	9	0.45	5.9e-10	0.37	Casd1;LOC108350670	Metabolism	TRF	TRF
+Permethrin_between	core (>=50%)	DMR8:85911001	chr8	85911001	85913000	15	0.75	6.2e-10	0.51	Slc17a5	Transport	Simple_repeat	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR11:7302001	chr11	7302001	7304000	27	1.35	6.5e-10	0.34	Gbe1;LOC108352291	Metabolism	TRF	TRF
+Permethrin_between	core (>=50%)	DMR3:63493001	chr3	63493001	63495000	17	0.85	7e-10	0.47	Prkra		TRF	TRF
+Permethrin_between	core (>=50%)	DMR13:109583001	chr13	109583001	109584000	11	1.1	7.7e-10	0.45	Rps6kc1;LOC108348225	Signaling	TRF	TRF
+Permethrin_between	core (>=50%)	DMR15:7686001	chr15	7686001	7687000	21	2.1	7.9e-10	0.44	Ube2e2;LOC103693837	Proteolysis	TRF	TRF
+Permethrin_between	core (>=50%)	DMR11:30883001	chr11	30883001	30884000	1	0.1	8.7e-10	0.46	Mis18a;LOC100911990		TRF	TRF
+Permethrin_between	core (>=50%)	DMR4:6877001	chr4	6877001	6880000	58	1.933	8.8e-10	0.39	Rheb	Signaling	TRF	TRF
+Permethrin_between	core (>=50%)	DMR15:59584001	chr15	59584001	59586000	157	7.85	8.8e-10	-0.4	Enox1	Metabolism	TRF	TRF
+Permethrin_between	core (>=50%)	DMR8:5975001	chr8	5975001	5978000	184	6.133	9e-10	0.45	LOC102556477;Tmem123		TRF	TRF
+Permethrin_between	core (>=50%)	DMR3:2559001	chr3	2559001	2561000	55	2.75	1.3e-09	0.47	Man1b1;LOC103691747;Dpp7	Golgi;Protease	TRF	TRF
+Permethrin_between	core (>=50%)	DMR18:3635001	chr18	3635001	3637000	34	1.7	1.3e-09	0.46	Npc1		TRF	TRF
+Permethrin_between	core (>=50%)	DMR12:51756001	chr12	51756001	51757000	0	0.0	1.6e-09	0.77	Ttc28	Cytoskeleton	TRF	TRF
+Permethrin_between	core (>=50%)	DMR18:2023001	chr18	2023001	2024000	10	1.0	1.6e-09	0.56	Mib1	Proteolysis	TRF	TRF
+Permethrin_between	core (>=50%)	DMR19:23610001	chr19	23610001	23611000	72	7.2	1.7e-09	0.44	Il15	Cytokine	TRF	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR9:16923001	chr9	16923001	16924000	34	3.4	1.8e-09	0.46	Slc22a7;Crip3	Transport;Cytoskeleton	TRF	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR13:100852001	chr13	100852001	100853000	11	1.1	1.9e-09	0.28	Tp53bp2	Signaling	TRF	TRF
+Permethrin_between	core (>=50%)	DMR10:78139001	chr10	78139001	78141000	18	0.9	2e-09	0.32	Stxbp4;Cox11	Transcription	TRF	TRF
+Permethrin_between	core (>=50%)	DMR3:118224001	chr3	118224001	118225000	1	0.1	2.1e-09	0.67	Galk2	Metabolism	TRF	TRF
+Permethrin_between	core (>=50%)	DMR4:6337001	chr4	6337001	6338000	16	1.6	2.2e-09	0.49	Galnt11;Galntl5	Golgi	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR13:44673001	chr13	44673001	44674000	55	5.5	3e-09	0.43	Zranb3	Transcription	TRF	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR3:11157001	chr3	11157001	11158000	17	1.7	3.5e-09	-0.45	Prrc2b	Metabolism	TRF	TRF
+Permethrin_between	core (>=50%)	DMRX:155840001	chrX	155840001	155848000	279	3.487	3.7e-09	0.41	Dkc1	Cell Cycle	TRF	TRF
+Permethrin_between	core (>=50%)	DMR7:70518001	chr7	70518001	70520000	126	6.3	4.1e-09	0.43	Kif5a	Cytoskeleton	TRF	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR2:33182001	chr2	33182001	33184000	32	1.6	4.3e-09	0.59	NEWGENE_1310139		TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR15:109043001	chr15	109043001	109044000	10	1.0	4.5e-09	0.36	Pcca	Metabolism	TRF	TRF
+Permethrin_between	core (>=50%)	DMR19:24054001	chr19	24054001	24058000	195	4.875	5.7e-09	0.45	Rnf150		TRF	TRF
+Permethrin_between	core (>=50%)	DMR9:43504001	chr9	43504001	43505000	11	1.1	6.7e-09	0.49	Tmem131;LOC102554557		TRF	TRF
+Permethrin_between	core (>=50%)	DMR16:58813001	chr16	58813001	58814000	14	1.4	6.8e-09	0.46	Dlc1	Signaling	TRF	TRF
+Permethrin_between	core (>=50%)	DMR13:107071001	chr13	107071001	107072000	23	2.3	8.6e-09	0.52	Ush2a	Extracellular Matrix	TRF	TRF
+Permethrin_between	core (>=50%)	DMR7:5216001	chr7	5216001	5218000	37	1.85	9.1e-09	0.56	Olr897-ps		TRF,Satellite	TRF,Satellite
+Permethrin_between	core (>=50%)	DMR11:66911001	chr11	66911001	66912000	24	2.4	9.3e-09	-0.93	Eaf2		TRF	TRF
+Permethrin_between	core (>=50%)	DMR1:277149001	chr1	277149001	277150000	10	1.0	9.4e-09	0.52	Nrap		TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR6:95139001	chr6	95139001	95140000	27	2.7	1.1e-08	0.42	Rtn1		TRF	TRF
+Permethrin_between	core (>=50%)	DMR1:275847001	chr1	275847001	275850000	17	0.5667	1.3e-08	0.3	Gpam;LOC102553769	Metabolism	TRF	TRF
+Permethrin_between	core (>=50%)	DMR17:69744001	chr17	69744001	69752000	113	1.413	1.3e-08	-0.32	Akr1c3		TRF	TRF
+Permethrin_between	core (>=50%)	DMR10:38152001	chr10	38152001	38155000	58	1.933	1.7e-08	0.43	Fstl4	Protease; Proteolysis	TRF	TRF
+Permethrin_between	core (>=50%)	DMR5:152436001	chr5	152436001	152437000	6	0.6	1.8e-08	0.34	Umodl;Catsper4	Receptor	TRF	TRF
+Permethrin_between	core (>=50%)	DMR4:41460001	chr4	41460001	41461000	5	0.5	1.9e-08	0.51	Foxp2		-	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR3:48227001	chr3	48227001	48229000	23	1.15	2e-08	0.33	Slc4a10	Transport	TRF	TRF
+Permethrin_between	core (>=50%)	DMR7:133121001	chr7	133121001	133135000	208	1.486	2e-08	0.43	Muc19;LOC108351530		TRF	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR2:227332001	chr2	227332001	227333000	71	7.1	2.2e-08	0.44	Synpo2	Cytoskeleton	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR7:125308001	chr7	125308001	125309000	11	1.1	2.2e-08	0.35	Parvg;LOC108351521	Cytoskeleton	TRF	TRF
+Permethrin_between	core (>=50%)	DMR4:157743001	chr4	157743001	157745000	22	1.1	2.6e-08	0.4	Vamp1;Tapbpl;Cd27;LOC102555485	Immune	TRF	TRF
+Permethrin_between	core (>=50%)	DMR16:17704001	chr16	17704001	17706000	8	0.4	3e-08	0.49	Sh2d4b	Immune	TRF	TRF
+Permethrin_between	core (>=50%)	DMR9:100940001	chr9	100940001	100943000	74	2.467	3.3e-08	0.43	Dtymk;Ing5	Signaling;Epigenetic	TRF	TRF
+Permethrin_between	core (>=50%)	DMR8:13628001	chr8	13628001	13629000	27	2.7	3.8e-08	0.34	Med17;Hephl1	Transcription;Metabolism	TRF	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR2:251964001	chr2	251964001	251965000	3	0.3	3.9e-08	0.47	Wdr63;Mcoln3	Cytoskeleton;Transport	TRF	TRF
+Permethrin_between	core (>=50%)	DMR16:71883001	chr16	71883001	71886000	29	0.9667	4.1e-08	0.67	Adam9;Adam32	Protease	TRF	TRF
+Permethrin_between	core (>=50%)	DMR3:56552001	chr3	56552001	56553000	1	0.1	4.5e-08	0.46	Myo3b		TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR12:37307001	chr12	37307001	37308000	12	1.2	4.5e-08	0.49	Dnah10		Satellite	TRF,Satellite
+Permethrin_between	core (>=50%)	DMR16:62531001	chr16	62531001	62532000	15	1.5	4.7e-08	0.53	Wrn	Epigenetic	TRF	TRF
+Permethrin_between	core (>=50%)	DMR9:64812001	chr9	64812001	64813000	27	2.7	4.9e-08	0.37	Spats2l		TRF	TRF
+Permethrin_between	core (>=50%)	DMR12:24424001	chr12	24424001	24425000	6	0.6	5.1e-08	0.55	Fkbp6	Transcription	TRF	TRF
+Permethrin_between	core (>=50%)	DMR4:109503001	chr4	109503001	109506000	20	0.6667	5.2e-08	-0.34	Reg1a		TRF	TRF
+Permethrin_between	core (>=50%)	DMR10:60123001	chr10	60123001	60126000	72	2.4	5.4e-08	-0.32	Olr1474	Receptor	TRF	TRF
+Permethrin_between	core (>=50%)	DMR18:45013001	chr18	45013001	45016000	27	0.9	5.5e-08	-0.28	Fam170a		TRF	TRF
+Permethrin_between	core (>=50%)	DMR10:86799001	chr10	86799001	86800000	2	0.2	6.2e-08	0.5	Wipf2	Cytoskeleton	TRF	TRF
+Permethrin_between	core (>=50%)	DMR4:88688001	chr4	88688001	88689000	2	0.2	7.3e-08	0.45	LOC500148;Ppm1k		TRF	TRF
+Permethrin_between	core (>=50%)	DMR15:39609001	chr15	39609001	39612000	1	0.03333	7.4e-08	0.61	Phf11;Setdb2;RGD1563302;LOC102552417	Transcription;Epigenetic	TRF	TRF
+Permethrin_between	core (>=50%)	DMR13:112104001	chr13	112104001	112106000	9	0.45	8.4e-08	0.35	Camk1g	Signaling	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR2:261369001	chr2	261369001	261381000	368	3.067	9e-08	0.91	Fpgt	Transport	TRF	TRF
+Permethrin_between	core (>=50%)	DMR1:265557001	chr1	265557001	265558000	3	0.3	1e-07	0.26	Kcnip2		TRF	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR1:14108001	chr1	14108001	14109000	24	2.4	1.2e-07	-0.58	RGD1560303	Signaling	TRF	TRF
+Permethrin_between	core (>=50%)	DMR17:30978001	chr17	30978001	30981000	11	0.3667	1.2e-07	0.62	Pxdc1		TRF	TRF
+Permethrin_between	core (>=50%)	DMR19:59216001	chr19	59216001	59219000	18	0.6	1.2e-07	0.36	Slc35f3		TRF	TRF,Satellite
+Permethrin_between	core (>=50%)	DMR1:262361001	chr1	262361001	262362000	10	1.0	1.3e-07	0.48	Hpse2		-	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR7:30340001	chr7	30340001	30341000	24	2.4	1.3e-07	0.36	Scyl2	Signaling	TRF	TRF,Low_complexity
+Permethrin_between	core (>=50%)	DMR7:136034001	chr7	136034001	136047000	198	1.523	1.5e-07	0.36	Tmem117;Muc19l1;LOC108351540		TRF	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR8:113973001	chr8	113973001	113974000	6	0.6	1.7e-07	0.5	Atp2c1;LOC102551490	Transport	TRF	TRF
+Permethrin_between	core (>=50%)	DMR6:12208001	chr6	12208001	12209000	20	2.0	1.8e-07	-0.49	Foxn2;LOC102546644		TRF	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR7:23729001	chr7	23729001	23730000	0	0.0	1.9e-07	0.4	Syn3	Transport	TRF,Low_complexity	TRF,Low_complexity
+Permethrin_between	core (>=50%)	DMR12:4317001	chr12	4317001	4322000	71	1.42	2e-07	-0.34	Vom2r60	Signaling	TRF	TRF
+Permethrin_between	core (>=50%)	DMRX:65518001	chrX	65518001	65520000	23	1.15	2.1e-07	-0.43	Heph	Metabolism	TRF	TRF
+Permethrin_between	core (>=50%)	DMR2:30188001	chr2	30188001	30189000	4	0.4	2.5e-07	0.23	Mccc2	Metabolism	TRF	TRF
+Permethrin_between	core (>=50%)	DMR12:37309001	chr12	37309001	37311000	31	1.55	2.7e-07	0.43	Dnah10		TRF	TRF
+Permethrin_between	core (>=50%)	DMR7:99792001	chr7	99792001	99794000	57	2.85	3e-07	0.49	Nsmce2		TRF	TRF
+Permethrin_between	core (>=50%)	DMR17:5576001	chr17	5576001	5577000	32	3.2	3e-07	0.41	Agtpbp1	Protease	TRF	TRF
+Permethrin_between	core (>=50%)	DMR8:131941001	chr8	131941001	131943000	21	1.05	3.3e-07	0.42	Zfp167		TRF	TRF
+Permethrin_between	core (>=50%)	DMR17:44404001	chr17	44404001	44409000	114	2.28	3.4e-07	0.37	RGD1561897		TRF,Satellite	TRF,Satellite
+Permethrin_between	core (>=50%)	DMR14:87338001	chr14	87338001	87339000	6	0.6	3.7e-07	0.42	Adcy1		TRF	TRF
+Permethrin_between	core (>=50%)	DMR15:10228001	chr15	10228001	10230000	15	0.75	3.8e-07	0.3	Rarb	Transcription	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR3:113175001	chr3	113175001	113178000	19	0.6333	3.9e-07	0.3	Tp53bp1	Transcription	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR8:73804001	chr8	73804001	73811000	191	2.729	4.3e-07	-0.75	Vps13c	Transport	TRF	TRF
+Permethrin_between	core (>=50%)	DMR8:83641001	chr8	83641001	83645000	82	2.05	4.4e-07	0.46	Fam83b		TRF	TRF
+Permethrin_between	core (>=50%)	DMR12:1804001	chr12	1804001	1805000	11	1.1	4.5e-07	0.44	Insr	Receptor	TRF	TRF
+Permethrin_between	core (>=50%)	DMR4:7734001	chr4	7734001	7735000	42	4.2	4.8e-07	0.35	Fam126a;LOC103692024		TRF	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR8:77392001	chr8	77392001	77394000	33	1.65	5.3e-07	-0.64	Lipc	Metabolism	TRF	TRF
+Permethrin_between	core (>=50%)	DMR1:144143001	chr1	144143001	144147000	39	0.975	5.9e-07	0.42	Sh3gl3		TRF	TRF
+Permethrin_between	core (>=50%)	DMRX:64223001	chrX	64223001	64224000	12	1.2	6e-07	0.67	Spin4		TRF	TRF
+Permethrin_between	core (>=50%)	DMR2:62895001	chr2	62895001	62897000	65	3.25	6.1e-07	0.41	RGD1306502;Drosha	Translation	TRF	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR3:5923001	chr3	5923001	5925000	10	0.5	6.2e-07	0.5	Vav2		TRF	TRF
+Permethrin_between	core (>=50%)	DMR14:102118001	chr14	102118001	102119000	5	0.5	6.3e-07	-0.4	Olr1806-ps		TRF	TRF
+Permethrin_between	core (>=50%)	DMR3:57974001	chr3	57974001	57976000	18	0.9	6.4e-07	0.31	Slc25a12	Transport	TRF	TRF
+Permethrin_between	core (>=50%)	DMR1:21773001	chr1	21773001	21775000	10	0.5	6.8e-07	0.28	Enpp1		TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR11:87949001	chr11	87949001	87952000	48	1.6	6.8e-07	-0.4	Pi4ka	Signaling	TRF	TRF
+Permethrin_between	core (>=50%)	DMR14:108929001	chr14	108929001	108930000	21	2.1	6.8e-07	-0.41	Bcl11a;LOC102557119	Transcription	TRF	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR8:47243001	chr8	47243001	47244000	9	0.9	7.2e-07	0.42	Grik4;LOC102549942	Receptor	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR3:92437001	chr3	92437001	92440000	70	2.333	7.4e-07	-0.35	Pamr1	Protease	TRF	TRF
+Permethrin_between	core (>=50%)	DMR10:18600001	chr10	18600001	18602000	17	0.85	7.5e-07	0.51	Kcnip1;LOC108352197		TRF	TRF
+Permethrin_between	core (>=50%)	DMR1:262908001	chr1	262908001	262909000	1	0.1	7.8e-07	0.25	Hpse2;LOC100911951		TRF	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR9:78632001	chr9	78632001	78633000	5	0.5	8e-07	0.31	Abca12	Transport	TRF	TRF,Simple_repeat
+Permethrin_between	core (>=50%)	DMR7:2645001	chr7	2645001	2650000	15	0.3	9e-07	0.4	Mip;Timeless	Transport	TRF	TRF
+Permethrin_between	core (>=50%)	DMR10:92723001	chr10	92723001	92732000	81	0.9	9.4e-07	-0.3	Itgb3	Extracellular Matrix	TRF	TRF
+Permethrin_between	partial (10-50%)	DMR8:82493001	chr8	82493001	82495000	23	1.15	1.3000000000000001e-33	0.84	Tmod3	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:2142001	chr4	2142001	2144000	5	0.25	6.6e-27	0.78	Lmbr1	Receptor	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:51749001	chr12	51749001	51752000	39	1.3	9.999999999999999e-27	0.68	Ttc28	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:58145001	chr3	58145001	58146000	12	1.2	8.4e-25	0.74	Metap1d;LOC108350393	Protease	-	TRF
+Permethrin_between	partial (10-50%)	DMR11:19771001	chr11	19771001	19772000	13	1.3	1.8999999999999998e-24	0.64	Ncam2;LOC681289		-	Satellite
+Permethrin_between	partial (10-50%)	DMR16:23314001	chr16	23314001	23317000	68	2.267	1.1e-23	0.77	Psd3	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR15:106658001	chr15	106658001	106661000	75	2.5	1.5000000000000002e-22	0.67	Stk24		-	TRF
+Permethrin_between	partial (10-50%)	DMR11:64961001	chr11	64961001	64963000	15	0.75	3e-22	1.89	Popdc2;Cox17	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:8118001	chr12	8118001	8119000	15	1.5	5.1e-22	0.85	Slc7a1;Mtus2	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:199417001	chr1	199417001	199418000	15	1.5	8.1e-21	0.67	Fus	Metabolism	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:204239001	chr2	204239001	204240000	2	0.2	4.4e-20	1.17	Mab21l3		-	TRF
+Permethrin_between	partial (10-50%)	DMR4:157086001	chr4	157086001	157087000	0	0.0	7.6e-20	0.78	Clstn3;LOC102553636	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:35152001	chr15	35152001	35156000	86	2.15	1.4e-19	0.64	Gzmn;LOC691670	Protease	-	TRF
+Permethrin_between	partial (10-50%)	DMR18:47533001	chr18	47533001	47535000	118	5.9	1.4e-18	0.54	Lox	Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:16132001	chr16	16132001	16134000	24	1.2	1.9e-18	0.91	Nrg3	Growth Factors	-	TRF
+Permethrin_between	partial (10-50%)	DMR18:4276001	chr18	4276001	4278000	30	1.5	1.9e-18	0.55	Osbpl1a		-	TRF
+Permethrin_between	partial (10-50%)	DMR12:51722001	chr12	51722001	51723000	16	1.6	2e-18	0.61	Ttc28;LOC108352475;LOC102553196	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR7:67039001	chr7	67039001	67042000	66	2.2	4.9e-18	0.6	Ppm1h	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:467001	chr4	467001	470000	42	1.4	5.8e-18	0.8	Cnpy1		-	TRF
+Permethrin_between	partial (10-50%)	DMR14:37147001	chr14	37147001	37149000	39	1.95	7.9e-18	0.64	Lrrc66	Receptor	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:82406001	chr1	82406001	82413000	94	1.343	8.8e-18	-0.85	LOC102549342;Erich4;Atp5sl;B3gnt8	Golgi	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:157083001	chr4	157083001	157085000	24	1.2	2.1e-17	0.62	Clstn3;LOC102553636	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:9458001	chr16	9458001	9465000	121	1.729	2.3e-17	0.66	Arhgap22		-	TRF
+Permethrin_between	partial (10-50%)	DMR14:33671001	chr14	33671001	33673000	66	3.3	2.9e-17	0.62	RGD1311575		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:81173001	chr16	81173001	81176000	46	1.533	3.1e-17	0.72	Grk1;Tmem255b	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:256900001	chr1	256900001	256903000	102	3.4	5e-17	0.61	Fra10ac1	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR19:56336001	chr19	56336001	56340000	109	2.725	6e-17	0.63	Gas8	Cytoskeleton	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:104350001	chr10	104350001	104352000	31	1.55	6.9e-17	0.61	Mir3577;Caskin2;Tsen54	Cytoskeleton;Translation	-	TRF
+Permethrin_between	partial (10-50%)	DMRX:70762001	chrX	70762001	70763000	6	0.6	7.7e-17	1.04	Tex11		-	-
+Permethrin_between	partial (10-50%)	DMR11:88305001	chr11	88305001	88306000	10	1.0	1.3e-16	0.54	Ppm1f	Signaling	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:101048001	chr3	101048001	101050000	12	0.6	3e-16	0.51	Lgr4		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR19:54827001	chr19	54827001	54831000	30	0.75	4e-16	0.41	Banp		-	TRF
+Permethrin_between	partial (10-50%)	DMR2:260322001	chr2	260322001	260325000	45	1.5	4.3e-16	0.59	Slc44a5;LOC102553583	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:280171001	chr1	280171001	280175000	48	1.2	5.9e-16	0.54	Shtn1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:95020001	chr6	95020001	95021000	7	0.7	6.2e-16	0.65	Rtn1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:200102001	chr1	200102001	200103000	22	2.2	6.7e-16	0.78	Inpp5f	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:16728001	chr12	16728001	16731000	55	1.833	1.1e-15	0.69	Mad1l1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:129384001	chr4	129384001	129386000	20	1.0	1.2e-15	0.61	Fam19a4		-	TRF
+Permethrin_between	partial (10-50%)	DMR11:11098001	chr11	11098001	11101000	51	1.7	1.2e-15	0.58	Robo2		-	TRF
+Permethrin_between	partial (10-50%)	DMR17:78792001	chr17	78792001	78797000	100	2.0	1.6e-15	0.54	Suv39h2;Dclre1c;LOC100125598;LOC108353135	Epigenetic;Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR19:28659001	chr19	28659001	28661000	37	1.85	1.9e-15	0.62	LOC501317;LOC691712;RGD1562660		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:279652001	chr1	279652001	279657000	86	1.72	2.2e-15	0.68	Ccdc172;LOC108349704		-	TRF
+Permethrin_between	partial (10-50%)	DMR10:98725001	chr10	98725001	98728000	39	1.3	2.2e-15	0.44	Map2k6	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR14:78128001	chr14	78128001	78129000	7	0.7	2.3e-15	0.49	Evc2;LOC102553293		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:172429001	chr3	172429001	172431000	18	0.9	2.4e-15	0.9	Gnas;LOC103692002	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:99075001	chr1	99075001	99080000	38	0.76	2.5e-15	0.4	Vom2r38;Vom2r37;LOC108349760;LOC103691104	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR16:82030001	chr16	82030001	82032000	118	5.9	2.8e-15	0.5	Atp11a	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:174682001	chr4	174682001	174684000	28	1.4	3.1e-15	0.62	Plekha5		-	TRF
+Permethrin_between	partial (10-50%)	DMR10:36160001	chr10	36160001	36162000	21	1.05	3.1e-15	0.43	Adamts2	Protease	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:243283001	chr1	243283001	243284000	7	0.7	3.4e-15	0.84	Kank1	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR17:42606001	chr17	42606001	42608000	40	2.0	4.4e-15	0.53	Cmah		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR11:88332001	chr11	88332001	88333000	10	1.0	4.5e-15	0.5	Ppm1f	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:67714001	chr10	67714001	67715000	12	1.2	4.8e-15	0.55	Rhbdl3		-	TRF
+Permethrin_between	partial (10-50%)	DMR14:11126001	chr14	11126001	11127000	9	0.9	5.2e-15	0.7	Tmem150c		-	TRF
+Permethrin_between	partial (10-50%)	DMR8:30101001	chr8	30101001	30102000	9	0.9	7.4e-15	0.62	Ntm	Immune	-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR18:57072001	chr18	57072001	57074000	24	1.2	7.7e-15	0.51	Afap1l1		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:249637001	chr1	249637001	249639000	26	1.3	8.3e-15	0.72	Prkg1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:259453001	chr2	259453001	259455000	59	2.95	8.7e-15	0.44	St6galnac3		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:70180001	chr15	70180001	70183000	41	1.367	8.7e-15	0.48	Diaph3		-	-
+Permethrin_between	partial (10-50%)	DMR15:87893001	chr15	87893001	87894000	21	2.1	9e-15	0.55	Slain1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:51400001	chr12	51400001	51404000	71	1.775	1.1e-14	0.61	Ttc28	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR13:94056001	chr13	94056001	94058000	69	3.45	1.1e-14	0.47	Pld5	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:162413001	chr2	162413001	162421000	155	1.938	1.3e-14	0.43	Olr1818-ps		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:7516001	chr4	7516001	7518000	25	1.25	1.3e-14	0.51	Nupl2		-	TRF
+Permethrin_between	partial (10-50%)	DMR4:60747001	chr4	60747001	60748000	5	0.5	1.4e-14	0.5	Exoc4	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR17:50609001	chr17	50609001	50611000	24	1.2	1.4e-14	0.71	Sugct	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR6:11651001	chr6	11651001	11652000	27	2.7	1.5e-14	0.48	Msh6	Transcription	-	-
+Permethrin_between	partial (10-50%)	DMR2:4498001	chr2	4498001	4500000	0	0.0	1.7e-14	0.66	RGD1560883		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:180954001	chr2	180954001	180955000	3	0.3	1.8e-14	0.64	Asic5	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR17:30565001	chr17	30565001	30567000	24	1.2	1.8e-14	0.59	Eci2	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:71071001	chr4	71071001	71077000	98	1.633	2e-14	-0.5	RGD1562066	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR6:124445001	chr6	124445001	124446000	6	0.6	2.2e-14	0.45	Ttc7b		-	-
+Permethrin_between	partial (10-50%)	DMR8:85247001	chr8	85247001	85249000	37	1.85	2.2e-14	0.46	Elovl5	Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:107369001	chr8	107369001	107371000	12	0.6	2.3e-14	0.68	Pik3cb	Signaling	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:51360001	chr3	51360001	51362000	23	1.15	2.5e-14	-3.41	Slc38a11	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR15:12427001	chr15	12427001	12429000	26	1.3	2.5e-14	0.54	Atxn7;LOC108352888		-	TRF
+Permethrin_between	partial (10-50%)	DMR8:94325001	chr8	94325001	94326000	19	1.9	2.7e-14	0.5	Me1	Metabolism	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR17:41955001	chr17	41955001	41956000	33	3.3	2.9e-14	0.51	Dcdc2		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR13:42966001	chr13	42966001	42967000	4	0.4	3.1e-14	0.69	Nckap5		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:149728001	chr3	149728001	149729000	32	3.2	3.4e-14	0.74	Bpifb5;LOC102547046		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:221487001	chr1	221487001	221489000	34	1.7	3.6e-14	0.52	Naaladl1;Sac3d1;Snx15	Protease;Cytoskeleton;Signaling	-	-
+Permethrin_between	partial (10-50%)	DMR3:140177001	chr3	140177001	140179000	54	2.7	3.7e-14	-0.39	Cfap61		-	TRF
+Permethrin_between	partial (10-50%)	DMR10:5973001	chr10	5973001	5976000	21	0.7	4e-14	-1.12	Grin2a	Receptor	-	TRF
+Permethrin_between	partial (10-50%)	DMR17:26827001	chr17	26827001	26831000	62	1.55	4e-14	0.58	Bloc1s5		-	TRF
+Permethrin_between	partial (10-50%)	DMR13:88356001	chr13	88356001	88358000	18	0.9	4.9e-14	0.5	Ddr2	Receptor	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:45373001	chr3	45373001	45375000	40	2.0	5.2e-14	0.63	Pkp4	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR9:50933001	chr9	50933001	50934000	6	0.6	5.4e-14	0.5	Ercc5	Transcription	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR17:15793001	chr17	15793001	15797000	42	1.05	6.1e-14	0.49	Fgd3	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:94897001	chr10	94897001	94899000	32	1.6	6.4e-14	0.47	Pecam1	Immune	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:200407001	chr2	200407001	200408000	52	5.2	7.7e-14	0.52	Reg4		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:107955001	chr15	107955001	107956000	23	2.3	7.7e-14	0.53	Dock9	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:27981001	chr8	27981001	27988000	63	0.9	8.1e-14	-0.4	Bin2a	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR15:18497001	chr15	18497001	18500000	38	1.267	8.3e-14	0.64	Kctd6;LOC103693296	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:164788001	chr3	164788001	164791000	78	2.6	8.7e-14	0.62	Fam65c		-	TRF
+Permethrin_between	partial (10-50%)	DMR3:163438001	chr3	163438001	163439000	19	1.9	9.5e-14	0.54	Prex1	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:7240001	chr16	7240001	7243000	78	2.6	9.7e-14	0.61	Stab1	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:161464001	chr5	161464001	161466000	20	1.0	1e-13	0.47	Kazn		-	TRF,Simple_repeat,Low_complexity
+Permethrin_between	partial (10-50%)	DMR1:55672001	chr1	55672001	55674000	34	1.7	1.1e-13	0.33	RGD1561185		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR9:96913001	chr9	96913001	96916000	41	1.367	1.1e-13	0.72	Agap1		-	TRF
+Permethrin_between	partial (10-50%)	DMR14:3028001	chr14	3028001	3032000	47	1.175	1.1e-13	0.58	Evi5	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR20:28120001	chr20	28120001	28123000	42	1.4	1.1e-13	0.64	Ccdc138		-	TRF
+Permethrin_between	partial (10-50%)	DMR4:181666001	chr4	181666001	181669000	127	4.233	1.3e-13	0.52	Pthlh	Hormone	-	-
+Permethrin_between	partial (10-50%)	DMR9:1403001	chr9	1403001	1404000	10	1.0	1.4e-13	0.37	Tbc1d5;LOC108348193	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR7:70859001	chr7	70859001	70863000	74	1.85	1.5e-13	0.47	Lrp1	Binding Proteins	-	-
+Permethrin_between	partial (10-50%)	DMR14:8591001	chr14	8591001	8592000	19	1.9	1.5e-13	0.49	Arhgap24		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:232057001	chr2	232057001	232060000	88	2.933	1.7e-13	0.74	Alpk1	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:2927001	chr6	2927001	2930000	38	1.267	1.7e-13	0.52	Dhx57	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:14143001	chr8	14143001	14144000	13	1.3	1.9e-13	0.57	Deup1	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:274241001	chr1	274241001	274243000	39	1.95	2.1e-13	0.5	Dusp5	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:35021001	chr3	35021001	35025000	95	2.375	2.3e-13	0.59	Kif5c		-	TRF
+Permethrin_between	partial (10-50%)	DMR15:14742001	chr15	14742001	14743000	22	2.2	2.3e-13	0.54	Synpr	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:143100001	chr4	143100001	143107000	75	1.071	2.4e-13	-0.39	Grm7	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:100978001	chr4	100978001	100979000	2	0.2	2.5e-13	0.5	Dnah6	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR20:28522001	chr20	28522001	28523000	11	1.1	2.6e-13	0.46	Sh3rf3		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:140538001	chr7	140538001	140540000	36	1.8	2.7e-13	0.58	Kmt2d		-	TRF
+Permethrin_between	partial (10-50%)	DMR2:5415001	chr2	5415001	5416000	10	1.0	2.8e-13	0.51	Fam172a		-	TRF
+Permethrin_between	partial (10-50%)	DMR18:4282001	chr18	4282001	4283000	17	1.7	2.9e-13	0.56	Osbpl1a		-	TRF
+Permethrin_between	partial (10-50%)	DMR14:36329001	chr14	36329001	36331000	11	0.55	3e-13	0.52	Scfd2	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:50197001	chr5	50197001	50205000	74	0.925	3.2e-13	-0.38	Cfap206;RGD1563056		-	TRF
+Permethrin_between	partial (10-50%)	DMR20:5687001	chr20	5687001	5694000	163	2.329	3.5e-13	0.49	Itpr3	Ion Channel	-	TRF
+Permethrin_between	partial (10-50%)	DMR6:101729001	chr6	101729001	101730000	7	0.7	3.6e-13	0.67	Gphn		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR9:113439001	chr9	113439001	113441000	95	4.75	3.6e-13	0.42	Rab31		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:274734001	chr1	274734001	274740000	77	1.283	3.7e-13	-0.4	Shoc2	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:92606001	chr10	92606001	92607000	16	1.6	3.7e-13	0.5	Cdc27	Proteolysis	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:50520001	chr6	50520001	50528000	144	1.8	4.3e-13	0.56	Lamb1	Extracellular Matrix	-	-
+Permethrin_between	partial (10-50%)	DMR11:83235001	chr11	83235001	83236000	9	0.9	4.4e-13	0.46	Vps8	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:238240001	chr2	238240001	238242000	33	1.65	4.5e-13	-0.64	Gstcd		-	TRF
+Permethrin_between	partial (10-50%)	DMRX:36446001	chrX	36446001	36449000	46	1.533	4.5e-13	0.45	Phka2		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR11:31884001	chr11	31884001	31886000	27	1.35	4.8e-13	0.62	Cryzl1	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:279058001	chr1	279058001	279059000	15	1.5	5.2e-13	0.44	Atrnl1	Extracellular Matrix	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR14:10472001	chr14	10472001	10474000	46	2.3	5.4e-13	0.56	Helq		-	TRF
+Permethrin_between	partial (10-50%)	DMR14:77726001	chr14	77726001	77728000	9	0.45	5.4e-13	0.54	Msx1	Development	-	TRF
+Permethrin_between	partial (10-50%)	DMR11:83224001	chr11	83224001	83226000	14	0.7	5.7e-13	0.51	Vps8	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR7:93033001	chr7	93033001	93040000	75	1.071	5.8e-13	-0.37	Samd12		-	TRF
+Permethrin_between	partial (10-50%)	DMR4:8111001	chr4	8111001	8113000	30	1.5	7e-13	0.61	Srpk2	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:93661001	chr10	93661001	93662000	28	2.8	7.4e-13	0.57	10-Mar		-	TRF
+Permethrin_between	partial (10-50%)	DMR15:108077001	chr15	108077001	108080000	36	1.2	8.4e-13	0.59	Dock9	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR20:45349001	chr20	45349001	45350000	3	0.3	9.4e-13	0.51	Rpf2;Gtf3c6		-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR14:3169001	chr14	3169001	3171000	29	1.45	1e-12	0.46	Rpap2		-	TRF
+Permethrin_between	partial (10-50%)	DMR20:6741001	chr20	6741001	6742000	14	1.4	1.1e-12	0.66	Ppil1;Grm4	Transcription;Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:6034001	chr3	6034001	6035000	13	1.3	1.2e-12	0.64	Brd3		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:60711001	chr4	60711001	60713000	9	0.45	1.2e-12	0.46	Exoc4	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR9:113521001	chr9	113521001	113522000	15	1.5	1.2e-12	0.43	Ppp4r1;LOC102552879	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR20:48099001	chr20	48099001	48100000	56	5.6	1.2e-12	0.42	Pdss2		-	TRF
+Permethrin_between	partial (10-50%)	DMR8:97313001	chr8	97313001	97315000	26	1.3	1.3e-12	0.46	Rasgrf1	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR16:61803001	chr16	61803001	61805000	20	1.0	1.4e-12	0.87	Mboat4;Dctn6	Metabolism;Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR18:41390001	chr18	41390001	41391000	40	4.0	1.5e-12	0.53	Sema6a	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR9:14001001	chr9	14001001	14002000	18	1.8	1.8e-12	0.46	Lrfn2		-	TRF
+Permethrin_between	partial (10-50%)	DMR6:124035001	chr6	124035001	124039000	50	1.25	2e-12	0.52	Kcnk13	Transport	-	-
+Permethrin_between	partial (10-50%)	DMR6:136568001	chr6	136568001	136570000	68	3.4	2e-12	0.58	Tdrd9;LOC102548527	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR20:50705001	chr20	50705001	50707000	49	2.45	2e-12	0.54	Hace1	Proteolysis	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:19843001	chr2	19843001	19846000	60	2.0	2.1e-12	-0.66	Atg10	Proteolysis	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:73007001	chr8	73007001	73008000	10	1.0	2.1e-12	0.57	Tln2		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR11:31012001	chr11	31012001	31013000	9	0.9	2.3e-12	0.43	Eva1c		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:153736001	chr5	153736001	153737000	23	2.3	2.4e-12	0.46	Ncmap	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:10344001	chr6	10344001	10345000	32	3.2	2.5e-12	0.62	Epas1	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:92063001	chr3	92063001	92067000	38	0.95	2.6e-12	0.39	Trim44	Proteolysis	-	-
+Permethrin_between	partial (10-50%)	DMR20:44855001	chr20	44855001	44857000	16	0.8	2.6e-12	0.45	Rev3l	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:11292001	chr10	11292001	11293000	56	5.6	3e-12	0.63	Srl;LOC103693274	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:107303001	chr10	107303001	107305000	23	1.15	3.1e-12	0.48	Usp36	Protease	-	TRF
+Permethrin_between	partial (10-50%)	DMR17:69480001	chr17	69480001	69487000	113	1.614	3.3e-12	-0.4	RGD1564865	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR16:72797001	chr16	72797001	72799000	105	5.25	3.9e-12	0.45	Zmat4		-	TRF
+Permethrin_between	partial (10-50%)	DMR9:10507001	chr9	10507001	10510000	30	1.0	4e-12	0.62	Tincr;LOC102548161		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:42620001	chr15	42620001	42621000	9	0.9	4.1e-12	0.42	Scara3;Clu	Extracellular Matrix	-	TRF
+Permethrin_between	partial (10-50%)	DMR20:26792001	chr20	26792001	26793000	11	1.1	4.2e-12	-0.72	Herc4	Proteolysis	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:60779001	chr8	60779001	60781000	16	0.8	4.3e-12	0.33	Pstpip1	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:150169001	chr3	150169001	150170000	15	1.5	4.4e-12	0.66	Zfp341		-	TRF
+Permethrin_between	partial (10-50%)	DMR13:51744001	chr13	51744001	51746000	52	2.6	4.5e-12	0.51	Ppp1r12b	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR20:9156001	chr20	9156001	9159000	59	1.967	4.5e-12	0.46	Btbd9		-	TRF
+Permethrin_between	partial (10-50%)	DMR5:147316001	chr5	147316001	147317000	19	1.9	4.6e-12	0.48	Fndc5		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:4605001	chr15	4605001	4606000	26	2.6	4.6e-12	0.45	Kcnk5	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:182017001	chr4	182017001	182020000	41	1.367	4.7e-12	0.44	Ccdc91		-	-
+Permethrin_between	partial (10-50%)	DMR12:28783001	chr12	28783001	28785000	64	3.2	4.7e-12	0.51	Wbscr17		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:165110001	chr1	165110001	165111000	25	2.5	4.8e-12	0.54	Pold3	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:57452001	chr4	57452001	57456000	68	1.7	5e-12	0.55	Nrf1;LOC108350684;Mir182;Mir96;Mir183;Mir3553		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:236268001	chr1	236268001	236270000	9	0.45	5.3e-12	0.49	Pcsk5	Protease	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:170612001	chr4	170612001	170614000	28	1.4	5.3e-12	0.44	Plbd1	Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR11:47230001	chr11	47230001	47231000	32	3.2	5.3e-12	0.65	Nxpe3		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:81351001	chr1	81351001	81354000	53	1.767	5.6e-12	0.49	Plaur	Receptor	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:15105001	chr3	15105001	15107000	21	1.05	5.6e-12	0.6	Ttll11	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:136088001	chr5	136088001	136089000	27	2.7	5.7e-12	0.48	RGD1563714		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:50434001	chr4	50434001	50436000	24	1.2	5.8e-12	0.44	Cadps2	Transport	-	-
+Permethrin_between	partial (10-50%)	DMR13:110464001	chr13	110464001	110465000	28	2.8	6.2e-12	0.49	Lpgat1;LOC102555670	Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:122939001	chr2	122939001	122940000	12	1.2	6.5e-12	0.58	Qrfpr	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:54399001	chr10	54399001	54401000	18	0.9	6.5e-12	0.5	Usp43	Protease	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR17:89029001	chr17	89029001	89030000	2	0.2	6.5e-12	0.46	Myo3a		-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR7:11284001	chr7	11284001	11287000	38	1.267	8.3e-12	0.49	Pip5k1c;Tjp3	Signaling;Cell Junction	-	TRF
+Permethrin_between	partial (10-50%)	DMR9:41304001	chr9	41304001	41306000	39	1.95	8.4e-12	0.54	Arhgef4;Fam168b	Transcription;Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMRX:143388001	chrX	143388001	143390000	48	2.4	8.4e-12	0.61	Atp11c	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:127538001	chr1	127538001	127541000	59	1.967	8.6e-12	0.51	Asb7	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:210884001	chr2	210884001	210890000	113	1.883	8.8e-12	0.52	Ampd2;Gnat2;Gnai3	Metabolism;Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR19:52409001	chr19	52409001	52416000	122	1.743	8.8e-12	0.45	Atp2c2;LOC103694346;Tldc1	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:185350001	chr2	185350001	185352000	36	1.8	8.9e-12	0.46	Sh3d19		-	-
+Permethrin_between	partial (10-50%)	DMR15:41105001	chr15	41105001	41108000	112	3.733	8.9e-12	0.44	Mipep	Protease	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:36361001	chr1	36361001	36362000	8	0.8	9e-12	0.49	Srd5a1	Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:25841001	chr7	25841001	25845000	52	1.3	9.1e-12	0.53	LOC100910996;Rfx4	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:11378001	chr6	11378001	11379000	7	0.7	9.2e-12	0.69	Kcnk12	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR14:39374001	chr14	39374001	39375000	19	1.9	9.2e-12	0.59	Cox7b2	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:164173001	chr2	164173001	164175000	72	3.6	9.7e-12	0.45	Rsrc1		-	TRF
+Permethrin_between	partial (10-50%)	DMR7:11778001	chr7	11778001	11780000	31	1.55	1e-11	0.61	Jsrp1;Amh;Sf3a2;Plekhj1;Dot1l	Translation;Transport;Epigenetic	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:159748001	chr5	159748001	159752000	55	1.375	1.1e-11	0.39	Trnai-aau;LOC108351054;Arhgef19	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:41222001	chr7	41222001	41224000	37	1.85	1.1e-11	-0.56	Atp2b1;LOC102553961	Transport	-	-
+Permethrin_between	partial (10-50%)	DMR8:127758001	chr8	127758001	127760000	49	2.45	1.1e-11	0.45	Vill;Plcd1	Cytoskeleton;Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:147424001	chr3	147424001	147426000	19	0.95	1.2e-11	0.53	Angpt4	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:129233001	chr8	129233001	129234000	7	0.7	1.2e-11	0.5	Entpd3;Rpl14	Signaling;Translation	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR9:18483001	chr9	18483001	18485000	15	0.75	1.3e-11	0.55	Supt3h;Znrd1-as1	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:43710001	chr15	43710001	43711000	14	1.4	1.3e-11	-0.6	Ppp2r2a	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR18:31976001	chr18	31976001	31978000	11	0.55	1.3e-11	0.63	Nr3c1;Arhgap26	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:43876001	chr8	43876001	43883000	106	1.514	1.4e-11	-0.42	Olr1337	Receptor	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:140947001	chr5	140947001	140953000	51	0.85	1.5e-11	0.64	Heyl;LOC108351027	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:51426001	chr12	51426001	51432000	90	1.5	1.5e-11	0.59	Ttc28	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:6911001	chr6	6911001	6914000	50	1.667	1.6e-11	0.47	Mta3	Development	-	TRF
+Permethrin_between	partial (10-50%)	DMR19:29769001	chr19	29769001	29771000	11	0.55	1.6e-11	0.37	Inpp4b		-	TRF
+Permethrin_between	partial (10-50%)	DMR19:46983001	chr19	46983001	46986000	60	2.0	1.6e-11	0.52	Wwox		-	TRF
+Permethrin_between	partial (10-50%)	DMR8:53832001	chr8	53832001	53833000	5	0.5	1.7e-11	0.7	LOC102556026;Ncam1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR13:111336001	chr13	111336001	111343000	79	1.129	1.7e-11	-0.35	Hhat	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR15:8968001	chr15	8968001	8972000	61	1.525	1.7e-11	0.6	Thrb	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:55644001	chr1	55644001	55664000	114	0.57	1.8e-11	0.71	LOC102556502;LOC103690993;LOC102546375;LOC108349807;RGD1561185		-	TRF
+Permethrin_between	partial (10-50%)	DMR17:21549001	chr17	21549001	21552000	44	1.467	1.8e-11	0.37	Mak	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:88911001	chr1	88911001	88913000	43	2.15	1.9e-11	0.5	Aplp1;Kirrel2;Nphs1	Protease; Proteolysis	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:82066001	chr7	82066001	82067000	2	0.2	2e-11	0.46	Rspo2		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR9:10401001	chr9	10401001	10402000	8	0.8	2e-11	0.49	Catsperd		-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR6:135120001	chr6	135120001	135123000	62	2.067	2.1e-11	-0.56	Hsp90aa1;LOC102549239	Signaling	-	-
+Permethrin_between	partial (10-50%)	DMR13:51158001	chr13	51158001	51160000	34	1.7	2.1e-11	0.45	Ppfia4		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:98484001	chr1	98484001	98485000	5	0.5	2.2e-11	0.48	Etfb;Cldnd2;Nkg7	Metabolism;Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:9710001	chr3	9710001	9715000	87	1.74	2.2e-11	0.48	Prrx2		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR17:34882001	chr17	34882001	34883000	4	0.4	2.2e-11	0.53	Irf4	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:133473001	chr7	133473001	133474000	15	1.5	2.3e-11	0.32	Cntn1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:9344001	chr6	9344001	9346000	92	4.6	2.5e-11	0.49	Srbd1	Translation	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:153881001	chr5	153881001	153883000	36	1.8	2.6e-11	0.43	Stpg1	Development	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:49407001	chr12	49407001	49408000	6	0.6	2.6e-11	0.45	Tmem211;LOC108352470		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:3698001	chr6	3698001	3702000	62	1.55	2.7e-11	0.45	Tmem178a		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:47922001	chr12	47922001	47924000	83	4.15	2.7e-11	0.51	Mvk;Mmab	Metabolism;Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:69878001	chr8	69878001	69881000	28	0.9333	2.9e-11	0.45	Megf11	Extracellular Matrix	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:20985001	chr1	20985001	20987000	58	2.9	3e-11	0.43	Epb41l2		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:277629001	chr1	277629001	277631000	54	2.7	3.1e-11	-0.61	Ccdc186;Tdrd1	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:64008001	chr10	64008001	64011000	25	0.8333	3.1e-11	0.48	Rph3al;LOC102549294		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:277884001	chr1	277884001	277885000	3	0.3	3.2e-11	0.55	Ablim1		-	TRF
+Permethrin_between	partial (10-50%)	DMR12:18100001	chr12	18100001	18103000	43	1.433	3.2e-11	0.72	RGD1566386	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:247797001	chr1	247797001	247800000	44	1.467	3.3e-11	0.47	Ermp1	Protease	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:30224001	chr12	30224001	30226000	33	1.65	3.3e-11	0.52	Gusb;Vkorc1l1	Metabolism	-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR1:278322001	chr1	278322001	278323000	18	1.8	3.4e-11	0.47	Trub1	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:164852001	chr5	164852001	164853000	19	1.9	3.4e-11	0.6	Clcn6;Mthfr	Transport;Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMRX:106530001	chrX	106530001	106534000	44	1.1	3.4e-11	-0.4	Arxes2		-	TRF
+Permethrin_between	partial (10-50%)	DMR8:14247001	chr8	14247001	14252000	86	1.72	3.5e-11	0.51	Slc36a4	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR18:25851001	chr18	25851001	25853000	41	2.05	3.6e-11	0.45	Camk4	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR18:57818001	chr18	57818001	57819000	1	0.1	3.8e-11	0.4	Htr4;Fbxo38	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:60662001	chr8	60662001	60665000	33	1.1	3.9e-11	-1.28	RGD1563578		-	TRF
+Permethrin_between	partial (10-50%)	DMR9:69278001	chr9	69278001	69280000	69	3.45	3.9e-11	0.45	Pard3b		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:255928001	chr1	255928001	255930000	57	2.85	4e-11	0.54	Ide	Protease	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR9:79508001	chr9	79508001	79509000	14	1.4	4.1e-11	0.42	Mreg		-	TRF
+Permethrin_between	partial (10-50%)	DMR20:3746001	chr20	3746001	3750000	92	2.3	4.1e-11	0.45	Cchcr1;Tcf19;Pou5f1	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:48314001	chr10	48314001	48316000	12	0.6	4.3e-11	0.49	Specc1		-	TRF
+Permethrin_between	partial (10-50%)	DMR10:67532001	chr10	67532001	67534000	49	2.45	4.3e-11	0.56	Adap2;Rnf135		-	TRF
+Permethrin_between	partial (10-50%)	DMR8:59815001	chr8	59815001	59818000	37	1.233	4.4e-11	0.52	Nrg4;LOC100360079	Growth Factors	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:80836001	chr1	80836001	80841000	77	1.54	4.5e-11	0.42	PVR;Igsf23		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR20:7778001	chr20	7778001	7783000	169	3.38	4.9e-11	0.69	Zfp523;Def6	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR15:58233001	chr15	58233001	58234000	10	1.0	5e-11	0.76	Trnae-uuc		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:52061001	chr3	52061001	52064000	49	1.633	5.3e-11	0.41	Csrnp3		-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR5:155904001	chr5	155904001	155906000	21	1.05	5.3e-11	0.53	Hspg2;Ldlrad2		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR14:86180001	chr14	86180001	86182000	31	1.55	5.4e-11	0.42	Gck	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:36198001	chr8	36198001	36199000	8	0.8	5.5e-11	0.49	Kirrel3		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR13:7070001	chr13	7070001	7071000	9	0.9	5.9e-11	0.65	Cntnap5c		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR17:88999001	chr17	88999001	89005000	66	1.1	5.9e-11	-0.36	Myo3a		-	TRF
+Permethrin_between	partial (10-50%)	DMR20:50536001	chr20	50536001	50538000	79	3.95	5.9e-11	0.4	Lin28b	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:2446001	chr3	2446001	2448000	14	0.7	6e-11	0.44	Fam166a;Tubb4b;Slc34a3;Rnf224	Cytoskeleton;Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:18473001	chr7	18473001	18475000	24	1.2	6e-11	0.44	Myo1f;LOC102547064	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:168627001	chr1	168627001	168635000	123	1.538	6.2e-11	-0.47	Olr107;Olr108;Olr109	Receptor	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:147847001	chr1	147847001	147851000	25	0.625	6.4e-11	-0.44	Cyp2c7	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:77795001	chr5	77795001	77797000	13	0.65	6.5e-11	0.31	Mup5	Transport	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:3462001	chr15	3462001	3467000	55	1.1	6.8e-11	0.46	Ap3m1;Vcl	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:50222001	chr12	50222001	50226000	66	1.65	7e-11	0.52	Sez6l;LOC102552378		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:141059001	chr1	141059001	141061000	27	1.35	7.5e-11	0.45	Abhd2	Protease	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:91094001	chr3	91094001	91096000	75	3.75	7.6e-11	0.45	RGD1309730		-	TRF
+Permethrin_between	partial (10-50%)	DMR4:129360001	chr4	129360001	129364000	41	1.025	7.9e-11	-0.38	Fam19a4		-	TRF
+Permethrin_between	partial (10-50%)	DMR4:169012001	chr4	169012001	169013000	12	1.2	7.9e-11	0.56	Fam234b;Gsg1	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR6:135808001	chr6	135808001	135809000	26	2.6	8.3e-11	0.41	Cdc42bpb	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:5643001	chr12	5643001	5645000	31	1.55	8.3e-11	0.47	Fry	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:108220001	chr15	108220001	108221000	7	0.7	8.6e-11	0.59	Dock9	Transcription	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:163413001	chr3	163413001	163415000	37	1.85	8.9e-11	0.4	Prex1	Transcription	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:22553001	chr16	22553001	22555000	32	1.6	9.1e-11	-0.63	Lpl	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR6:1361001	chr6	1361001	1362000	0	0.0	9.2e-11	0.63	Heatr5b;LOC103692530		-	TRF
+Permethrin_between	partial (10-50%)	DMR12:29142001	chr12	29142001	29144000	32	1.6	9.6e-11	0.43	Wbscr17		-	TRF
+Permethrin_between	partial (10-50%)	DMR16:60116001	chr16	60116001	60117000	15	1.5	9.7e-11	0.46	Mfhas1	Cytoskeleton	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:141108001	chr3	141108001	141110000	71	3.55	9.8e-11	0.44	Kiz		-	TRF
+Permethrin_between	partial (10-50%)	DMR2:143975001	chr2	143975001	143976000	3	0.3	1e-10	0.33	Smad9	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR13:110765001	chr13	110765001	110767000	27	1.35	1.1e-10	0.43	Traf5	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:20514001	chr2	20514001	20516000	29	1.45	1.2e-10	0.52	Ssbp2	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:238232001	chr2	238232001	238234000	29	1.45	1.2e-10	-0.52	Gstcd		-	TRF
+Permethrin_between	partial (10-50%)	DMR4:181296001	chr4	181296001	181298000	66	3.3	1.2e-10	0.55	Ppfibp1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:141755001	chr7	141755001	141757000	32	1.6	1.2e-10	-0.54	Dip2b		-	-
+Permethrin_between	partial (10-50%)	DMR16:74202001	chr16	74202001	74204000	36	1.8	1.2e-10	0.49	Ikbkb	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:21427001	chr4	21427001	21429000	19	0.95	1.3e-10	0.43	Grm3	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:49360001	chr8	49360001	49361000	16	1.6	1.3e-10	0.42	Mpzl2;Mpzl3	Cytoskeleton	-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR16:82219001	chr16	82219001	82220000	22	2.2	1.3e-10	0.48	Tubgcp3	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR17:78522001	chr17	78522001	78524000	32	1.6	1.3e-10	0.56	Fam107b		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:81290001	chr1	81290001	81292000	39	1.95	1.4e-10	0.48	Smg9;Irgc		-	-
+Permethrin_between	partial (10-50%)	DMR10:78118001	chr10	78118001	78120000	50	2.5	1.4e-10	0.57	Stxbp4;Cox11	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR11:65015001	chr11	65015001	65019000	45	1.125	1.4e-10	0.48	Maats1;Nr1i2	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:120424001	chr3	120424001	120425000	13	1.3	1.5e-10	0.5	Acoxl	Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:73003001	chr7	73003001	73005000	29	1.45	1.5e-10	0.61	Matn2	Extracellular Matrix	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:51729001	chr12	51729001	51730000	21	2.1	1.5e-10	0.67	Ttc28;LOC102553196	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR17:53446001	chr17	53446001	53447000	14	1.4	1.5e-10	-0.43	Hecw1	Proteolysis	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:114288001	chr2	114288001	114290000	33	1.65	1.6e-10	0.46	Tnik	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:10492001	chr4	10492001	10494000	35	1.75	1.6e-10	0.57	Gsap	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR19:57474001	chr19	57474001	57475000	31	3.1	1.6e-10	0.46	Ttc13;Arv1		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:44289001	chr1	44289001	44290000	11	1.1	1.7e-10	-0.7	Tiam2		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:45058001	chr2	45058001	45060000	20	1.0	1.7e-10	0.71	Gzmk	Protease	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:118117001	chr3	118117001	118119000	22	1.1	1.7e-10	0.53	Cops2		-	TRF
+Permethrin_between	partial (10-50%)	DMR3:149859001	chr3	149859001	149860000	2	0.2	1.7e-10	0.66	Cdk5rap1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:41668001	chr4	41668001	41670000	15	0.75	1.7e-10	0.5	Foxp2		-	TRF
+Permethrin_between	partial (10-50%)	DMR4:156828001	chr4	156828001	156830000	35	1.75	1.8e-10	-0.4	RGD1307916		-	TRF
+Permethrin_between	partial (10-50%)	DMR6:145926001	chr6	145926001	145927000	26	2.6	1.8e-10	0.46	Dnah11	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:22224001	chr8	22224001	22225000	9	0.9	1.8e-10	0.81	Pde4a	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:10324001	chr12	10324001	10325000	21	2.1	1.8e-10	0.65	Wasf3	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:16845001	chr1	16845001	16846000	13	1.3	1.9e-10	0.47	Hbs1l	Translation	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:74034001	chr5	74034001	74040000	193	3.217	1.9e-10	0.37	Frrs1l;Epb41l4b		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:224333001	chr1	224333001	224340000	64	0.9143	2e-10	-0.41	UST4r	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR11:70996001	chr11	70996001	70998000	36	1.8	2.1e-10	0.4	Iqcg	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR20:3633001	chr20	3633001	3637000	52	1.3	2.1e-10	0.38	CB741658		-	TRF
+Permethrin_between	partial (10-50%)	DMR12:40049001	chr12	40049001	40053000	76	1.9	2.2e-10	0.43	Cux2	Development	-	TRF
+Permethrin_between	partial (10-50%)	DMR13:96866001	chr13	96866001	96867000	9	0.9	2.2e-10	0.36	Kif26b	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR15:54523001	chr15	54523001	54526000	29	0.9667	2.2e-10	-0.36	Fndc3a	Proteolysis	-	TRF
+Permethrin_between	partial (10-50%)	DMR16:83592001	chr16	83592001	83593000	4	0.4	2.2e-10	0.57	Col4a1	Extracellular Matrix	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:258906001	chr2	258906001	258908000	35	1.75	2.3e-10	0.57	St6galnac5;Adgrl2	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:21664001	chr3	21664001	21665000	10	1.0	2.3e-10	0.5	Rc3h2		-	TRF
+Permethrin_between	partial (10-50%)	DMR5:146857001	chr5	146857001	146861000	80	2.0	2.3e-10	0.52	Phc2	Epigenetic	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:168778001	chr5	168778001	168780000	27	1.35	2.3e-10	0.46	Camta1	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR18:71193001	chr18	71193001	71195000	55	2.75	2.3e-10	0.39	Dym		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:23879001	chr12	23879001	23880000	14	1.4	2.4e-10	0.44	Srrm3		-	-
+Permethrin_between	partial (10-50%)	DMR18:70258001	chr18	70258001	70259000	8	0.8	2.4e-10	0.47	Mbd1;Cfap53		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:7291001	chr3	7291001	7293000	25	1.25	2.6e-10	0.5	Ak8	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:145378001	chr5	145378001	145379000	13	1.3	2.9e-10	0.57	Gja4	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:5673001	chr16	5673001	5674000	18	1.8	3e-10	0.35	Cacna2d3	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:221746001	chr1	221746001	221748000	52	2.6	3.1e-10	0.52	Sf1;Pygm	Translation;Golgi	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:50404001	chr8	50404001	50405000	12	1.2	3.1e-10	0.42	Sik3	Signaling	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:74764001	chr16	74764001	74766000	23	1.15	3.1e-10	0.44	Ckap2	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR7:26565001	chr7	26565001	26566000	18	1.8	3.4e-10	-0.51	Slc41a2;LOC103692827	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:9488001	chr12	9488001	9490000	21	1.05	3.4e-10	0.5	Pdx1		-	TRF
+Permethrin_between	partial (10-50%)	DMR16:22076001	chr16	22076001	22092000	111	0.6937	3.4e-10	0.27	RGD1563748;RGD1564941		-	-
+Permethrin_between	partial (10-50%)	DMR1:55234001	chr1	55234001	55239000	39	0.78	3.5e-10	0.3	RGD1561667	Signaling	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:181886001	chr4	181886001	181888000	52	2.6	3.5e-10	0.4	Ccdc91		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:199455001	chr1	199455001	199456000	19	1.9	3.6e-10	0.49	Trim72	Proteolysis	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:108098001	chr10	108098001	108101000	37	1.233	3.6e-10	0.46	Ccdc40;Enpp7		-	TRF,Simple_repeat,Low_complexity
+Permethrin_between	partial (10-50%)	DMR5:160491001	chr5	160491001	160493000	33	1.65	3.7e-10	0.46	Fhad1		-	TRF
+Permethrin_between	partial (10-50%)	DMR11:36529001	chr11	36529001	36530000	5	0.5	3.7e-10	0.45	Lca5l		-	TRF
+Permethrin_between	partial (10-50%)	DMR3:26885001	chr3	26885001	26887000	10	0.5	3.8e-10	0.45	Lrp1b		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:156132001	chr4	156132001	156139000	103	1.471	3.8e-10	-0.36	Clec4b2	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:174470001	chr1	174470001	174471000	14	1.4	4e-10	-0.42	Scube2	Extracellular Matrix	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMRX:49714001	chrX	49714001	49715000	12	1.2	4.2e-10	-0.33	Srsf8;LOC103690857	Translation	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:208788001	chr2	208788001	208795000	86	1.229	4.4e-10	-0.34	Chia	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR9:67324001	chr9	67324001	67326000	28	1.4	4.6e-10	0.58	Raph1	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:278822001	chr1	278822001	278827000	50	1.0	4.8e-10	0.55	Atrnl1;LOC108349827	Extracellular Matrix	-	TRF
+Permethrin_between	partial (10-50%)	DMR6:123247001	chr6	123247001	123248000	13	1.3	4.8e-10	0.61	Foxn3		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR14:9189001	chr14	9189001	9192000	54	1.8	4.8e-10	0.5	Wdfy3		-	-
+Permethrin_between	partial (10-50%)	DMR8:131832001	chr8	131832001	131834000	11	0.55	4.9e-10	0.56	Topaz1		-	TRF
+Permethrin_between	partial (10-50%)	DMR4:155426001	chr4	155426001	155429000	37	1.233	5e-10	0.59	Gdf3;Dppa3	Growth Factors	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR11:75661001	chr11	75661001	75663000	21	1.05	5e-10	0.43	Fgf12	Growth Factors	-	-
+Permethrin_between	partial (10-50%)	DMR14:78234001	chr14	78234001	78236000	17	0.85	5.5e-10	0.63	Evc		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:7639001	chr6	7639001	7646000	97	1.386	5.6e-10	-0.33	Thada	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR7:9419001	chr7	9419001	9421000	23	1.15	5.7e-10	-0.48	Olr1068	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR13:73425001	chr13	73425001	73429000	52	1.3	5.7e-10	0.61	LOC102554128;Qsox1	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:251879001	chr2	251879001	251880000	17	1.7	5.8e-10	0.29	Syde2	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR6:7920001	chr6	7920001	7923000	43	1.433	5.8e-10	0.75	Dync2li1	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR13:89780001	chr13	89780001	89784000	49	1.225	5.8e-10	0.44	Nectin4;Arhgap30	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR14:54905001	chr14	54905001	54907000	14	0.7	5.8e-10	0.42	Pcdh7;LOC103693027	Cytoskeleton	-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR3:164761001	chr3	164761001	164762000	13	1.3	5.9e-10	0.41	Fam65c		-	TRF
+Permethrin_between	partial (10-50%)	DMR8:48598001	chr8	48598001	48600000	24	1.2	6.1e-10	0.44	Nlrx1;Abcg4	Cytoskeleton;Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:6733001	chr12	6733001	6734000	7	0.7	6.1e-10	0.42	Medag		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:250992001	chr1	250992001	250994000	15	0.75	6.2e-10	0.4	Nutf2-ps1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:3418001	chr5	3418001	3419000	28	2.8	6.2e-10	0.61	Kcnb2	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR20:13926001	chr20	13926001	13928000	9	0.45	6.2e-10	0.46	Cabin1;LOC102556116	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR6:136544001	chr6	136544001	136546000	31	1.55	6.3e-10	0.5	Tdrd9;LOC691437;Rd3l	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:128058001	chr8	128058001	128060000	43	2.15	6.3e-10	0.35	Xylb	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR20:54191001	chr20	54191001	54192000	12	1.2	6.3e-10	-0.37	Grik2	Receptor	-	TRF
+Permethrin_between	partial (10-50%)	DMR7:141829001	chr7	141829001	141832000	69	2.3	6.4e-10	0.44	Dip2b		-	TRF
+Permethrin_between	partial (10-50%)	DMR18:79390001	chr18	79390001	79391000	8	0.8	6.5e-10	0.4	Mbp	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:85780001	chr10	85780001	85782000	33	1.65	7e-10	0.38	Lasp1;LOC108352127		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:220719001	chr1	220719001	220720000	16	1.6	7.1e-10	0.52	Catsper1;Cst6	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR20:30363001	chr20	30363001	30365000	36	1.8	7.1e-10	0.45	Unc5b	Receptor	-	TRF
+Permethrin_between	partial (10-50%)	DMR15:37576001	chr15	37576001	37577000	13	1.3	7.2e-10	0.38	Cryl1	Metabolism	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:3036001	chr15	3036001	3037000	30	3.0	7.9e-10	0.4	Adk		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:73043001	chr10	73043001	73045000	8	0.4	8.2e-10	0.7	Bcas3		-	TRF
+Permethrin_between	partial (10-50%)	DMR20:7316001	chr20	7316001	7320000	43	1.075	8.2e-10	0.49	Spdef;LOC499407	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR6:9910001	chr6	9910001	9913000	60	2.0	8.4e-10	0.52	Prkce;LOC102557388	Signaling	-	-
+Permethrin_between	partial (10-50%)	DMR6:28613001	chr6	28613001	28615000	19	0.95	8.4e-10	0.41	Adcy3		-	TRF
+Permethrin_between	partial (10-50%)	DMR20:16441001	chr20	16441001	16448000	96	1.371	8.5e-10	-0.36	NEWGENE_1590969		-	TRF
+Permethrin_between	partial (10-50%)	DMR4:157884001	chr4	157884001	157885000	14	1.4	8.6e-10	0.42	Tnfrsf1a;Plekhg6	Receptor	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:158085001	chr4	158085001	158087000	28	1.4	8.7e-10	0.45	Vwf		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:245492001	chr1	245492001	245499000	75	1.071	9e-10	-0.37	Pum3		-	TRF
+Permethrin_between	partial (10-50%)	DMR14:60905001	chr14	60905001	60908000	32	1.067	9e-10	0.29	Ccdc149		-	TRF
+Permethrin_between	partial (10-50%)	DMR3:95995001	chr3	95995001	95997000	29	1.45	9.2e-10	0.42	Immp1l	Protease	-	TRF
+Permethrin_between	partial (10-50%)	DMR6:9544001	chr6	9544001	9546000	23	1.15	9.4e-10	0.62	Prkce	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR20:5005001	chr20	5005001	5008000	90	3.0	9.4e-10	0.58	Vars;Vwa7		-	TRF
+Permethrin_between	partial (10-50%)	DMR3:66756001	chr3	66756001	66757000	10	1.0	1e-09	0.57	Ppp1r1c	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:164797001	chr5	164797001	164800000	40	1.333	1e-09	0.44	Nppb;Nppa		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:125862001	chr6	125862001	125863000	19	1.9	1e-09	-0.5	Atxn3;Ndufb1;LOC103692691;LOC100911956;Cpsf2	Epigenetic;Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR7:71958001	chr7	71958001	71960000	15	0.75	1e-09	0.25	Cpq	Protease	-	TRF
+Permethrin_between	partial (10-50%)	DMR19:19379001	chr19	19379001	19381000	14	0.7	1e-09	0.41	Nod2	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR19:46756001	chr19	46756001	46757000	4	0.4	1e-09	0.37	Wwox		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:14526001	chr3	14526001	14527000	20	2.0	1.1e-09	0.39	Stom;LOC108350355	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:80702001	chr7	80702001	80704000	16	0.8	1.1e-09	0.52	Oxr1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR11:30597001	chr11	30597001	30604000	104	1.486	1.1e-09	0.39	Hunk		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR11:30669001	chr11	30669001	30671000	24	1.2	1.1e-09	0.29	Hunk		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:45079001	chr12	45079001	45080000	3	0.3	1.1e-09	0.34	Taok3	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:148237001	chr5	148237001	148238000	10	1.0	1.2e-09	0.49	Adgrb2	Signaling	-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR10:43170001	chr10	43170001	43172000	40	2.0	1.2e-09	0.45	Galnt10	Golgi	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR19:15214001	chr19	15214001	15216000	16	0.8	1.2e-09	0.81	Ces1d	Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:178060001	chr1	178060001	178061000	63	6.3	1.3e-09	0.43	Arntl	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:220891001	chr1	220891001	220894000	66	2.2	1.3e-09	0.4	Snx32;LOC102551929;LOC102556290	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:162032001	chr3	162032001	162036000	49	1.225	1.3e-09	0.38	Zfp663	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:151618001	chr5	151618001	151620000	32	1.6	1.3e-09	0.41	Slc9a1	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:165360001	chr5	165360001	165363000	58	1.933	1.3e-09	0.46	Mtor	Signaling	-	-
+Permethrin_between	partial (10-50%)	DMR5:168666001	chr5	168666001	168668000	55	2.75	1.3e-09	0.59	Camta1	Transcription	-	TRF,Simple_repeat,Low_complexity
+Permethrin_between	partial (10-50%)	DMR6:104348001	chr6	104348001	104350000	12	0.6	1.3e-09	0.63	Plekhd1	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR9:15548001	chr9	15548001	15551000	65	2.167	1.3e-09	0.49	RGD1561662		-	TRF
+Permethrin_between	partial (10-50%)	DMR9:79567001	chr9	79567001	79574000	87	1.243	1.3e-09	-0.38	Mreg;LOC108351947		-	TRF
+Permethrin_between	partial (10-50%)	DMR10:91247001	chr10	91247001	91249000	14	0.7	1.3e-09	0.45	Fmnl1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:44731001	chr12	44731001	44732000	9	0.9	1.3e-09	0.41	Ksr2	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR13:91205001	chr13	91205001	91209000	94	2.35	1.3e-09	0.43	LOC103693683;Trnag-ucc;LOC108352576;Trnag-gcc		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR18:4188001	chr18	4188001	4190000	26	1.3	1.3e-09	0.58	Osbpl1a		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:63674001	chr1	63674001	63678000	45	1.125	1.4e-09	-0.32	Lilrc2	Immune	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:128597001	chr1	128597001	128600000	57	1.9	1.4e-09	0.5	Lrrc28;Ttc23		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:24154001	chr2	24154001	24159000	67	1.34	1.4e-09	0.49	Ap3b1	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR9:94130001	chr9	94130001	94133000	61	2.033	1.4e-09	0.61	Dis3l2	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:62250001	chr10	62250001	62252000	13	0.65	1.4e-09	0.4	Serpinf1	Protease; Proteolysis	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR14:45697001	chr14	45697001	45701000	73	1.825	1.4e-09	0.42	Tbc1d1	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:211959001	chr1	211959001	211960000	35	3.5	1.5e-09	0.41	Cfap46		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:9900001	chr4	9900001	9902000	30	1.5	1.5e-09	0.69	Dnajc2;Pmpcb	Transcription;Protease	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:145052001	chr6	145052001	145056000	48	1.2	1.5e-09	0.45	Ptprn2	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:109461001	chr10	109461001	109465000	86	2.15	1.5e-09	0.57	Bahcc1	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR16:71259001	chr16	71259001	71260000	35	3.5	1.5e-09	0.37	Letm2;Fgfr1	Transport;Receptor	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR18:61073001	chr18	61073001	61075000	15	0.75	1.5e-09	0.38	Alpk2	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR19:46793001	chr19	46793001	46796000	43	1.433	1.5e-09	0.47	Wwox		-	TRF
+Permethrin_between	partial (10-50%)	DMR20:12340001	chr20	12340001	12343000	86	2.867	1.5e-09	0.46	Col18a1;Slc19a1	Extracellular Matrix;Transport	-	-
+Permethrin_between	partial (10-50%)	DMR20:54167001	chr20	54167001	54168000	9	0.9	1.5e-09	0.57	Grik2	Receptor	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:144866001	chr5	144866001	144870000	53	1.325	1.6e-09	0.4	LOC100294508;Zmym4	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR17:76731001	chr17	76731001	76733000	14	0.7	1.6e-09	0.51	Camk1d	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:244161001	chr2	244161001	244162000	15	1.5	1.7e-09	0.49	Tspan5		-	TRF
+Permethrin_between	partial (10-50%)	DMR5:60048001	chr5	60048001	60050000	26	1.3	1.7e-09	0.44	Pax5		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:5765001	chr10	5765001	5766000	15	1.5	1.7e-09	0.45	Grin2a	Receptor	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR14:44555001	chr14	44555001	44556000	5	0.5	1.7e-09	0.45	Klb;LOC108352748		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR17:53515001	chr17	53515001	53520000	74	1.48	1.7e-09	-0.35	Hecw1	Proteolysis	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:55232001	chr8	55232001	55234000	20	1.0	1.8e-09	0.41	Alg9	Golgi	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:5474001	chr10	5474001	5476000	29	1.45	1.8e-09	0.53	Emp2;Atf7ip2	Cytoskeleton;Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR17:76132001	chr17	76132001	76133000	22	2.2	1.8e-09	0.4	Proser2		-	TRF
+Permethrin_between	partial (10-50%)	DMR3:113037001	chr3	113037001	113039000	20	1.0	1.9e-09	0.45	Tgm7l1;Tgm7	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:147119001	chr5	147119001	147121000	34	1.7	1.9e-09	0.46	Azin2	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR15:80723001	chr15	80723001	80730000	74	1.057	1.9e-09	-0.39	Klhl1	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:2481001	chr5	2481001	2482000	3	0.3	2e-09	0.59	Stau2;LOC102555040		-	TRF
+Permethrin_between	partial (10-50%)	DMR5:2614001	chr5	2614001	2617000	88	2.933	2e-09	0.51	Rdh10		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:108621001	chr6	108621001	108623000	18	0.9	2e-09	0.48	Arel1	Proteolysis	-	TRF
+Permethrin_between	partial (10-50%)	DMR6:110365001	chr6	110365001	110367000	29	1.45	2e-09	0.38	Esrrb		-	TRF
+Permethrin_between	partial (10-50%)	DMR10:18891001	chr10	18891001	18893000	31	1.55	2e-09	0.43	Kcnip1		-	TRF
+Permethrin_between	partial (10-50%)	DMR12:37021001	chr12	37021001	37025000	126	3.15	2e-09	0.47	Ncor2	Epigenetic	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR17:9788001	chr17	9788001	9789000	10	1.0	2e-09	0.47	Rgs14;Lman2	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR19:57336001	chr19	57336001	57344000	127	1.587	2e-09	0.44	Agt;Capn9	Protease;Proteolysis;Protease	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:54041001	chr1	54041001	54046000	34	0.68	2.1e-09	0.29	RGD1560718;LOC102552087	Signaling	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:192389001	chr1	192389001	192391000	30	1.5	2.1e-09	0.29	Prkcb	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:229217001	chr2	229217001	229219000	12	0.6	2.1e-09	0.58	Ndst4	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:143787001	chr7	143787001	143791000	38	0.95	2.1e-09	0.49	Csad	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:47471001	chr8	47471001	47473000	121	6.05	2.1e-09	0.44	Pou2f3		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR17:9593001	chr17	9593001	9595000	17	0.85	2.1e-09	0.37	Fam193b		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR18:40998001	chr18	40998001	41003000	55	1.1	2.1e-09	-0.36	Arl14epl	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:4809001	chr2	4809001	4817000	80	1.0	2.2e-09	-0.39	Olr206;Olr205	Receptor	-	TRF
+Permethrin_between	partial (10-50%)	DMR11:84496001	chr11	84496001	84499000	53	1.767	2.2e-09	0.45	Yeats2;Abcc5;Cyp2ab1	Transcription;Transport;Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR16:74336001	chr16	74336001	74337000	16	1.6	2.2e-09	0.43	Slc20a2	Transport	-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR1:191387001	chr1	191387001	191389000	26	1.3	2.3e-09	0.56	Hs3st2	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR7:37177001	chr7	37177001	37184000	86	1.229	2.3e-09	-0.44	Eea1;Plekhg7	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR7:58834001	chr7	58834001	58838000	33	0.825	2.3e-09	0.47	Tspan8		-	TRF
+Permethrin_between	partial (10-50%)	DMR14:102100001	chr14	102100001	102104000	79	1.975	2.3e-09	0.41	Olr1806-ps		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:278944001	chr1	278944001	278946000	18	0.9	2.4e-09	0.41	Atrnl1	Extracellular Matrix	-	TRF
+Permethrin_between	partial (10-50%)	DMR6:92137001	chr6	92137001	92140000	48	1.6	2.4e-09	-0.56	Map4k5		-	TRF
+Permethrin_between	partial (10-50%)	DMR10:5235001	chr10	5235001	5237000	22	1.1	2.4e-09	0.55	Ciita		-	TRF
+Permethrin_between	partial (10-50%)	DMR10:89938001	chr10	89938001	89940000	76	3.8	2.4e-09	0.38	RGD1565533;Mpp3	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR20:12076001	chr20	12076001	12079000	59	1.967	2.4e-09	-0.41	Adarb1	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:15701001	chr1	15701001	15703000	67	3.35	2.5e-09	0.42	Map7	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:174852001	chr4	174852001	174856000	51	1.275	2.5e-09	0.73	Aebp2		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:10481001	chr6	10481001	10482000	21	2.1	2.5e-09	0.46	Tmem247		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:135903001	chr7	135903001	135905000	32	1.6	2.5e-09	0.26	Tmem117		-	TRF
+Permethrin_between	partial (10-50%)	DMR15:45533001	chr15	45533001	45535000	18	0.9	2.5e-09	0.41	Gucy1b2	Signaling	-	-
+Permethrin_between	partial (10-50%)	DMR1:13390001	chr1	13390001	13392000	51	2.55	2.6e-09	0.47	Ccdc28a;LOC102549233	Receptor	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:32405001	chr1	32405001	32406000	41	4.1	2.6e-09	0.54	Lpcat1	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:113364001	chr2	113364001	113365000	11	1.1	2.6e-09	0.55	Fndc3b	Proteolysis	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:167452001	chr5	167452001	167454000	10	0.5	2.6e-09	0.39	Rere		-	TRF
+Permethrin_between	partial (10-50%)	DMR8:123033001	chr8	123033001	123037000	76	1.9	2.6e-09	0.57	LOC108351788;Osbpl10		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:112448001	chr1	112448001	112456000	84	1.05	2.7e-09	-0.32	Gabrg3	Ion Channel	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:110692001	chr10	110692001	110693000	19	1.9	2.7e-09	0.32	Tbcd;Znf750	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMRX:139290001	chrX	139290001	139291000	22	2.2	2.7e-09	-0.38	MGC114492;LOC102550607	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:170262001	chr3	170262001	170263000	27	2.7	2.8e-09	0.42	Mc3r;LOC102549927	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:94768001	chr10	94768001	94772000	73	1.825	2.8e-09	0.53	Tex2		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:100328001	chr1	100328001	100333000	84	1.68	2.9e-09	0.47	Shank1		-	-
+Permethrin_between	partial (10-50%)	DMR5:153615001	chr5	153615001	153617000	21	1.05	3.1e-09	0.39	Clic4	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:115533001	chr6	115533001	115534000	6	0.6	3.1e-09	0.32	Ston2	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:18330001	chr10	18330001	18332000	29	1.45	3.1e-09	-0.51	Ranbp17	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:106844001	chr6	106844001	106846000	43	2.15	3.2e-09	0.39	Dpf3	Epigenetic	-	TRF
+Permethrin_between	partial (10-50%)	DMR13:110278001	chr13	110278001	110281000	43	1.433	3.2e-09	0.46	Ints7;LOC108352606		-	TRF
+Permethrin_between	partial (10-50%)	DMR19:20240001	chr19	20240001	20241000	15	1.5	3.2e-09	0.44	Zfp423		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:21021001	chr1	21021001	21022000	3	0.3	3.3e-09	0.56	Epb41l2		-	TRF
+Permethrin_between	partial (10-50%)	DMR4:179796001	chr4	179796001	179802000	84	1.4	3.3e-09	-0.31	Lmntd1;LOC108350787		-	TRF
+Permethrin_between	partial (10-50%)	DMR11:68386001	chr11	68386001	68387000	10	1.0	3.3e-09	0.5	Sema5b	Signaling	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:73846001	chr1	73846001	73849000	24	0.8	3.4e-09	-0.6	Lair1	Immune	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:142901001	chr1	142901001	142908000	123	1.757	3.4e-09	0.38	Alpk3;LOC102555867	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR9:27145001	chr9	27145001	27148000	26	0.8667	3.4e-09	0.53	Tram2		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:2660001	chr12	2660001	2661000	12	1.2	3.4e-09	0.6	LOC103690865;Cd209f	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR17:53816001	chr17	53816001	53824000	125	1.562	3.4e-09	-0.38	Arid4b	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR7:12072001	chr7	12072001	12074000	15	0.75	3.5e-09	0.4	Atp8b3	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR18:65508001	chr18	65508001	65513000	90	1.8	3.5e-09	-0.38	Tcf4	Transcription	-	-
+Permethrin_between	partial (10-50%)	DMR8:111670001	chr8	111670001	111672000	22	1.1	3.6e-09	0.41	Rab6b;Srprb	Transport	-	-
+Permethrin_between	partial (10-50%)	DMR10:91996001	chr10	91996001	91997000	14	1.4	3.6e-09	0.41	Nsf	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:141749001	chr7	141749001	141751000	52	2.6	3.7e-09	0.53	Dip2b		-	TRF
+Permethrin_between	partial (10-50%)	DMR20:34871001	chr20	34871001	34875000	46	1.15	3.7e-09	0.47	Mcm9	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:210853001	chr2	210853001	210854000	22	2.2	3.9e-09	0.37	Ampd2	Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:7652001	chr4	7652001	7654000	31	1.55	3.9e-09	0.42	Fam126a		-	TRF
+Permethrin_between	partial (10-50%)	DMR5:161071001	chr5	161071001	161073000	24	1.2	3.9e-09	0.56	Kazn		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:266794001	chr1	266794001	266799000	71	1.42	4e-09	0.41	Ina		-	TRF
+Permethrin_between	partial (10-50%)	DMR7:78154001	chr7	78154001	78158000	25	0.625	4e-09	-0.48	Rims2	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR11:86758001	chr11	86758001	86761000	78	2.6	4e-09	0.44	Arvcf	Cytoskeleton	-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR5:169640001	chr5	169640001	169643000	80	2.667	4.1e-09	0.52	Kcnab2;LOC500594;Nphp4	Translation	-	TRF
+Permethrin_between	partial (10-50%)	DMR9:40001001	chr9	40001001	40005000	31	0.775	4.1e-09	0.59	Khdrbs2	Translation	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:140379001	chr3	140379001	140380000	6	0.6	4.2e-09	0.51	Cfap61		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:168096001	chr5	168096001	168099000	60	2.0	4.2e-09	0.4	Per3	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:180469001	chr4	180469001	180473000	58	1.45	4.3e-09	0.46	Itpr2	Ion Channel	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:29214001	chr12	29214001	29217000	69	2.3	4.3e-09	-0.49	Wbscr17;LOC103690026		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:47308001	chr1	47308001	47309000	9	0.9	4.4e-09	0.57	Ezr	Cytoskeleton	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:124552001	chr7	124552001	124555000	35	1.167	4.4e-09	0.55	Scube1	Extracellular Matrix	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:110737001	chr6	110737001	110738000	26	2.6	4.5e-09	0.46	Lrrc74a		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:12488001	chr15	12488001	12490000	72	3.6	4.5e-09	0.41	Atxn7		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:5831001	chr3	5831001	5832000	8	0.8	4.6e-09	0.58	Vav2		-	TRF
+Permethrin_between	partial (10-50%)	DMR12:49483001	chr12	49483001	49486000	68	2.267	4.6e-09	0.62	RGD1306556		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR18:60634001	chr18	60634001	60636000	35	1.75	4.6e-09	0.39	Nedd4l;LOC108353172	Proteolysis	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR13:108705001	chr13	108705001	108707000	32	1.6	4.7e-09	0.39	Ptpn14	Signaling	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMRX:156296001	chrX	156296001	156303000	110	1.571	4.7e-09	-0.37	G6pd		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:15923001	chr1	15923001	15926000	55	1.833	4.8e-09	0.45	Pde7b	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:123465001	chr2	123465001	123467000	11	0.55	4.8e-09	0.37	Trpc3	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:22990001	chr4	22990001	22992000	19	0.95	4.8e-09	0.47	Adam22	Protease	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:129303001	chr5	129303001	129306000	31	1.033	4.9e-09	-0.38	Rnf11		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR13:21871001	chr13	21871001	21872000	12	1.2	4.9e-09	-0.36	Cntnap5b		-	TRF
+Permethrin_between	partial (10-50%)	DMR20:10815001	chr20	10815001	10816000	34	3.4	4.9e-09	0.5	Hsf2bp		-	TRF
+Permethrin_between	partial (10-50%)	DMR5:61475001	chr5	61475001	61476000	3	0.3	5e-09	0.6	RGD1305807;Ccdc180		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:206275001	chr2	206275001	206276000	10	1.0	5.1e-09	-0.58	Hipk1;LOC108350077;Dclre1b	Transcription	-	-
+Permethrin_between	partial (10-50%)	DMR5:9005001	chr5	9005001	9008000	28	0.9333	5.1e-09	-0.55	Mcmdc2;LOC102555954	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR7:80695001	chr7	80695001	80697000	21	1.05	5.1e-09	0.46	Oxr1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:77875001	chr1	77875001	77878000	34	1.133	5.2e-09	0.59	Ehd2;Gltscr1;LOC103691043	Transport	-	TRF,Satellite
+Permethrin_between	partial (10-50%)	DMR1:175143001	chr1	175143001	175145000	30	1.5	5.2e-09	0.39	Sbf2	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:105702001	chr10	105702001	105704000	37	1.85	5.2e-09	0.31	St6galnac1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:62489001	chr5	62489001	62491000	36	1.8	5.3e-09	-0.52	Gabbr2	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:54081001	chr10	54081001	54083000	13	0.65	5.3e-09	0.53	Gas7	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR14:107031001	chr14	107031001	107035000	28	0.7	5.4e-09	0.43	Ehbp1;LOC108352811;LOC102550584		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR18:6950001	chr18	6950001	6952000	37	1.85	5.4e-09	0.37	Chst9	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR19:11658001	chr19	11658001	11660000	18	0.9	5.4e-09	0.44	Gnao1;LOC108348879	Signaling	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:15711001	chr1	15711001	15716000	83	1.66	5.6e-09	0.42	Map7	Cytoskeleton	-	-
+Permethrin_between	partial (10-50%)	DMR4:163076001	chr4	163076001	163079000	26	0.8667	5.6e-09	-0.34	RGD1564770		-	TRF
+Permethrin_between	partial (10-50%)	DMR4:144652001	chr4	144652001	144654000	41	2.05	5.7e-09	0.33	LOC102548080;Srgap3	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:97602001	chr8	97602001	97604000	40	2.0	5.8e-09	0.41	Tbc1d2b	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR13:111282001	chr13	111282001	111284000	27	1.35	5.8e-09	0.47	Hhat	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR17:87307001	chr17	87307001	87312000	59	1.18	5.8e-09	0.55	Etl4		-	TRF
+Permethrin_between	partial (10-50%)	DMR8:30676001	chr8	30676001	30682000	91	1.517	5.9e-09	-0.33	Ntm	Immune	-	TRF
+Permethrin_between	partial (10-50%)	DMR7:130514001	chr7	130514001	130517000	39	1.3	6e-09	0.65	Shank3		-	TRF
+Permethrin_between	partial (10-50%)	DMR9:17740001	chr9	17740001	17741000	24	2.4	6e-09	0.44	Capn11	Protease	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:100774001	chr1	100774001	100776000	30	1.5	6.1e-09	0.43	Vrk3	Signaling	-	-
+Permethrin_between	partial (10-50%)	DMR5:117644001	chr5	117644001	117649000	31	0.62	6.1e-09	-0.47	Dock7	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR7:133000001	chr7	133000001	133001000	4	0.4	6.1e-09	0.51	Lrrk2	Cytoskeleton	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:73210001	chr8	73210001	73211000	26	2.6	6.1e-09	0.45	Tln2		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:141645001	chr1	141645001	141647000	26	1.3	6.2e-09	0.45	Ap3s2	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:52341001	chr1	52341001	52344000	32	1.067	6.4e-09	0.39	MGC94891		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:13881001	chr1	13881001	13883000	29	1.45	6.5e-09	-0.5	Arfgef3	Transcription	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:130327001	chr8	130327001	130331000	69	1.725	6.5e-09	0.58	Sec22c		-	TRF
+Permethrin_between	partial (10-50%)	DMR9:8105001	chr9	8105001	8107000	10	0.5	6.5e-09	-0.6	Adgre4	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR17:48432001	chr17	48432001	48439000	72	1.029	6.6e-09	-0.44	Amph		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:46574001	chr1	46574001	46576000	37	1.85	6.7e-09	0.36	Zdhhc14		-	TRF
+Permethrin_between	partial (10-50%)	DMR5:148940001	chr5	148940001	148944000	47	1.175	6.8e-09	0.63	Sdc3	Receptor	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:107637001	chr8	107637001	107639000	31	1.55	6.8e-09	0.51	Mras	Signaling	-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR9:93291001	chr9	93291001	93293000	30	1.5	6.8e-09	0.39	Armc9;LOC102548542	Cytoskeleton	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:33849001	chr8	33849001	33850000	16	1.6	6.9e-09	-0.42	Ets1	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:99389001	chr4	99389001	99395000	80	1.333	7e-09	-0.26	Rnf103	Proteolysis	-	TRF
+Permethrin_between	partial (10-50%)	DMR18:37208001	chr18	37208001	37209000	46	4.6	7e-09	0.63	Ppp2r2b	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:132270001	chr6	132270001	132271000	29	2.9	7.1e-09	0.46	Cyp46a1	Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:123396001	chr7	123396001	123399000	100	3.333	7.1e-09	0.48	Srebf2		-	TRF
+Permethrin_between	partial (10-50%)	DMR9:14784001	chr9	14784001	14787000	38	1.267	7.1e-09	0.46	Ncr2		-	-
+Permethrin_between	partial (10-50%)	DMR15:101169001	chr15	101169001	101170000	9	0.9	7.1e-09	0.43	Gpc5		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR20:4400001	chr20	4400001	4402000	42	2.1	7.1e-09	0.39	Stk19;Ppt2;Prrt1;Fkbpl	Golgi;Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:116326001	chr2	116326001	116328000	31	1.55	7.3e-09	0.4	Lrrc31		-	-
+Permethrin_between	partial (10-50%)	DMR3:143044001	chr3	143044001	143045000	14	1.4	7.3e-09	0.49	Napb	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:51625001	chr12	51625001	51626000	9	0.9	7.3e-09	-0.5	Ttc28	Cytoskeleton	-	-
+Permethrin_between	partial (10-50%)	DMR1:276441001	chr1	276441001	276444000	40	1.333	7.4e-09	0.46	Vti1a	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:226323001	chr1	226323001	226326000	27	0.9	7.6e-09	0.63	Dagla	Metabolism	-	-
+Permethrin_between	partial (10-50%)	DMR3:80121001	chr3	80121001	80123000	18	0.9	7.7e-09	0.58	RGD1309540		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:141372001	chr7	141372001	141373000	12	1.2	7.7e-09	0.41	Smarcd1;Gpd1;Cox14	Epigenetic;Metabolism;Transcription	-	-
+Permethrin_between	partial (10-50%)	DMR8:110805001	chr8	110805001	110806000	17	1.7	7.9e-09	0.37	Ephb1	Receptor	-	Satellite
+Permethrin_between	partial (10-50%)	DMR4:179896001	chr4	179896001	179901000	112	2.24	8e-09	0.36	Lmntd1;LOC108350789;Tuba3b		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:24801001	chr12	24801001	24805000	53	1.325	8.1e-09	0.4	Wbscr28		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:104051001	chr15	104051001	104053000	22	1.1	8.2e-09	0.6	Cldn10	Cell Junction	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:171449001	chr5	171449001	171451000	40	2.0	8.3e-09	0.44	Wrap73;Tprg1l		-	-
+Permethrin_between	partial (10-50%)	DMR3:9919001	chr3	9919001	9920000	14	1.4	8.4e-09	0.48	Fnbp1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:46752001	chr12	46752001	46756000	91	2.275	8.6e-09	0.33	Gcn1l1		-	TRF
+Permethrin_between	partial (10-50%)	DMR3:149117001	chr3	149117001	149119000	29	1.45	8.7e-09	-0.56	Commd7		-	-
+Permethrin_between	partial (10-50%)	DMR15:3470001	chr15	3470001	3473000	40	1.333	8.7e-09	0.56	Vcl		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:63139001	chr8	63139001	63143000	54	1.35	8.8e-09	0.46	Tbc1d21	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR11:73744001	chr11	73744001	73746000	27	1.35	8.8e-09	0.45	Tmem44;LOC102548792		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:111236001	chr8	111236001	111237000	13	1.3	8.9e-09	0.38	Amotl2;LOC102549628		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:7300001	chr10	7300001	7303000	35	1.167	9.2e-09	0.38	Tmem114;LOC102546970		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:5623001	chr15	5623001	5625000	25	1.25	9.2e-09	-0.6	Spetex-2C;LOC108352878		-	TRF
+Permethrin_between	partial (10-50%)	DMR4:122872001	chr4	122872001	122874000	16	0.8	9.3e-09	0.28	Fbln2	Extracellular Matrix	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:110583001	chr8	110583001	110585000	17	0.85	9.3e-09	0.54	Ephb1	Receptor	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR17:79377001	chr17	79377001	79379000	35	1.75	9.3e-09	0.41	Itga8	Extracellular Matrix	-	TRF
+Permethrin_between	partial (10-50%)	DMR20:9592001	chr20	9592001	9595000	57	1.9	9.3e-09	0.4	Glp1r	Receptor	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR14:108621001	chr14	108621001	108625000	42	1.05	9.4e-09	-0.4	LOC108352863;Papolg	Translation	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:198245001	chr1	198245001	198246000	17	1.7	9.5e-09	0.4	LOC103691235;Fam57b		-	TRF
+Permethrin_between	partial (10-50%)	DMR19:24395001	chr19	24395001	24397000	38	1.9	9.6e-09	0.46	Tbc1d9	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:261149001	chr2	261149001	261153000	21	0.525	9.7e-09	0.35	LOC102555624;Tnni3k		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:62360001	chr5	62360001	62362000	48	2.4	9.7e-09	0.39	Gabbr2	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:99910001	chr6	99910001	99911000	8	0.8	9.9e-09	0.51	Fntb	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR13:100886001	chr13	100886001	100887000	26	2.6	9.9e-09	0.42	Capn2	Protease	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:262158001	chr1	262158001	262160000	23	1.15	1e-08	0.45	Hpse2		-	TRF
+Permethrin_between	partial (10-50%)	DMR2:44414001	chr2	44414001	44419000	70	1.4	1e-08	-0.42	Il31ra	Receptor	-	TRF
+Permethrin_between	partial (10-50%)	DMR6:54129001	chr6	54129001	54131000	13	0.65	1e-08	0.5	Hdac9		-	TRF
+Permethrin_between	partial (10-50%)	DMR13:26180001	chr13	26180001	26182000	20	1.0	1e-08	0.3	Phlpp1	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR13:41120001	chr13	41120001	41127000	101	1.443	1e-08	-0.44	Dpp10	Protease	-	TRF
+Permethrin_between	partial (10-50%)	DMR15:45367001	chr15	45367001	45369000	26	1.3	1e-08	0.45	Dleu7		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:93882001	chr1	93882001	93888000	90	1.5	1.1e-08	0.5	Zfp536	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:199932001	chr2	199932001	199933000	22	2.2	1.1e-08	0.5	Pde4dip		-	TRF
+Permethrin_between	partial (10-50%)	DMR2:260386001	chr2	260386001	260388000	34	1.7	1.1e-08	0.81	Slc44a5	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:133758001	chr4	133758001	133759000	18	1.8	1.1e-08	0.42	Pdzrn3		-	TRF
+Permethrin_between	partial (10-50%)	DMR5:124400001	chr5	124400001	124401000	22	2.2	1.1e-08	-0.5	C8a		-	-
+Permethrin_between	partial (10-50%)	DMR8:107808001	chr8	107808001	107810000	28	1.4	1.1e-08	-0.4	Armc8		-	TRF
+Permethrin_between	partial (10-50%)	DMR8:126481001	chr8	126481001	126482000	34	3.4	1.1e-08	0.35	Cmc1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR9:13911001	chr9	13911001	13914000	37	1.233	1.1e-08	0.49	Lrfn2;LOC108351889		-	TRF
+Permethrin_between	partial (10-50%)	DMR12:46114001	chr12	46114001	46116000	29	1.45	1.1e-08	0.35	Ccdc60		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:37957001	chr15	37957001	37959000	15	0.75	1.1e-08	0.48	Lats2	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR15:108687001	chr15	108687001	108689000	17	0.85	1.1e-08	0.48	Clybl	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:30235001	chr2	30235001	30236000	6	0.6	1.2e-08	0.49	Mccc2	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:124184001	chr2	124184001	124185000	11	1.1	1.2e-08	0.39	Spata5;LOC108349998		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:135083001	chr4	135083001	135084000	4	0.4	1.2e-08	0.4	Cntn3		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:150605001	chr4	150605001	150606000	4	0.4	1.2e-08	0.42	Ankrd26		-	TRF
+Permethrin_between	partial (10-50%)	DMR5:145292001	chr5	145292001	145296000	53	1.325	1.2e-08	0.4	Dlgap3	Cytoskeleton	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:51647001	chr10	51647001	51651000	57	1.425	1.2e-08	0.37	Arhgap44		-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR1:102639001	chr1	102639001	102640000	16	1.6	1.3e-08	0.5	Sergef	Proteolysis	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:146528001	chr1	146528001	146530000	8	0.4	1.3e-08	0.5	Arnt2	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:243356001	chr2	243356001	243358000	24	1.2	1.3e-08	0.41	LOC102555814;Mttp	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:164772001	chr3	164772001	164776000	44	1.1	1.3e-08	0.51	Fam65c		-	TRF
+Permethrin_between	partial (10-50%)	DMR4:110731001	chr4	110731001	110733000	51	2.55	1.3e-08	0.59	Lrrtm4	Receptor	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:154499001	chr5	154499001	154501000	33	1.65	1.3e-08	0.56	Id3	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:127175001	chr7	127175001	127176000	11	1.1	1.3e-08	0.51	Tbc1d22a	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:96347001	chr10	96347001	96348000	5	0.5	1.3e-08	-0.47	Prkca	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:22217001	chr12	22217001	22220000	87	2.9	1.3e-08	0.68	Actl6b;LOC108352483;Gnb2	Cytoskeleton;Signaling	-	-
+Permethrin_between	partial (10-50%)	DMR12:49487001	chr12	49487001	49489000	28	1.4	1.3e-08	0.5	RGD1306556		-	TRF
+Permethrin_between	partial (10-50%)	DMR18:73806001	chr18	73806001	73809000	43	1.433	1.3e-08	-0.55	Loxhd1		-	TRF
+Permethrin_between	partial (10-50%)	DMR20:27098001	chr20	27098001	27099000	23	2.3	1.3e-08	0.29	LOC100362906;Pbld1		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:220346001	chr1	220346001	220349000	49	1.633	1.4e-08	0.48	LOC103691276;Rin1;Cd248;LOC102554272	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:7304001	chr3	7304001	7307000	40	1.333	1.4e-08	0.4	Ak8	Signaling	-	-
+Permethrin_between	partial (10-50%)	DMR3:149851001	chr3	149851001	149855000	73	1.825	1.4e-08	0.39	Cdk5rap1		-	TRF
+Permethrin_between	partial (10-50%)	DMR3:158013001	chr3	158013001	158015000	53	2.65	1.4e-08	0.37	Ptprt	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:110328001	chr5	110328001	110329000	5	0.5	1.4e-08	0.49	Zfp352	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:29330001	chr7	29330001	29331000	6	0.6	1.4e-08	0.42	Utp20		-	TRF
+Permethrin_between	partial (10-50%)	DMR15:20025001	chr15	20025001	20026000	21	2.1	1.4e-08	-0.38	Ddhd1;LOC108352895	Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:22053001	chr16	22053001	22057000	54	1.35	1.4e-08	0.46	RGD1563748;RGD1564941		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR18:77197001	chr18	77197001	77202000	83	1.66	1.4e-08	0.43	Nfatc1	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:262559001	chr1	262559001	262560000	14	1.4	1.5e-08	0.55	Hpse2		-	TRF
+Permethrin_between	partial (10-50%)	DMR2:26385001	chr2	26385001	26387000	30	1.5	1.5e-08	0.38	Iqgap2	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:170871001	chr3	170871001	170873000	56	2.8	1.5e-08	0.45	Bmp7	Growth Factors	-	-
+Permethrin_between	partial (10-50%)	DMR5:129039001	chr5	129039001	129043000	65	1.625	1.5e-08	0.33	Ttc39a		-	TRF
+Permethrin_between	partial (10-50%)	DMR12:49622001	chr12	49622001	49624000	22	1.1	1.5e-08	0.52	Grk3	Signaling	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:103775001	chr15	103775001	103776000	18	1.8	1.5e-08	0.41	Abcc4	Transport	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:84787001	chr16	84787001	84789000	4	0.2	1.5e-08	0.63	Myo16		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR19:53079001	chr19	53079001	53083000	51	1.275	1.5e-08	0.41	RGD1304884		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:75300001	chr1	75300001	75306000	75	1.25	1.6e-08	-0.34	Vom1r61	Receptor	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:211794001	chr1	211794001	211799000	35	0.7	1.6e-08	0.43	Inpp5a	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:218413001	chr1	218413001	218417000	37	0.925	1.6e-08	0.4	Tpcn2	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:274420001	chr1	274420001	274421000	23	2.3	1.6e-08	0.48	Rbm20		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:118956001	chr4	118956001	118957000	11	1.1	1.6e-08	0.28	Antxr1	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:32443001	chr8	32443001	32444000	3	0.3	1.6e-08	0.51	Prdm10	Transcription	-	-
+Permethrin_between	partial (10-50%)	DMR13:42127001	chr13	42127001	42128000	19	1.9	1.6e-08	0.62	Gpr39	Signaling	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR13:72053001	chr13	72053001	72054000	3	0.3	1.6e-08	0.54	Cacna1e	Transport	-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR1:216877001	chr1	216877001	216879000	24	1.2	1.7e-08	0.56	Osbpl5		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:136130001	chr3	136130001	136131000	10	1.0	1.7e-08	0.36	Macrod2		-	TRF
+Permethrin_between	partial (10-50%)	DMR6:1685001	chr6	1685001	1687000	33	1.65	1.7e-08	0.47	Qpct	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:18804001	chr10	18804001	18807000	36	1.2	1.7e-08	-0.95	Kcnip1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR14:113850001	chr14	113850001	113851000	11	1.1	1.7e-08	-0.47	Ccdc88a;LOC679625	Transport	-	-
+Permethrin_between	partial (10-50%)	DMR16:83491001	chr16	83491001	83493000	33	1.65	1.7e-08	0.29	Col4a2	Extracellular Matrix	-	TRF
+Permethrin_between	partial (10-50%)	DMR17:15890001	chr17	15890001	15893000	47	1.567	1.7e-08	0.67	Ninj1	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR14:19090001	chr14	19090001	19094000	60	1.5	1.8e-08	0.34	Afm	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:276223001	chr1	276223001	276226000	24	0.8	1.9e-08	0.51	Gucy2g	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR9:4414001	chr9	4414001	4416000	16	0.8	1.9e-08	-0.51	RGD1562392;Sgo1	Transport;Cell Cycle	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:1807001	chr12	1807001	1808000	10	1.0	1.9e-08	0.35	Insr	Receptor	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:18327001	chr15	18327001	18328000	11	1.1	1.9e-08	0.36	Fam3d	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR16:6663001	chr16	6663001	6664000	8	0.8	1.9e-08	0.36	Prkcd	Signaling	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:47235001	chr2	47235001	47236000	14	1.4	2e-08	-0.49	Itga1	Extracellular Matrix	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:142329001	chr7	142329001	142330000	9	0.9	2e-08	0.47	Galnt6	Golgi	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:16064001	chr12	16064001	16065000	19	1.9	2e-08	0.43	Iqce		-	TRF,Satellite
+Permethrin_between	partial (10-50%)	DMR16:74885001	chr16	74885001	74887000	35	1.75	2e-08	0.45	Atp7b	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:246749001	chr1	246749001	246750000	12	1.2	2.1e-08	-0.47	NEWGENE_1565505;LOC103691328		-	-
+Permethrin_between	partial (10-50%)	DMR1:256703001	chr1	256703001	256704000	7	0.7	2.1e-08	0.57	Myof;LOC100911555	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:51259001	chr3	51259001	51261000	20	1.0	2.1e-08	0.43	Cobll1		-	TRF
+Permethrin_between	partial (10-50%)	DMR5:172579001	chr5	172579001	172581000	15	0.75	2.1e-08	0.42	Ski		-	TRF
+Permethrin_between	partial (10-50%)	DMR9:46865001	chr9	46865001	46868000	29	0.9667	2.1e-08	0.31	Il1r2	Receptor	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:14566001	chr10	14566001	14567000	16	1.6	2.1e-08	0.5	Unkl		-	TRF
+Permethrin_between	partial (10-50%)	DMR10:16672001	chr10	16672001	16675000	36	1.2	2.1e-08	0.33	Bnip1		-	TRF
+Permethrin_between	partial (10-50%)	DMR16:22654001	chr16	22654001	22657000	18	0.6	2.1e-08	0.4	Ints10		-	-
+Permethrin_between	partial (10-50%)	DMR16:35145001	chr16	35145001	35148000	61	2.033	2.1e-08	0.53	Galntl6	Golgi	-	TRF
+Permethrin_between	partial (10-50%)	DMR19:32574001	chr19	32574001	32576000	16	0.8	2.1e-08	0.53	Zfp827	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:236263001	chr2	236263001	236267000	49	1.225	2.2e-08	0.71	Lef1;LOC103691708	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:25641001	chr8	25641001	25643000	28	1.4	2.2e-08	0.36	Dpy19l1		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:108053001	chr10	108053001	108055000	45	2.25	2.2e-08	0.58	LOC108348054;Ccdc40		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:149245001	chr2	149245001	149246000	16	1.6	2.3e-08	0.38	Med12l	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR7:119664001	chr7	119664001	119665000	16	1.6	2.3e-08	0.46	Kctd17;Tmprss6	Protease	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:80790001	chr16	80790001	80791000	31	3.1	2.3e-08	0.42	Fbxo25;LOC108348429		-	TRF
+Permethrin_between	partial (10-50%)	DMR17:15786001	chr17	15786001	15789000	59	1.967	2.3e-08	0.47	Fgd3	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:77561001	chr8	77561001	77563000	16	0.8	2.4e-08	0.6	Aqp9	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR18:12264001	chr18	12264001	12266000	20	1.0	2.4e-08	0.49	RGD1562080;LOC102554807		-	TRF
+Permethrin_between	partial (10-50%)	DMR19:10339001	chr19	10339001	10340000	12	1.2	2.4e-08	0.69	Kifc3;Katnb1	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR20:9953001	chr20	9953001	9954000	10	1.0	2.4e-08	0.54	Ubash3a		-	TRF
+Permethrin_between	partial (10-50%)	DMR3:161505001	chr3	161505001	161506000	9	0.9	2.5e-08	0.42	Ncoa5	Transcription	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:62289001	chr5	62289001	62290000	10	1.0	2.5e-08	0.36	Gabbr2	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:9736001	chr6	9736001	9738000	29	1.45	2.5e-08	0.57	Prkce	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:139720001	chr7	139720001	139722000	15	0.75	2.5e-08	0.48	Pfkm;Asb8	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR11:34745001	chr11	34745001	34746000	6	0.6	2.5e-08	0.31	Ttc3;LOC108352310;LOC102549457	Proteolysis	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:63873001	chr16	63873001	63874000	11	1.1	2.5e-08	-0.75	Nrg1	Growth Factors	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:162820001	chr3	162820001	162823000	43	1.433	2.6e-08	0.55	Sulf2;LOC108350522	Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:36070001	chr8	36070001	36073000	42	1.4	2.6e-08	0.48	Kirrel3		-	TRF
+Permethrin_between	partial (10-50%)	DMR20:4193001	chr20	4193001	4194000	27	2.7	2.6e-08	0.34	Tesb		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:190718001	chr1	190718001	190721000	22	0.7333	2.7e-08	0.49	Vwa3a		-	TRF
+Permethrin_between	partial (10-50%)	DMR6:27418001	chr6	27418001	27419000	11	1.1	2.7e-08	0.38	Otof;Drc1	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR9:1498001	chr9	1498001	1502000	56	1.4	2.7e-08	-0.34	Tbc1d5	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:104341001	chr10	104341001	104343000	43	2.15	2.7e-08	0.42	Mir3577;Caskin2	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR14:43848001	chr14	43848001	43858000	105	1.05	2.7e-08	-0.34	Rbm47	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR18:76957001	chr18	76957001	76959000	39	1.95	2.7e-08	0.34	Ctdp1	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:234537001	chr1	234537001	234539000	15	0.75	2.8e-08	0.44	Trpm6	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:31446001	chr12	31446001	31448000	43	2.15	2.8e-08	-0.51	Rimbp2		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR14:5361001	chr14	5361001	5363000	23	1.15	2.8e-08	-0.4	Lrrc8c	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:108165001	chr15	108165001	108168000	34	1.133	2.8e-08	0.46	Dock9	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:164283001	chr2	164283001	164285000	18	0.9	2.9e-08	-0.44	Rsrc1		-	TRF
+Permethrin_between	partial (10-50%)	DMR6:14487001	chr6	14487001	14489000	38	1.9	2.9e-08	0.42	Nrxn1;LOC102550556		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR11:65027001	chr11	65027001	65029000	36	1.8	2.9e-08	0.41	Maats1;Nr1i2	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR16:22013001	chr16	22013001	22022000	135	1.5	2.9e-08	0.34	RGD1563748;RGD1564941		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:178660001	chr1	178660001	178662000	25	1.25	3e-08	0.38	Spon1	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:190261001	chr1	190261001	190262000	15	1.5	3e-08	-0.27	Thumpd1;Abca16	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:277796001	chr1	277796001	277799000	27	0.9	3e-08	0.45	Afap1l2		-	TRF
+Permethrin_between	partial (10-50%)	DMR4:28695001	chr4	28695001	28697000	22	1.1	3e-08	-0.39	Calcr;LOC102551706	Receptor	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:45457001	chr10	45457001	45459000	39	1.95	3e-08	0.31	Obscn		-	TRF
+Permethrin_between	partial (10-50%)	DMR10:103277001	chr10	103277001	103278000	15	1.5	3e-08	0.4	Dnai2	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR13:89441001	chr13	89441001	89448000	262	3.743	3e-08	0.37	LOC108348047;Trnae-cuc;Trnag-ucc;Trnad-guc;Trnal-cag;Trnag-gcc;LOC102557067		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:42722001	chr15	42722001	42725000	49	1.633	3e-08	0.47	LOC102555773;Adam2	Protease	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:4000001	chr1	4000001	4002000	14	0.7	3.1e-08	0.31	Stxbp5	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:88387001	chr4	88387001	88400000	134	1.031	3.1e-08	-0.39	Vom1r-ps111		-	TRF
+Permethrin_between	partial (10-50%)	DMR6:91564001	chr6	91564001	91565000	18	1.8	3.1e-08	0.46	Klhdc1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR13:26252001	chr13	26252001	26254000	28	1.4	3.1e-08	-0.43	Phlpp1	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR13:45321001	chr13	45321001	45322000	18	1.8	3.1e-08	-0.43	Cxcr4		-	TRF
+Permethrin_between	partial (10-50%)	DMR17:49262001	chr17	49262001	49263000	7	0.7	3.1e-08	0.53	Pou6f2		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR20:8790001	chr20	8790001	8791000	41	4.1	3.1e-08	0.39	Zfand3		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:2566001	chr1	2566001	2570000	54	1.35	3.2e-08	0.32	Ust	Transport	-	-
+Permethrin_between	partial (10-50%)	DMR9:9620001	chr9	9620001	9621000	15	1.5	3.2e-08	0.47	Vav1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR9:110047001	chr9	110047001	110049000	25	1.25	3.2e-08	0.41	Efna5	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR18:59384001	chr18	59384001	59386000	25	1.25	3.2e-08	0.55	Wdr7		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:178522001	chr4	178522001	178525000	41	1.367	3.3e-08	-0.5	Sox5		-	-
+Permethrin_between	partial (10-50%)	DMR6:54019001	chr6	54019001	54020000	6	0.6	3.3e-08	0.63	Hdac9		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:107588001	chr10	107588001	107591000	33	1.1	3.3e-08	0.33	Rbfox3	Translation	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR18:3463001	chr18	3463001	3467000	47	1.175	3.3e-08	0.45	Tmem241	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMRX:109827001	chrX	109827001	109828000	3	0.3	3.3e-08	0.58	Il1rapl2	Receptor	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:738001	chr10	738001	741000	32	1.067	3.4e-08	-0.3	LOC103693254;Fopnl		-	TRF
+Permethrin_between	partial (10-50%)	DMR10:43578001	chr10	43578001	43579000	17	1.7	3.4e-08	0.36	Gemin5		-	TRF
+Permethrin_between	partial (10-50%)	DMR13:101793001	chr13	101793001	101794000	25	2.5	3.4e-08	0.36	Taf1a		-	TRF
+Permethrin_between	partial (10-50%)	DMR2:185597001	chr2	185597001	185598000	25	2.5	3.5e-08	0.41	Lrba		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:115173001	chr4	115173001	115175000	53	2.65	3.6e-08	0.38	Dguok	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:1847001	chr8	1847001	1849000	17	0.85	3.6e-08	0.44	Gria4	Receptor	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:115777001	chr8	115777001	115780000	24	0.8	3.6e-08	0.41	Dock3	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR18:79808001	chr18	79808001	79810000	15	0.75	3.6e-08	0.42	Zfp516	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:3550001	chr3	3550001	3551000	28	2.8	3.7e-08	0.38	Nacc2		-	TRF
+Permethrin_between	partial (10-50%)	DMR7:29058001	chr7	29058001	29059000	14	1.4	3.7e-08	-0.4	Chpt1	Transport	-	-
+Permethrin_between	partial (10-50%)	DMR18:27665001	chr18	27665001	27667000	38	1.9	3.7e-08	-0.42	Egr1	Transcription	-	-
+Permethrin_between	partial (10-50%)	DMR4:4169001	chr4	4169001	4171000	45	2.25	3.8e-08	0.44	Dpp6	Protease	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:179404001	chr4	179404001	179406000	25	1.25	3.8e-08	0.49	Lrmp		-	TRF
+Permethrin_between	partial (10-50%)	DMR9:113701001	chr9	113701001	113703000	35	1.75	3.8e-08	0.66	Twsg1		-	TRF
+Permethrin_between	partial (10-50%)	DMR14:44969001	chr14	44969001	44970000	3	0.3	3.8e-08	0.38	Fam114a1;LOC108352749		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR19:42074001	chr19	42074001	42077000	36	1.2	3.8e-08	-0.41	Dhodh	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:227553001	chr2	227553001	227555000	57	2.85	3.9e-08	0.35	Sec24d	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:7310001	chr3	7310001	7312000	23	1.15	3.9e-08	0.4	Ak8	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:114249001	chr3	114249001	114250000	5	0.5	3.9e-08	0.57	Duoxa2;Duoxa1;Duox1	Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:77062001	chr5	77062001	77063000	29	2.9	3.9e-08	0.43	Snx30	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:119698001	chr8	119698001	119699000	5	0.5	3.9e-08	0.43	Dclk3;LOC102552650	Signaling	-	-
+Permethrin_between	partial (10-50%)	DMR19:34598001	chr19	34598001	34599000	6	0.6	3.9e-08	0.54	Nr3c2		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:221121001	chr1	221121001	221124000	59	1.967	4e-08	0.42	Ltbp3;Scyl1	Extracellular Matrix;Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:62023001	chr5	62023001	62025000	25	1.25	4e-08	0.4	Hemgn		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:90666001	chr8	90666001	90669000	27	0.9	4e-08	0.37	Hmgn3	Epigenetic	-	TRF
+Permethrin_between	partial (10-50%)	DMR9:60939001	chr9	60939001	60940000	21	2.1	4e-08	0.42	Ccdc150		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR18:66680001	chr18	66680001	66683000	43	1.433	4e-08	0.37	Dcc		-	TRF
+Permethrin_between	partial (10-50%)	DMR6:134866001	chr6	134866001	134867000	45	4.5	4.1e-08	0.4	Ppp2r5c	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:76337001	chr1	76337001	76339000	15	0.75	4.2e-08	-0.6	Sult2a2;LOC100363218		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMRX:111272001	chrX	111272001	111273000	7	0.7	4.2e-08	-0.61	Rbm41		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:13341001	chr1	13341001	13342000	15	1.5	4.3e-08	0.35	NEWGENE_2319083		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:43225001	chr6	43225001	43226000	19	1.9	4.3e-08	0.43	Asap2		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR19:53834001	chr19	53834001	53839000	84	1.68	4.3e-08	0.43	Gse1		-	-
+Permethrin_between	partial (10-50%)	DMR20:14533001	chr20	14533001	14534000	19	1.9	4.4e-08	0.34	Bcr	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:20900001	chr2	20900001	20903000	40	1.333	4.6e-08	0.48	Acot12;Zcchc9	Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR11:67268001	chr11	67268001	67269000	17	1.7	4.6e-08	0.48	Casr	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR14:33720001	chr14	33720001	33725000	87	1.74	4.6e-08	0.65	RGD1311575;LOC108352738		-	-
+Permethrin_between	partial (10-50%)	DMR17:7669001	chr17	7669001	7672000	35	1.167	4.6e-08	0.43	Spock1;LOC108348496	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:161038001	chr3	161038001	161039000	12	1.2	4.7e-08	0.31	Wfdc2;Spint3;Wfdc6a;Eppin	Protease; Proteolysis	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:36373001	chr10	36373001	36375000	41	2.05	4.7e-08	0.34	Grm6	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:73607001	chr10	73607001	73611000	60	1.5	4.7e-08	-0.5	Brip1	Epigenetic	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR13:99759001	chr13	99759001	99760000	22	2.2	4.7e-08	0.33	Cnih3	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:61615001	chr1	61615001	61617000	19	0.95	4.8e-08	-0.43	Vom1r22	Receptor	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:68907001	chr10	68907001	68909000	30	1.5	4.8e-08	0.69	Asic2	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR16:18885001	chr16	18885001	18886000	18	1.8	4.8e-08	0.39	Nwd1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:120054001	chr7	120054001	120061000	75	1.071	4.9e-08	0.33	LOC108351511;Cdc42ep1		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR14:11835001	chr14	11835001	11836000	7	0.7	4.9e-08	-0.45	Rasgef1b	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:95326001	chr7	95326001	95327000	11	1.1	5e-08	-0.25	Mtbp		-	TRF
+Permethrin_between	partial (10-50%)	DMR8:123111001	chr8	123111001	123113000	40	2.0	5e-08	0.74	Osbpl10		-	TRF
+Permethrin_between	partial (10-50%)	DMR5:79277001	chr5	79277001	79280000	37	1.233	5.1e-08	0.57	Whrn	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR18:52317001	chr18	52317001	52318000	9	0.9	5.1e-08	0.44	Megf10	Extracellular Matrix	-	-
+Permethrin_between	partial (10-50%)	DMR3:77468001	chr3	77468001	77473000	87	1.74	5.2e-08	-0.26	Olr661	Receptor	-	TRF
+Permethrin_between	partial (10-50%)	DMR13:96185001	chr13	96185001	96187000	37	1.85	5.2e-08	0.4	RGD1563812		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:177392001	chr1	177392001	177393000	11	1.1	5.4e-08	0.45	Parva	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:261962001	chr1	261962001	261963000	16	1.6	5.4e-08	0.4	Pyroxd2	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:23011001	chr12	23011001	23015000	72	1.8	5.4e-08	0.41	Myl10	Cytoskeleton	-	-
+Permethrin_between	partial (10-50%)	DMR13:51171001	chr13	51171001	51174000	66	2.2	5.4e-08	0.61	Ppfia4		-	TRF
+Permethrin_between	partial (10-50%)	DMR18:4030001	chr18	4030001	4032000	35	1.75	5.4e-08	0.39	Ttc39c		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:81852001	chr1	81852001	81854000	57	2.85	5.5e-08	0.38	Rabac1;Atp1a3	Transport;Transport	-	-
+Permethrin_between	partial (10-50%)	DMR9:85475001	chr9	85475001	85477000	26	1.3	5.5e-08	0.34	LOC108351959;Wdfy1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:112903001	chr3	112903001	112904000	15	1.5	5.6e-08	0.35	Ubr1	Proteolysis	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:38095001	chr6	38095001	38097000	23	1.15	5.6e-08	0.36	Trnav-uac		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR11:30065001	chr11	30065001	30066000	26	2.6	5.6e-08	0.42	Tiam1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:199693001	chr1	199693001	199695000	43	2.15	5.7e-08	0.6	Slc5a2;RGD1310127	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:107469001	chr10	107469001	107472000	65	2.167	5.7e-08	0.36	C1qtnf1		-	TRF
+Permethrin_between	partial (10-50%)	DMR8:109133001	chr8	109133001	109135000	8	0.4	5.8e-08	0.5	Stag1	Epigenetic	-	-
+Permethrin_between	partial (10-50%)	DMR3:128287001	chr3	128287001	128288000	15	1.5	5.9e-08	0.34	Plcb1	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:136847001	chr5	136847001	136848000	14	1.4	5.9e-08	0.4	St3gal3	Transport	-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR10:13662001	chr10	13662001	13663000	5	0.5	5.9e-08	0.48	Abca17	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR11:43134001	chr11	43134001	43140000	76	1.267	5.9e-08	-0.4	Olr1528;Olr1529	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR15:108957001	chr15	108957001	108958000	11	1.1	5.9e-08	-0.4	Pcca	Metabolism	-	-
+Permethrin_between	partial (10-50%)	DMR19:43351001	chr19	43351001	43353000	44	2.2	5.9e-08	0.34	Fuk;Cog4	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:102727001	chr1	102727001	102731000	72	1.8	6e-08	0.34	LOC691143;Saal1	Binding Proteins	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:129850001	chr8	129850001	129853000	59	1.967	6e-08	0.37	Ulk4	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:47948001	chr12	47948001	47951000	56	1.867	6.1e-08	0.42	Ube3b	Proteolysis	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:167960001	chr3	167960001	167961000	15	1.5	6.3e-08	0.43	Bcas1		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:63373001	chr8	63373001	63375000	15	0.75	6.3e-08	0.77	Nptn	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:106685001	chr15	106685001	106688000	44	1.467	6.3e-08	0.47	Stk24		-	TRF
+Permethrin_between	partial (10-50%)	DMR20:5983001	chr20	5983001	5984000	21	2.1	6.3e-08	-0.37	Mapk14	Signaling	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:197279001	chr1	197279001	197281000	30	1.5	6.4e-08	0.4	Gsg1l	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:116513001	chr2	116513001	116516000	21	0.7	6.4e-08	-0.42	Egfem1		-	TRF
+Permethrin_between	partial (10-50%)	DMR3:117840001	chr3	117840001	117841000	16	1.6	6.4e-08	0.36	Cep152		-	TRF
+Permethrin_between	partial (10-50%)	DMR17:82421001	chr17	82421001	82422000	7	0.7	6.4e-08	0.6	Malrd1		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:141146001	chr7	141146001	141148000	27	1.35	6.5e-08	0.38	Bcdin3d		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:25585001	chr8	25585001	25588000	36	1.2	6.5e-08	0.41	Dpy19l1		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:83218001	chr1	83218001	83221000	21	0.7	6.6e-08	-0.47	Cyp2b3	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:100565001	chr5	100565001	100566000	4	0.4	6.6e-08	0.5	Nfib	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:172445001	chr5	172445001	172448000	35	1.167	6.6e-08	0.38	Plch2	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:5314001	chr10	5314001	5321000	73	1.043	6.6e-08	0.39	Tvp23a		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:48354001	chr12	48354001	48359000	70	1.4	6.6e-08	0.36	Svop;Dao	Transport;Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:77560001	chr16	77560001	77561000	6	0.6	6.6e-08	-0.33	Csmd1		-	TRF
+Permethrin_between	partial (10-50%)	DMR18:74417001	chr18	74417001	74422000	50	1.0	6.6e-08	0.36	Siglec15		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:126009001	chr6	126009001	126010000	12	1.2	6.7e-08	0.33	Slc24a4	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR20:15141001	chr20	15141001	15143000	18	0.9	6.7e-08	0.56	Pcdh15	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:139677001	chr7	139677001	139679000	23	1.15	6.8e-08	0.29	Senp1	Protease	-	-
+Permethrin_between	partial (10-50%)	DMR8:132019001	chr8	132019001	132023000	39	0.975	6.8e-08	-0.35	Zfp105;LOC688614;LOC367195;RGD1311745	Transcription;Translation	-	Satellite
+Permethrin_between	partial (10-50%)	DMR8:19024001	chr8	19024001	19025000	8	0.8	6.9e-08	-0.29	Olr1132	Receptor	-	TRF
+Permethrin_between	partial (10-50%)	DMR17:58197001	chr17	58197001	58198000	14	1.4	6.9e-08	0.48	Adarb2	Metabolism	-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR1:48680001	chr1	48680001	48682000	26	1.3	7e-08	0.39	Map3k4	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:122011001	chr3	122011001	122018000	85	1.214	7e-08	-0.42	RGD1566226		-	-
+Permethrin_between	partial (10-50%)	DMR4:78648001	chr4	78648001	78653000	80	1.6	7.1e-08	-0.29	Svs1	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:41934001	chr12	41934001	41937000	55	1.833	7.1e-08	0.42	Rbm19	Translation	-	TRF
+Permethrin_between	partial (10-50%)	DMR13:106235001	chr13	106235001	106236000	4	0.4	7.1e-08	0.48	Esrrg		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:282279001	chr1	282279001	282280000	13	1.3	7.2e-08	-0.51	Grk5	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:48798001	chr12	48798001	48799000	15	1.5	7.2e-08	0.39	Cmklr1	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR14:83770001	chr14	83770001	83771000	21	2.1	7.2e-08	0.41	Smtn		-	TRF
+Permethrin_between	partial (10-50%)	DMR17:55244001	chr17	55244001	55245000	14	1.4	7.2e-08	0.46	Svil	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR13:42790001	chr13	42790001	42793000	55	1.833	7.3e-08	-0.29	Nckap5		-	TRF
+Permethrin_between	partial (10-50%)	DMRX:123061001	chrX	123061001	123062000	14	1.4	7.3e-08	-0.71	RGD1561445		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:32098001	chr1	32098001	32099000	39	3.9	7.4e-08	0.4	Slc12a7	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR14:36397001	chr14	36397001	36398000	6	0.6	7.4e-08	0.54	Scfd2	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:4007001	chr2	4007001	4011000	64	1.6	7.5e-08	0.39	Mctp1		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:246478001	chr1	246478001	246479000	27	2.7	7.6e-08	0.37	Glis3	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:131505001	chr4	131505001	131506000	7	0.7	7.6e-08	0.54	Foxp1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:43722001	chr8	43722001	43723000	12	1.2	7.7e-08	-0.36	Olr1325	Receptor	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:178665001	chr4	178665001	178666000	15	1.5	7.8e-08	-0.52	Sox5		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:75078001	chr6	75078001	75083000	59	1.18	7.8e-08	0.51	Egln3		-	TRF
+Permethrin_between	partial (10-50%)	DMR16:71733001	chr16	71733001	71735000	28	1.4	7.9e-08	0.41	Plekha2		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:134806001	chr1	134806001	134807000	46	4.6	8e-08	0.38	Chd2		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:114069001	chr6	114069001	114070000	18	1.8	8e-08	-0.5	Nrxn3		-	-
+Permethrin_between	partial (10-50%)	DMR7:143421001	chr7	143421001	143425000	39	0.975	8.1e-08	0.42	Krt2		-	TRF
+Permethrin_between	partial (10-50%)	DMR9:9726001	chr9	9726001	9727000	18	1.8	8.1e-08	0.43	C3	Protease; Proteolysis	-	TRF
+Permethrin_between	partial (10-50%)	DMR9:67110001	chr9	67110001	67111000	14	1.4	8.3e-08	-0.44	Nbeal1;LOC108351938		-	TRF
+Permethrin_between	partial (10-50%)	DMR12:22467001	chr12	22467001	22469000	31	1.55	8.3e-08	0.37	Srrt;Ufsp1;Ache	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:81995001	chr1	81995001	81998000	72	2.4	8.4e-08	0.34	Pou2f2;LOC103691054		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:158649001	chr5	158649001	158652000	68	2.267	8.4e-08	0.47	Igsf21		-	TRF
+Permethrin_between	partial (10-50%)	DMR12:36359001	chr12	36359001	36360000	16	1.6	8.4e-08	0.44	Tmem132b		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:76891001	chr15	76891001	76893000	30	1.5	8.4e-08	-0.42	Pcdh9	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:66685001	chr4	66685001	66689000	51	1.275	8.5e-08	0.51	Tbxas1	Metabolism	-	-
+Permethrin_between	partial (10-50%)	DMR18:70984001	chr18	70984001	70985000	9	0.9	8.5e-08	0.53	RGD1562987		-	TRF
+Permethrin_between	partial (10-50%)	DMR19:39163001	chr19	39163001	39164000	29	2.9	8.5e-08	0.36	Sntb2		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:100782001	chr1	100782001	100784000	32	1.6	8.6e-08	0.37	Vrk3	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:10410001	chr4	10410001	10412000	34	1.7	8.6e-08	0.49	Ccdc146	Development	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:112197001	chr8	112197001	112199000	39	1.95	8.6e-08	0.36	Tmem108		-	TRF
+Permethrin_between	partial (10-50%)	DMR3:141597001	chr3	141597001	141599000	6	0.3	8.7e-08	0.47	Pax1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR9:10852001	chr9	10852001	10854000	14	0.7	8.7e-08	0.42	LOC103693194;Dpp9	Protease	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:15351001	chr15	15351001	15354000	40	1.333	8.7e-08	0.35	Cadps	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR13:49127001	chr13	49127001	49129000	19	0.95	8.8e-08	-0.46	Tmcc2		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:66740001	chr3	66740001	66745000	45	0.9	8.9e-08	-0.38	Ppp1r1c	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:153393001	chr4	153393001	153394000	6	0.6	8.9e-08	0.51	Bcl2l13		-	TRF
+Permethrin_between	partial (10-50%)	DMR6:146205001	chr6	146205001	146206000	4	0.4	8.9e-08	0.49	Sp4	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR13:44645001	chr13	44645001	44646000	12	1.2	8.9e-08	0.35	Rab3gap1	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:48317001	chr12	48317001	48323000	118	1.967	9e-08	0.39	Usp30;Svop	Protease;Transport	-	-
+Permethrin_between	partial (10-50%)	DMR13:83858001	chr13	83858001	83860000	21	1.05	9e-08	0.51	Trnap-cgg;Rcsd1	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR16:67211001	chr16	67211001	67212000	8	0.8	9e-08	0.52	Unc5d	Receptor	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:217756001	chr1	217756001	217757000	7	0.7	9.1e-08	0.4	Fadd;Ano1		-	TRF
+Permethrin_between	partial (10-50%)	DMR12:11337001	chr12	11337001	11338000	9	0.9	9.1e-08	0.49	LOC108352477;Kpna7	Transport	-	TRF,Simple_repeat,Satellite
+Permethrin_between	partial (10-50%)	DMR14:7697001	chr14	7697001	7698000	18	1.8	9.1e-08	0.51	Ptpn13	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR16:27534001	chr16	27534001	27536000	21	1.05	9.2e-08	0.4	Tll1	Protease	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:172502001	chr3	172502001	172503000	15	1.5	9.3e-08	0.41	Nelfcd		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:143762001	chr7	143762001	143765000	71	2.367	9.3e-08	0.45	Igfbp6;LOC102551965;Soat2	Protease;Proteolysis;Metabolism	-	-
+Permethrin_between	partial (10-50%)	DMR20:15906001	chr20	15906001	15907000	16	1.6	9.3e-08	0.37	NEWGENE_1590969		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:142878001	chr1	142878001	142879000	12	1.2	9.4e-08	0.38	Zfp592;Alpk3	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:54618001	chr3	54618001	54620000	30	1.5	9.6e-08	0.43	Stk39		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:83519001	chr7	83519001	83525000	58	0.9667	9.6e-08	-0.43	Pkhd1l1		-	TRF
+Permethrin_between	partial (10-50%)	DMR4:127687001	chr4	127687001	127693000	51	0.85	9.7e-08	-0.27	Suclg2	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:37591001	chr12	37591001	37592000	13	1.3	9.7e-08	0.4	Kmt5a;Sbno1	Golgi	-	-
+Permethrin_between	partial (10-50%)	DMR17:70686001	chr17	70686001	70687000	16	1.6	9.7e-08	-0.44	Pfkfb3	Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:57865001	chr2	57865001	57867000	28	1.4	1e-07	0.4	Slc1a3	Transport	-	-
+Permethrin_between	partial (10-50%)	DMR3:162431001	chr3	162431001	162434000	71	2.367	1e-07	0.56	Eya2		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:57261001	chr10	57261001	57263000	20	1.0	1e-07	0.34	Rpl36a-ps2;Gp1ba;Slc25a11;Rnf167	Receptor;Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:68719001	chr10	68719001	68720000	7	0.7	1e-07	0.39	Asic2	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR11:35595001	chr11	35595001	35597000	29	1.45	1e-07	0.44	Kcnj15	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:16449001	chr15	16449001	16450000	12	1.2	1e-07	-0.47	Fhit	Signaling	-	-
+Permethrin_between	partial (10-50%)	DMR15:28589001	chr15	28589001	28591000	26	1.3	1e-07	0.4	Supt16h	Epigenetic	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:18052001	chr1	18052001	18054000	18	0.9	1.1e-07	0.29	Ptprk	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:105412001	chr1	105412001	105413000	12	1.2	1.1e-07	0.37	Nell1	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:172560001	chr1	172560001	172562000	28	1.4	1.1e-07	0.36	Olr257;Olr258-ps;Olr259	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:3409001	chr3	3409001	3410000	13	1.3	1.1e-07	-0.41	Camsap1		-	TRF
+Permethrin_between	partial (10-50%)	DMR3:64092001	chr3	64092001	64095000	42	1.4	1.1e-07	-0.5	Sestd1		-	TRF
+Permethrin_between	partial (10-50%)	DMR3:77077001	chr3	77077001	77079000	21	1.05	1.1e-07	-0.34	Olr649	Receptor	-	-
+Permethrin_between	partial (10-50%)	DMR3:152754001	chr3	152754001	152759000	60	1.2	1.1e-07	0.37	Dlgap4	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:159303001	chr3	159303001	159304000	18	1.8	1.1e-07	0.38	LOC100362466;Srsf6	Translation	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:156947001	chr4	156947001	156948000	9	0.9	1.1e-07	-0.52	RGD1307916		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:26669001	chr6	26669001	26670000	14	1.4	1.1e-07	0.41	Cad	Metabolism	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:18690001	chr7	18690001	18691000	21	2.1	1.1e-07	0.46	Kank3;Rps28;Ndufa7;Cd320	Cytoskeleton;Translation;Metabolism;Binding Proteins	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:70314001	chr7	70314001	70316000	32	1.6	1.1e-07	0.49	Avil;Tsfm;Mettl21b	Cytoskeleton;Translation	-	TRF
+Permethrin_between	partial (10-50%)	DMR7:142637001	chr7	142637001	142640000	30	1.0	1.1e-07	-0.41	Scn8a	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:56220001	chr8	56220001	56223000	34	1.133	1.1e-07	0.46	Arhgap20	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR9:65875001	chr9	65875001	65876000	7	0.7	1.1e-07	-0.41	Als2cr11;Tmem237		-	TRF
+Permethrin_between	partial (10-50%)	DMR9:99690001	chr9	99690001	99691000	27	2.7	1.1e-07	0.62	Ppp1r7;Olr1345	Signaling;Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:92278001	chr10	92278001	92280000	31	1.55	1.1e-07	0.37	LOC108352187;Mapt		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR20:28593001	chr20	28593001	28596000	32	1.067	1.1e-07	0.44	Sh3rf3		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR20:33087001	chr20	33087001	33090000	33	1.1	1.1e-07	0.31	Vgll2	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:103963001	chr2	103963001	103965000	13	0.65	1.2e-07	-0.5	Armc1		-	TRF
+Permethrin_between	partial (10-50%)	DMR4:11329001	chr4	11329001	11330000	5	0.5	1.2e-07	0.47	Magi2		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:107689001	chr10	107689001	107690000	9	0.9	1.2e-07	0.55	Rbfox3	Translation	-	-
+Permethrin_between	partial (10-50%)	DMR11:83200001	chr11	83200001	83202000	29	1.45	1.2e-07	0.32	Vps8	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR14:28440001	chr14	28440001	28442000	17	0.85	1.2e-07	0.39	Adgrl3	Signaling	-	Satellite
+Permethrin_between	partial (10-50%)	DMR14:36349001	chr14	36349001	36351000	19	0.95	1.2e-07	0.45	Scfd2	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR17:90530001	chr17	90530001	90531000	9	0.9	1.2e-07	-0.4	Lyst		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR20:13061001	chr20	13061001	13064000	48	1.6	1.2e-07	0.5	Dip2a		-	TRF
+Permethrin_between	partial (10-50%)	DMR3:171307001	chr3	171307001	171308000	17	1.7	1.3e-07	0.45	Pmepa1;LOC102547304		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:70780001	chr4	70780001	70785000	41	0.82	1.3e-07	-0.29	LOC108348060;Prss1	Protease	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:113272001	chr4	113272001	113273000	16	1.6	1.3e-07	0.5	Tacr1	Signaling	-	-
+Permethrin_between	partial (10-50%)	DMR5:148251001	chr5	148251001	148254000	63	2.1	1.3e-07	0.36	Col16a1	Extracellular Matrix	-	-
+Permethrin_between	partial (10-50%)	DMR7:76761001	chr7	76761001	76762000	22	2.2	1.3e-07	0.31	Rrm2b	Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:118172001	chr8	118172001	118173000	9	0.9	1.3e-07	0.42	Dhx30	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR9:38187001	chr9	38187001	38190000	43	1.433	1.3e-07	-0.49	Dst;LOC102551615	Cytoskeleton	-	-
+Permethrin_between	partial (10-50%)	DMR10:35886001	chr10	35886001	35887000	16	1.6	1.3e-07	0.34	Hnrnph1;Rufy1	Translation	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:107037001	chr10	107037001	107040000	90	3.0	1.3e-07	0.41	Pgs1;Dnah17	Transport;Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR13:74939001	chr13	74939001	74940000	12	1.2	1.3e-07	0.54	Rasal2;LOC108352559	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:214686001	chr1	214686001	214687000	5	0.5	1.4e-07	0.57	Muc2	Extracellular Matrix	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:155898001	chr5	155898001	155900000	22	1.1	1.4e-07	0.43	Hspg2		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:14389001	chr6	14389001	14391000	22	1.1	1.4e-07	0.63	Nrxn1		-	TRF
+Permethrin_between	partial (10-50%)	DMR7:30010001	chr7	30010001	30011000	14	1.4	1.4e-07	-0.56	Ano4;Nr1h4	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:99731001	chr7	99731001	99733000	27	1.35	1.4e-07	0.43	Nsmce2		-	TRF
+Permethrin_between	partial (10-50%)	DMR8:82522001	chr8	82522001	82524000	17	0.85	1.4e-07	0.49	Tmod2	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR9:16133001	chr9	16133001	16136000	58	1.933	1.4e-07	-0.48	Prph2;LOC100911489		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:9912001	chr10	9912001	9914000	16	0.8	1.4e-07	0.43	Rbfox1	Translation	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:22766001	chr12	22766001	22768000	43	2.15	1.4e-07	0.38	Fis1		-	TRF
+Permethrin_between	partial (10-50%)	DMR13:25521001	chr13	25521001	25522000	7	0.7	1.4e-07	0.37	Pign	Extracellular Matrix	-	TRF
+Permethrin_between	partial (10-50%)	DMR13:78737001	chr13	78737001	78738000	14	1.4	1.4e-07	-0.42	Rc3h1		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:5676001	chr16	5676001	5677000	7	0.7	1.4e-07	0.28	Cacna2d3	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:49132001	chr1	49132001	49133000	25	2.5	1.5e-07	0.64	Park2		-	TRF
+Permethrin_between	partial (10-50%)	DMR6:1107001	chr6	1107001	1111000	50	1.25	1.5e-07	0.32	Vit	Extracellular Matrix	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:95475001	chr6	95475001	95476000	11	1.1	1.5e-07	-0.29	Dhrs7	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:23730001	chr8	23730001	23732000	37	1.85	1.5e-07	0.49	Bbs9		-	TRF
+Permethrin_between	partial (10-50%)	DMR8:109596001	chr8	109596001	109604000	98	1.225	1.5e-07	-0.38	Ppp2r3a	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR9:9658001	chr9	9658001	9660000	41	2.05	1.5e-07	0.5	Vav1		-	TRF,Satellite
+Permethrin_between	partial (10-50%)	DMR11:81961001	chr11	81961001	81962000	51	5.1	1.5e-07	0.5	LOC102552590;Dgkg	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:10517001	chr12	10517001	10520000	97	3.233	1.5e-07	0.55	Cdk8		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR14:41988001	chr14	41988001	41990000	41	2.05	1.5e-07	0.29	Atp8a1	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR20:7852001	chr20	7852001	7853000	24	2.4	1.5e-07	0.5	Ppard	Transcription	-	-
+Permethrin_between	partial (10-50%)	DMR20:34970001	chr20	34970001	34972000	15	0.75	1.5e-07	0.48	Fam184a		-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMRX:93124001	chrX	93124001	93130000	95	1.583	1.5e-07	-0.29	Pcdh11x		-	TRF
+Permethrin_between	partial (10-50%)	DMR2:132238001	chr2	132238001	132239000	69	6.9	1.6e-07	0.62	RGD1563562	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:7593001	chr3	7593001	7596000	58	1.933	1.6e-07	0.44	Cfap77	Development	-	-
+Permethrin_between	partial (10-50%)	DMR11:73180001	chr11	73180001	73182000	33	1.65	1.6e-07	0.37	Acap2		-	TRF
+Permethrin_between	partial (10-50%)	DMR13:34893001	chr13	34893001	34894000	11	1.1	1.6e-07	0.5	Gli2	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR14:104468001	chr14	104468001	104469000	6	0.6	1.6e-07	0.45	Rab1a		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:108794001	chr15	108794001	108798000	60	1.5	1.6e-07	0.62	Clybl	Metabolism	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:81363001	chr16	81363001	81365000	39	1.95	1.6e-07	0.42	Rasa3	Signaling	-	-
+Permethrin_between	partial (10-50%)	DMR18:70684001	chr18	70684001	70685000	20	2.0	1.6e-07	-0.47	Myo5b	Cytoskeleton	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:260347001	chr1	260347001	260348000	26	2.6	1.7e-07	-0.42	Opalin;Tll2	Protease	-	-
+Permethrin_between	partial (10-50%)	DMR3:28633001	chr3	28633001	28635000	25	1.25	1.7e-07	0.36	Arhgap15	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:62788001	chr4	62788001	62792000	55	1.375	1.7e-07	0.41	LOC689574;Slc13a4	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:119099001	chr4	119099001	119101000	27	1.35	1.7e-07	-0.37	Antxr1	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:140872001	chr5	140872001	140874000	18	0.9	1.7e-07	0.54	Hpcal4		-	TRF
+Permethrin_between	partial (10-50%)	DMR7:6575001	chr7	6575001	6580000	78	1.56	1.7e-07	-0.28	Olr966-ps		-	TRF
+Permethrin_between	partial (10-50%)	DMR7:15251001	chr7	15251001	15254000	38	1.267	1.7e-07	-0.67	LOC102548621;Zfp472		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR13:7455001	chr13	7455001	7459000	39	0.975	1.7e-07	-0.36	Cntnap5c		-	TRF
+Permethrin_between	partial (10-50%)	DMR14:19015001	chr14	19015001	19017000	13	0.65	1.7e-07	0.52	Rassf6	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:14192001	chr16	14192001	14193000	23	2.3	1.7e-07	0.37	Ccser2		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:59299001	chr10	59299001	59300000	8	0.8	1.8e-07	-0.45	Ankfy1	Transport	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:51525001	chr12	51525001	51527000	32	1.6	1.8e-07	0.5	Ttc28	Cytoskeleton	-	-
+Permethrin_between	partial (10-50%)	DMR15:42729001	chr15	42729001	42730000	21	2.1	1.8e-07	0.35	LOC102555773;Adam2	Protease	-	TRF
+Permethrin_between	partial (10-50%)	DMR15:87899001	chr15	87899001	87901000	19	0.95	1.8e-07	0.4	Slain1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:16179001	chr16	16179001	16180000	4	0.4	1.8e-07	0.36	Nrg3	Growth Factors	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR20:3410001	chr20	3410001	3411000	18	1.8	1.8e-07	0.33	Nrm;Mdc1		-	TRF
+Permethrin_between	partial (10-50%)	DMR20:32420001	chr20	32420001	32421000	38	3.8	1.8e-07	-0.33	Ccar1	Epigenetic	-	TRF
+Permethrin_between	partial (10-50%)	DMRX:25529001	chrX	25529001	25530000	23	2.3	1.8e-07	0.51	Mid1	Proteolysis	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:189891001	chr1	189891001	189892000	6	0.6	1.9e-07	0.48	Thumpd1;Tmem159;LOC108349820;Zp2		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:191390001	chr1	191390001	191396000	85	1.417	1.9e-07	-0.28	Hs3st2	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:248124001	chr1	248124001	248126000	24	1.2	1.9e-07	0.59	Il33		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:251210001	chr1	251210001	251211000	7	0.7	1.9e-07	0.36	Papss2		-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR5:7160001	chr5	7160001	7163000	22	0.7333	1.9e-07	0.42	RGD1564053		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:7329001	chr5	7329001	7330000	13	1.3	1.9e-07	0.35	RGD1564053		-	TRF
+Permethrin_between	partial (10-50%)	DMR6:78733001	chr6	78733001	78735000	10	0.5	1.9e-07	0.41	RGD1560556		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:23679001	chr10	23679001	23680000	6	0.6	1.9e-07	0.54	Ebf1	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:27138001	chr10	27138001	27139000	13	1.3	1.9e-07	-0.53	Gabrg2;LOC102548672	Ion Channel	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:89024001	chr10	89024001	89026000	31	1.55	1.9e-07	0.32	Fam134c;Tubg1	Cytoskeleton	-	-
+Permethrin_between	partial (10-50%)	DMR10:108456001	chr10	108456001	108457000	1	0.1	1.9e-07	0.55	Card14		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR11:15502001	chr11	15502001	15503000	10	1.0	1.9e-07	-0.58	Usp25	Protease	-	TRF
+Permethrin_between	partial (10-50%)	DMR17:50211001	chr17	50211001	50213000	9	0.45	1.9e-07	0.68	Sugct	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR20:30355001	chr20	30355001	30357000	37	1.85	1.9e-07	0.55	Unc5b	Receptor	-	-
+Permethrin_between	partial (10-50%)	DMR1:8592001	chr1	8592001	8594000	16	0.8	2e-07	-0.49	Adgrg6	Signaling	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:198560001	chr1	198560001	198561000	10	1.0	2e-07	0.41	Qprt;LOC108349646		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:25432001	chr5	25432001	25433000	3	0.3	2e-07	0.29	Cdh17	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:78100001	chr6	78100001	78102000	20	1.0	2e-07	0.33	Slc25a21	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:24661001	chr12	24661001	24663000	14	0.7	2e-07	0.35	Vps37d;Dnajc30;Wbscr22	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR13:74263001	chr13	74263001	74264000	7	0.7	2e-07	0.42	Abl2;Tor3a	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR13:80299001	chr13	80299001	80300000	7	0.7	2e-07	0.51	Dnm3	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR14:3869001	chr14	3869001	3872000	55	1.833	2e-07	0.43	Hfm1	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:125948001	chr1	125948001	125950000	18	0.9	2.1e-07	-0.43	Fam189a1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:134776001	chr5	134776001	134780000	63	1.575	2.1e-07	0.35	Dmbx1	Development	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:53670001	chr6	53670001	53672000	16	0.8	2.1e-07	-0.43	Hdac9		-	TRF
+Permethrin_between	partial (10-50%)	DMR10:54228001	chr10	54228001	54229000	6	0.6	2.1e-07	0.56	Gas7	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:61342001	chr10	61342001	61346000	60	1.5	2.1e-07	0.4	Rap1gap2	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR11:46642001	chr11	46642001	46643000	10	1.0	2.1e-07	0.34	Impg2	Extracellular Matrix	-	TRF
+Permethrin_between	partial (10-50%)	DMR15:47650001	chr15	47650001	47651000	5	0.5	2.1e-07	0.45	Msra	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR19:10413001	chr19	10413001	10414000	42	4.2	2.1e-07	0.38	Adgrg3;Adgrg1	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMRX:53007001	chrX	53007001	53013000	66	1.1	2.1e-07	-0.39	Dmd		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:48727001	chr1	48727001	48728000	13	1.3	2.2e-07	0.7	Agpat4	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:45920001	chr2	45920001	45922000	9	0.45	2.2e-07	0.57	Arl15		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:127398001	chr5	127398001	127399000	25	2.5	2.2e-07	-0.35	Lrp8	Binding Proteins	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:22366001	chr8	22366001	22367000	12	1.2	2.2e-07	0.43	Slc44a2	Transport	-	Satellite
+Permethrin_between	partial (10-50%)	DMR9:16904001	chr9	16904001	16907000	53	1.767	2.2e-07	-0.49	Ttbk1	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:76222001	chr10	76222001	76223000	0	0.0	2.2e-07	0.4	LOC303431;Scpep1	Protease	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR14:108436001	chr14	108436001	108437000	21	2.1	2.2e-07	0.38	Pus10		-	TRF
+Permethrin_between	partial (10-50%)	DMR16:16451001	chr16	16451001	16452000	5	0.5	2.2e-07	0.57	Nrg3	Growth Factors	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR18:755001	chr18	755001	756000	5	0.5	2.2e-07	-0.5	Zfp136;LOC100360541	Transcription	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR19:10775001	chr19	10775001	10776000	26	2.6	2.2e-07	0.37	Rspry1		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:76428001	chr1	76428001	76433000	58	1.16	2.3e-07	-0.37	Sult2a2		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:148461001	chr1	148461001	148464000	72	2.4	2.3e-07	0.36	Mpp1		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:165317001	chr1	165317001	165321000	50	1.25	2.3e-07	0.36	P4ha3	Golgi	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:52556001	chr6	52556001	52558000	24	1.2	2.3e-07	0.33	Atxn7l1		-	TRF
+Permethrin_between	partial (10-50%)	DMR7:60324001	chr7	60324001	60328000	35	0.875	2.3e-07	0.4	Lyc2;Lyz2		-	TRF
+Permethrin_between	partial (10-50%)	DMR9:13100001	chr9	13100001	13106000	113	1.883	2.3e-07	0.31	Kif6	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:43103001	chr10	43103001	43105000	26	1.3	2.3e-07	0.37	Galnt10;LOC102553586	Golgi	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR11:13977001	chr11	13977001	13978000	7	0.7	2.3e-07	-0.5	Lipi	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:197030001	chr1	197030001	197032000	24	1.2	2.4e-07	0.39	Il21r;Gtf3c1	Receptor;Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:50187001	chr5	50187001	50189000	32	1.6	2.4e-07	0.47	Cfap206		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:91412001	chr8	91412001	91414000	36	1.8	2.4e-07	-0.46	Ttk;LOC108351756	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:115761001	chr8	115761001	115765000	37	0.925	2.4e-07	-0.34	Dock3	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR16:80999001	chr16	80999001	81001000	44	2.2	2.4e-07	0.42	Dcun1d2		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:85100001	chr16	85100001	85101000	18	1.8	2.4e-07	0.45	Myo16		-	-
+Permethrin_between	partial (10-50%)	DMR3:103729001	chr3	103729001	103730000	18	1.8	2.5e-07	0.34	Lpcat4;Nutm1	Metabolism	-	-
+Permethrin_between	partial (10-50%)	DMR4:174081001	chr4	174081001	174082000	9	0.9	2.5e-07	0.34	Pik3c2g	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:115416001	chr6	115416001	115417000	19	1.9	2.5e-07	0.41	Ston2	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR9:10353001	chr9	10353001	10354000	17	1.7	2.5e-07	0.34	Ranbp3	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:19632001	chr10	19632001	19634000	18	0.9	2.5e-07	0.4	Spdl1	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:36972001	chr12	36972001	36973000	17	1.7	2.5e-07	0.36	Ncor2	Epigenetic	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR13:55846001	chr13	55846001	55847000	12	1.2	2.5e-07	-0.4	Lhx9	Development	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:142290001	chr1	142290001	142294000	57	1.425	2.6e-07	-0.43	Blm	Epigenetic	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:106929001	chr5	106929001	106932000	11	0.3667	2.6e-07	-0.41	Ifna4	Immune	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:154230001	chr5	154230001	154233000	65	2.167	2.6e-07	0.43	Pnrc2;Cnr2	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR6:71273001	chr6	71273001	71275000	23	1.15	2.6e-07	-0.56	Prkd1	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR8:73581001	chr8	73581001	73583000	15	0.75	2.6e-07	0.28	LOC108351734;C2cd4b		-	TRF
+Permethrin_between	partial (10-50%)	DMR10:7143001	chr10	7143001	7146000	37	1.233	2.6e-07	0.48	Abat	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:46129001	chr12	46129001	46136000	108	1.543	2.6e-07	0.31	Ccdc60		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR14:3304001	chr14	3304001	3308000	65	1.625	2.6e-07	0.5	Btbd8		-	TRF
+Permethrin_between	partial (10-50%)	DMR14:42454001	chr14	42454001	42456000	30	1.5	2.6e-07	0.4	LOC108352852;Slc30a9	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR19:54055001	chr19	54055001	54057000	20	1.0	2.6e-07	0.38	Gse1;RGD1565689		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:38263001	chr4	38263001	38264000	11	1.1	2.7e-07	-0.4	Phf14	Transcription	-	Low_complexity
+Permethrin_between	partial (10-50%)	DMR8:67384001	chr8	67384001	67387000	38	1.267	2.7e-07	0.52	Coro2b	Cytoskeleton	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:74111001	chr10	74111001	74112000	5	0.5	2.7e-07	0.65	Dhx40	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR11:62400001	chr11	62400001	62402000	29	1.45	2.7e-07	-0.26	Zbtb20	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR14:82701001	chr14	82701001	82704000	31	1.033	2.7e-07	0.35	Maea		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:102722001	chr15	102722001	102723000	10	1.0	2.7e-07	-0.55	Gpc6		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:22792001	chr16	22792001	22793000	22	2.2	2.7e-07	-0.56	Csgalnact1;LOC680966	Golgi	-	TRF
+Permethrin_between	partial (10-50%)	DMR17:50593001	chr17	50593001	50594000	19	1.9	2.7e-07	-0.3	Sugct	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR19:52900001	chr19	52900001	52901000	16	1.6	2.7e-07	0.28	RGD1304884		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:192964001	chr1	192964001	192965000	17	1.7	2.8e-07	-0.35	Rbbp6	Proteolysis	-	-
+Permethrin_between	partial (10-50%)	DMR2:224869001	chr2	224869001	224871000	16	0.8	2.8e-07	0.48	Alg14;LOC108350097	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR6:132366001	chr6	132366001	132369000	58	1.933	2.8e-07	0.35	Eml1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:74243001	chr7	74243001	74244000	31	3.1	2.8e-07	0.45	Vps13b		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:90735001	chr10	90735001	90737000	31	1.55	2.8e-07	0.33	Adam11	Protease	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR14:80936001	chr14	80936001	80942000	58	0.9667	2.8e-07	0.49	Dok7		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:109034001	chr15	109034001	109036000	27	1.35	2.8e-07	0.43	Pcca	Metabolism	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR17:44416001	chr17	44416001	44419000	37	1.233	2.8e-07	0.71	RGD1561897		-	Satellite
+Permethrin_between	partial (10-50%)	DMR18:71086001	chr18	71086001	71088000	26	1.3	2.8e-07	0.53	Dym		-	TRF
+Permethrin_between	partial (10-50%)	DMR2:256982001	chr2	256982001	256983000	27	2.7	2.9e-07	0.53	Ifi44l		-	TRF
+Permethrin_between	partial (10-50%)	DMR4:72277001	chr4	72277001	72278000	1	0.1	2.9e-07	0.47	Olr808	Receptor	-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR7:135965001	chr7	135965001	135966000	21	2.1	2.9e-07	0.37	Tmem117		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR11:12519001	chr11	12519001	12521000	11	0.55	2.9e-07	-0.43	Robo2		-	TRF
+Permethrin_between	partial (10-50%)	DMR11:84464001	chr11	84464001	84466000	18	0.9	2.9e-07	0.37	Yeats2;Abcc5	Transcription;Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR20:47101001	chr20	47101001	47104000	46	1.533	2.9e-07	0.43	Lace1		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:170906001	chr1	170906001	170911000	69	1.38	3e-07	-0.32	Olr216-ps;LOC100911720;Olr217	Receptor	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:176308001	chr1	176308001	176309000	4	0.4	3e-07	0.26	Galnt18	Golgi	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:150598001	chr3	150598001	150599000	4	0.4	3e-07	0.45	Ahcy	Metabolism	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:159017001	chr5	159017001	159018000	21	2.1	3e-07	-0.37	Arhgef10l	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:97685001	chr10	97685001	97688000	33	1.1	3e-07	0.36	Gna13	Signaling	-	-
+Permethrin_between	partial (10-50%)	DMR12:48044001	chr12	48044001	48045000	24	2.4	3e-07	0.56	Myo1h		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR17:16148001	chr17	16148001	16150000	46	2.3	3e-07	0.36	Fam120a		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:49031001	chr1	49031001	49032000	12	1.2	3.1e-07	0.37	Park2		-	TRF
+Permethrin_between	partial (10-50%)	DMR2:94975001	chr2	94975001	94977000	59	2.95	3.1e-07	0.36	Tpd52		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:141456001	chr5	141456001	141457000	26	2.6	3.1e-07	0.47	Rhbdl2		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:46838001	chr8	46838001	46839000	11	1.1	3.1e-07	0.36	Grik4	Receptor	-	TRF
+Permethrin_between	partial (10-50%)	DMR9:93189001	chr9	93189001	93190000	7	0.7	3.1e-07	0.53	Armc9	Cytoskeleton	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR9:111625001	chr9	111625001	111628000	85	2.833	3.1e-07	0.48	Fer		-	TRF
+Permethrin_between	partial (10-50%)	DMR10:106869001	chr10	106869001	106872000	49	1.633	3.1e-07	0.52	Birc5;Tmem235;LOC688286	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:16104001	chr12	16104001	16112000	159	1.988	3.1e-07	0.35	Ttyh3;Lfng	Transport;Golgi	-	-
+Permethrin_between	partial (10-50%)	DMR17:64459001	chr17	64459001	64460000	10	1.0	3.1e-07	0.44	Chrm3	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:50054001	chr3	50054001	50056000	32	1.6	3.2e-07	0.34	Fign	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:148698001	chr3	148698001	148699000	20	2.0	3.2e-07	0.39	Tm9sf4;Tspy26	Transport;Epigenetic	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:55613001	chr6	55613001	55614000	10	1.0	3.2e-07	0.51	Bzw2	Transcription	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:144928001	chr7	144928001	144929000	8	0.8	3.2e-07	0.35	Copz1;Gpr84	Transport;Signaling	-	-
+Permethrin_between	partial (10-50%)	DMR9:27582001	chr9	27582001	27584000	13	0.65	3.2e-07	-0.43	Kcnq5	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR9:31843001	chr9	31843001	31844000	6	0.6	3.2e-07	-0.43	Adgrb3	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR9:96203001	chr9	96203001	96204000	17	1.7	3.2e-07	-0.63	Sh3bp4		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:97086001	chr10	97086001	97087000	15	1.5	3.2e-07	-0.45	Cep112		-	TRF
+Permethrin_between	partial (10-50%)	DMR14:43125001	chr14	43125001	43127000	24	1.2	3.2e-07	0.36	Uchl1	Protease	-	-
+Permethrin_between	partial (10-50%)	DMR2:252455001	chr2	252455001	252459000	78	1.95	3.3e-07	0.6	Dnase2b;Uox	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:49972001	chr4	49972001	49973000	18	1.8	3.3e-07	-0.49	Ptprz1	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR6:93758001	chr6	93758001	93763000	52	1.04	3.3e-07	-0.29	Dact1		-	Satellite
+Permethrin_between	partial (10-50%)	DMR8:50579001	chr8	50579001	50581000	18	0.9	3.3e-07	0.47	Zfp259;Bud13		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:261010001	chr1	261010001	261013000	46	1.533	3.4e-07	0.37	Arhgap19	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:167126001	chr5	167126001	167129000	57	1.9	3.4e-07	0.39	Gpr157	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR19:55883001	chr19	55883001	55885000	39	1.95	3.4e-07	-0.39	LOC108348981;LOC102551789;Spg7	Protease	-	TRF
+Permethrin_between	partial (10-50%)	DMR20:3447001	chr20	3447001	3448000	9	0.9	3.4e-07	0.36	Flot1;Ier3		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:73805001	chr3	73805001	73806000	3	0.3	3.5e-07	0.33	Olr507	Receptor	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:117483001	chr3	117483001	117485000	17	0.85	3.5e-07	0.51	Slc12a1;LOC102555270	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:60656001	chr4	60656001	60657000	10	1.0	3.5e-07	0.39	Exoc4	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR6:3107001	chr6	3107001	3109000	41	2.05	3.5e-07	0.4	Arhgef33;Sos1	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:45771001	chr12	45771001	45774000	53	1.767	3.5e-07	0.46	Srrm4		-	-
+Permethrin_between	partial (10-50%)	DMR14:38095001	chr14	38095001	38097000	35	1.75	3.5e-07	0.42	Txk;Nipal1		-	TRF
+Permethrin_between	partial (10-50%)	DMR19:39625001	chr19	39625001	39627000	28	1.4	3.5e-07	0.44	RGD1562833		-	TRF
+Permethrin_between	partial (10-50%)	DMR3:157806001	chr3	157806001	157808000	23	1.15	3.6e-07	0.46	Ptprt	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:138299001	chr5	138299001	138304000	81	1.62	3.6e-07	0.35	P3h1;Cldn19	Extracellular Matrix;Cell Junction	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:54234001	chr6	54234001	54235000	15	1.5	3.6e-07	0.37	Hdac9		-	TRF
+Permethrin_between	partial (10-50%)	DMR7:130333001	chr7	130333001	130334000	10	1.0	3.6e-07	0.26	Lmf2;Ncaph2;Tymp	Golgi	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:130234001	chr8	130234001	130235000	15	1.5	3.6e-07	0.6	Lyzl4		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:69067001	chr10	69067001	69068000	8	0.8	3.6e-07	0.4	Asic2;LOC103693402	Transport	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:24986001	chr15	24986001	24988000	37	1.85	3.6e-07	0.35	Peli2	Proteolysis	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:242942001	chr1	242942001	242943000	5	0.5	3.7e-07	0.34	Dock8	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:18896001	chr2	18896001	18897000	3	0.3	3.7e-07	0.63	Xrcc4	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:54884001	chr2	54884001	54886000	12	0.6	3.7e-07	0.55	Prkaa1	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:189202001	chr2	189202001	189203000	15	1.5	3.7e-07	0.37	She;Il6r	Receptor	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:196321001	chr2	196321001	196322000	10	1.0	3.7e-07	0.57	Lysmd1;Tnfaip8l2;Sema6c	Signaling	-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR4:62514001	chr4	62514001	62519000	90	1.8	3.7e-07	0.36	RGD1565367	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR7:27780001	chr7	27780001	27781000	16	1.6	3.7e-07	0.3	RGD1560034		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:120187001	chr7	120187001	120191000	80	2.0	3.7e-07	0.32	Triobp	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR11:11513001	chr11	11513001	11514000	10	1.0	3.7e-07	-0.46	Robo2		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:6048001	chr12	6048001	6049000	23	2.3	3.7e-07	0.33	Rxfp2	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR9:15871001	chr9	15871001	15872000	17	1.7	3.8e-07	0.38	Trerf1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:108327001	chr10	108327001	108329000	26	1.3	3.8e-07	0.52	Ccdc40;Tbc1d16	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR15:18600001	chr15	18600001	18603000	66	2.2	3.8e-07	0.57	Pxk		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR17:51917001	chr17	51917001	51919000	20	1.0	3.8e-07	0.27	Inhba;LOC103694103	Growth Factors	-	TRF
+Permethrin_between	partial (10-50%)	DMR20:30193001	chr20	30193001	30196000	37	1.233	3.8e-07	0.43	Cdh23	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR9:88060001	chr9	88060001	88061000	19	1.9	3.9e-07	0.34	Irs1		-	-
+Permethrin_between	partial (10-50%)	DMR1:82592001	chr1	82592001	82595000	45	1.5	4e-07	0.36	Cyp2s1	Metabolism	-	-
+Permethrin_between	partial (10-50%)	DMR1:256869001	chr1	256869001	256870000	27	2.7	4e-07	0.29	Pde6c	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:2724001	chr3	2724001	2725000	34	3.4	4e-07	0.39	Lcn12;C8g;Fbxw5	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR9:10156001	chr9	10156001	10157000	10	1.0	4e-07	0.55	Mllt1;LOC316124	Transcription;Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR11:50874001	chr11	50874001	50875000	0	0.0	4e-07	0.59	Alcam	Immune	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:1819001	chr16	1819001	1820000	16	1.6	4e-07	0.33	Zmiz1;Mir3075		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:93689001	chr1	93689001	93690000	23	2.3	4.1e-07	0.34	Zfp536	Transcription	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:101680001	chr1	101680001	101681000	9	0.9	4.1e-07	0.45	Sec1;Ntn5;Car11;Dbp	Golgi;Extracellular Matrix;Transcription	-	TRF,Satellite
+Permethrin_between	partial (10-50%)	DMR3:113472001	chr3	113472001	113477000	60	1.2	4.1e-07	-0.46	Wdr76;Frmd5		-	TRF
+Permethrin_between	partial (10-50%)	DMR9:42954001	chr9	42954001	42956000	7	0.35	4.1e-07	0.32	Fer1l5	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:23457001	chr1	23457001	23459000	31	1.55	4.2e-07	0.41	Eya4;LOC103690935		-	-
+Permethrin_between	partial (10-50%)	DMR2:226604001	chr2	226604001	226605000	24	2.4	4.2e-07	0.4	Bcar3		-	TRF
+Permethrin_between	partial (10-50%)	DMR5:171290001	chr5	171290001	171292000	30	1.5	4.2e-07	0.41	Cep104;Lrrc47	Translation	-	TRF
+Permethrin_between	partial (10-50%)	DMR6:136625001	chr6	136625001	136627000	65	3.25	4.2e-07	0.37	Tdrd9	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:60427001	chr7	60427001	60428000	19	1.9	4.2e-07	0.36	Cpsf6	Translation	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR13:90003001	chr13	90003001	90005000	16	0.8	4.2e-07	0.42	Cd244;LOC103692282;Ly9	Immune	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR19:55451001	chr19	55451001	55456000	126	2.52	4.2e-07	0.46	Cbfa2t3;LOC108348958	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:260331001	chr2	260331001	260332000	12	1.2	4.3e-07	0.57	Slc44a5;LOC102553583	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:23670001	chr4	23670001	23671000	21	2.1	4.3e-07	-0.31	Zfp804b		-	TRF
+Permethrin_between	partial (10-50%)	DMR9:97294001	chr9	97294001	97296000	18	0.9	4.3e-07	0.35	Iqca1		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:57708001	chr10	57708001	57709000	18	1.8	4.3e-07	-0.31	Nlrp1a		-	TRF
+Permethrin_between	partial (10-50%)	DMR20:45550001	chr20	45550001	45552000	32	1.6	4.3e-07	0.38	Cdk19	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:215514001	chr1	215514001	215516000	34	1.7	4.4e-07	0.34	Ifitm10		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:19934001	chr2	19934001	19935000	1	0.1	4.4e-07	0.64	Atg10	Proteolysis	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:22959001	chr2	22959001	22961000	26	1.3	4.4e-07	0.36	Homer1		-	TRF
+Permethrin_between	partial (10-50%)	DMR2:212359001	chr2	212359001	212365000	66	1.1	4.4e-07	-0.33	Vav3		-	TRF
+Permethrin_between	partial (10-50%)	DMR2:257471001	chr2	257471001	257473000	29	1.45	4.4e-07	-0.43	Nexn;LOC102548862	Cytoskeleton	-	-
+Permethrin_between	partial (10-50%)	DMR6:137846001	chr6	137846001	137847000	29	2.9	4.5e-07	-0.36	Pacs2		-	TRF
+Permethrin_between	partial (10-50%)	DMR8:7870001	chr8	7870001	7871000	1	0.1	4.5e-07	0.54	Cntn5		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR9:9425001	chr9	9425001	9426000	11	1.1	4.5e-07	-0.28	Adgre1	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR13:35055001	chr13	35055001	35056000	11	1.1	4.5e-07	0.33	Gli2	Transcription	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:37780001	chr16	37780001	37789000	104	1.156	4.5e-07	-0.35	Glra3	Ion Channel	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:189515001	chr2	189515001	189517000	74	3.7	4.6e-07	0.3	Nup210l	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:64860001	chr4	64860001	64863000	50	1.667	4.6e-07	0.38	Creb3l2		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:65191001	chr8	65191001	65194000	32	1.067	4.6e-07	0.35	Thsd4		-	TRF
+Permethrin_between	partial (10-50%)	DMR9:44648001	chr9	44648001	44650000	69	3.45	4.6e-07	0.35	Txndc9;Eif5b	Signaling;Translation	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:23172001	chr12	23172001	23175000	23	0.7667	4.6e-07	-0.42	Cux1	Development	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:42074001	chr12	42074001	42076000	32	1.6	4.6e-07	0.37	Tbx5	Transcription	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR14:108074001	chr14	108074001	108077000	28	0.9333	4.6e-07	0.39	Usp34;LOC108352814	Protease	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:267237001	chr1	267237001	267240000	51	1.7	4.7e-07	0.32	Sh3pxd2a		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:35830001	chr7	35830001	35834000	21	0.525	4.7e-07	-0.44	Cep83		-	TRF
+Permethrin_between	partial (10-50%)	DMR19:49682001	chr19	49682001	49684000	35	1.75	4.7e-07	0.34	Bco1;Gan	Metabolism;Cytoskeleton	-	-
+Permethrin_between	partial (10-50%)	DMR19:54917001	chr19	54917001	54921000	64	1.6	4.7e-07	0.32	Zfp469		-	TRF
+Permethrin_between	partial (10-50%)	DMRX:153008001	chrX	153008001	153010000	34	1.7	4.7e-07	0.45	Zfp185		-	TRF
+Permethrin_between	partial (10-50%)	DMR2:237230001	chr2	237230001	237232000	14	0.7	4.8e-07	0.47	Dkk2		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:8891001	chr5	8891001	8892000	33	3.3	4.8e-07	0.41	Cops5	Translation	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:14258001	chr8	14258001	14260000	47	2.35	4.8e-07	0.4	Slc36a4	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:12194001	chr12	12194001	12196000	36	1.8	4.8e-07	-0.44	LOC100360200;RGD1565131		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:112954001	chr3	112954001	112958000	72	1.8	4.9e-07	0.72	Tmem62;Ccndbp1;Epb42	Transcription;Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:64980001	chr5	64980001	64981000	6	0.6	4.9e-07	-0.49	Grin3a	Receptor	-	TRF
+Permethrin_between	partial (10-50%)	DMR5:124407001	chr5	124407001	124409000	21	1.05	4.9e-07	-0.28	C8a		-	TRF
+Permethrin_between	partial (10-50%)	DMR7:65221001	chr7	65221001	65223000	30	1.5	4.9e-07	-0.39	Hmga2;LOC102549373;LOC103690417	Transcription	-	-
+Permethrin_between	partial (10-50%)	DMR8:28850001	chr8	28850001	28851000	11	1.1	4.9e-07	-0.41	Opcml	Immune	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:30748001	chr8	30748001	30749000	8	0.8	4.9e-07	0.5	Ntm	Immune	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:71526001	chr8	71526001	71527000	6	0.6	4.9e-07	0.39	Trip4;Ns5atp9;Csnk1g1	Transcription;Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:41342001	chr2	41342001	41343000	13	1.3	5e-07	-0.45	Pde4d	Signaling	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR6:105479001	chr6	105479001	105481000	31	1.55	5e-07	0.55	Map3k9	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:60816001	chr7	60816001	60817000	12	1.2	5e-07	0.5	Nup107	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:29746001	chr12	29746001	29747000	22	2.2	5e-07	0.35	Caln1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:80126001	chr16	80126001	80128000	28	1.4	5e-07	0.32	Dlgap2	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:158214001	chr3	158214001	158216000	6	0.3	5.1e-07	0.38	Ptprt	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:125864001	chr4	125864001	125866000	24	1.2	5.1e-07	-0.47	Magi1		-	TRF
+Permethrin_between	partial (10-50%)	DMR12:44052001	chr12	44052001	44056000	64	1.6	5.1e-07	0.73	Fbxw8		-	TRF
+Permethrin_between	partial (10-50%)	DMR20:33949001	chr20	33949001	33951000	35	1.75	5.1e-07	0.46	Slc35f1;LOC103689994;LOC102547010		-	TRF
+Permethrin_between	partial (10-50%)	DMRX:72485001	chrX	72485001	72486000	22	2.2	5.1e-07	-0.45	Phka1	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:46048001	chr2	46048001	46050000	21	1.05	5.2e-07	0.42	Arl15		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:177163001	chr4	177163001	177164000	25	2.5	5.2e-07	0.33	St8sia1	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:11060001	chr7	11060001	11062000	35	1.75	5.2e-07	-0.42	Gna15	Signaling	-	-
+Permethrin_between	partial (10-50%)	DMR11:55021001	chr11	55021001	55025000	37	0.925	5.2e-07	-0.39	Morc1		-	TRF
+Permethrin_between	partial (10-50%)	DMR16:83639001	chr16	83639001	83642000	40	1.333	5.2e-07	0.31	Col4a1	Extracellular Matrix	-	TRF
+Permethrin_between	partial (10-50%)	DMRX:152454001	chrX	152454001	152457000	30	1.0	5.2e-07	-0.35	Gabra3	Ion Channel	-	TRF
+Permethrin_between	partial (10-50%)	DMR18:65359001	chr18	65359001	65360000	6	0.6	5.3e-07	0.29	Tcf4	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:166498001	chr1	166498001	166503000	57	1.14	5.4e-07	0.37	Arap1	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:171165001	chr2	171165001	171166000	20	2.0	5.4e-07	0.61	Bche	Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:46627001	chr16	46627001	46628000	15	1.5	5.4e-07	-0.43	Tenm3		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR20:16313001	chr20	16313001	16314000	10	1.0	5.4e-07	-0.52	NEWGENE_1590969		-	-
+Permethrin_between	partial (10-50%)	DMR1:277655001	chr1	277655001	277657000	5	0.25	5.5e-07	0.8	Tdrd1	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:205195001	chr2	205195001	205197000	39	1.95	5.5e-07	-0.3	Tspan2		-	TRF
+Permethrin_between	partial (10-50%)	DMR3:167030001	chr3	167030001	167031000	14	1.4	5.5e-07	0.59	Zfp217	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:137079001	chr5	137079001	137081000	29	1.45	5.5e-07	0.44	Ptprf	Signaling	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:153223001	chr5	153223001	153224000	22	2.2	5.5e-07	0.28	Rhd;Tmem50a	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:101637001	chr1	101637001	101640000	53	1.767	5.6e-07	0.4	Mamstr;Fut2	Golgi	-	TRF,Satellite
+Permethrin_between	partial (10-50%)	DMR4:87228001	chr4	87228001	87230000	19	0.95	5.6e-07	0.37	Fkbp9;Nt5c3a	Metabolism	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR17:72254001	chr17	72254001	72255000	6	0.6	5.6e-07	0.41	Taf3		-	-
+Permethrin_between	partial (10-50%)	DMR19:24493001	chr19	24493001	24496000	41	1.367	5.6e-07	0.3	Elmod2;Mgat4d	Cytoskeleton;Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:83230001	chr1	83230001	83232000	29	1.45	5.7e-07	-0.27	Cyp2b3	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:85020001	chr1	85020001	85023000	69	2.3	5.7e-07	0.32	Fcgbp	Extracellular Matrix	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:118784001	chr3	118784001	118785000	12	1.2	5.7e-07	-0.42	Atp8b4	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:172692001	chr5	172692001	172694000	31	1.55	5.7e-07	0.36	Prkcz	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:9985001	chr12	9985001	9986000	20	2.0	5.7e-07	0.4	Rasl11a		-	-
+Permethrin_between	partial (10-50%)	DMR13:110848001	chr13	110848001	110851000	62	2.067	5.7e-07	0.33	Rcor3		-	TRF
+Permethrin_between	partial (10-50%)	DMR15:37747001	chr15	37747001	37748000	10	1.0	5.7e-07	0.38	Ift88		-	TRF
+Permethrin_between	partial (10-50%)	DMR2:202811001	chr2	202811001	202814000	36	1.2	5.8e-07	0.35	Fam46c		-	-
+Permethrin_between	partial (10-50%)	DMR4:155675001	chr4	155675001	155677000	22	1.1	5.8e-07	-0.5	Foxj2;C3ar1	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR7:76080001	chr7	76080001	76081000	18	1.8	5.8e-07	-0.4	Grhl2	Transcription	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:33398001	chr15	33398001	33399000	17	1.7	5.8e-07	0.4	Slc7a8	Transport	-	Low_complexity
+Permethrin_between	partial (10-50%)	DMR16:71754001	chr16	71754001	71755000	11	1.1	5.8e-07	-0.68	Plekha2		-	TRF
+Permethrin_between	partial (10-50%)	DMR1:87391001	chr1	87391001	87392000	13	1.3	5.9e-07	0.5	Sipa1l3;LOC108348907	Signaling	-	TRF,Satellite
+Permethrin_between	partial (10-50%)	DMR15:48628001	chr15	48628001	48630000	37	1.85	5.9e-07	-0.38	Fzd3;LOC108352940	Receptor	-	TRF
+Permethrin_between	partial (10-50%)	DMR15:59524001	chr15	59524001	59525000	14	1.4	5.9e-07	-0.36	Enox1	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR17:50614001	chr17	50614001	50620000	69	1.15	5.9e-07	-0.31	Sugct	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:15231001	chr3	15231001	15235000	42	1.05	6e-07	0.32	Ttll11	Cytoskeleton	-	-
+Permethrin_between	partial (10-50%)	DMR5:79693001	chr5	79693001	79694000	10	1.0	6e-07	-0.41	Tnfsf8		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR20:45976001	chr20	45976001	45978000	42	2.1	6e-07	0.35	Fig4	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:278550001	chr1	278550001	278552000	21	1.05	6.1e-07	-0.37	Atrnl1	Extracellular Matrix	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:34440001	chr4	34440001	34441000	10	1.0	6.1e-07	0.48	Glcci1		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR5:33532001	chr5	33532001	33533000	8	0.8	6.1e-07	0.54	Cpne3		-	-
+Permethrin_between	partial (10-50%)	DMR17:58106001	chr17	58106001	58108000	8	0.4	6.1e-07	0.59	Adarb2	Metabolism	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR19:55764001	chr19	55764001	55765000	20	2.0	6.1e-07	0.35	Ankrd11		-	TRF
+Permethrin_between	partial (10-50%)	DMR2:33034001	chr2	33034001	33035000	9	0.9	6.2e-07	0.34	NEWGENE_1310139		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:25449001	chr4	25449001	25455000	75	1.25	6.2e-07	-0.37	Steap1		-	TRF
+Permethrin_between	partial (10-50%)	DMR6:135481001	chr6	135481001	135482000	25	2.5	6.2e-07	0.49	Rcor1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:141930001	chr7	141930001	141932000	23	1.15	6.2e-07	0.46	Atf1		-	TRF
+Permethrin_between	partial (10-50%)	DMR6:54203001	chr6	54203001	54204000	11	1.1	6.3e-07	0.33	Hdac9		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:94797001	chr8	94797001	94799000	27	1.35	6.3e-07	-0.43	RGD1559935;Mrap2		-	TRF
+Permethrin_between	partial (10-50%)	DMR13:107292001	chr13	107292001	107294000	29	1.45	6.3e-07	0.57	Ush2a	Extracellular Matrix	-	TRF
+Permethrin_between	partial (10-50%)	DMR19:27432001	chr19	27432001	27434000	13	0.65	6.3e-07	-0.44	Mylk3	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:173976001	chr4	173976001	173982000	63	1.05	6.4e-07	-0.28	Pik3c2g	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR7:23930001	chr7	23930001	23931000	8	0.8	6.4e-07	0.43	Rtcb		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:137002001	chr7	137002001	137007000	68	1.36	6.4e-07	-0.6	Dbx2		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:97624001	chr8	97624001	97625000	43	4.3	6.4e-07	0.35	Tbc1d2b	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:55470001	chr10	55470001	55473000	54	1.8	6.4e-07	-0.39	Rnf222		-	-
+Permethrin_between	partial (10-50%)	DMR12:36267001	chr12	36267001	36270000	44	1.467	6.4e-07	0.28	Tmem132b		-	TRF
+Permethrin_between	partial (10-50%)	DMR14:81480001	chr14	81480001	81484000	45	1.125	6.4e-07	0.37	Sh3bp2;Tnip2		-	TRF
+Permethrin_between	partial (10-50%)	DMR2:5345001	chr2	5345001	5346000	7	0.7	6.5e-07	-0.27	Fam172a		-	TRF
+Permethrin_between	partial (10-50%)	DMR5:15995001	chr5	15995001	15996000	10	1.0	6.5e-07	0.38	Xkr4		-	TRF
+Permethrin_between	partial (10-50%)	DMR6:52528001	chr6	52528001	52530000	44	2.2	6.5e-07	0.37	Atxn7l1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR11:9076001	chr11	9076001	9077000	9	0.9	6.5e-07	0.37	Robo1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:2655001	chr12	2655001	2656000	11	1.1	6.5e-07	0.5	LOC103690865;Cd209f	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR18:74391001	chr18	74391001	74393000	54	2.7	6.5e-07	0.3	Epg5		-	TRF
+Permethrin_between	partial (10-50%)	DMR3:72281001	chr3	72281001	72284000	37	1.233	6.6e-07	0.36	Rtn4rl2;LOC102554396	Receptor	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:179440001	chr4	179440001	179443000	152	5.067	6.6e-07	0.32	Lrmp;Casc1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:29365001	chr7	29365001	29369000	59	1.475	6.6e-07	0.37	Utp20		-	-
+Permethrin_between	partial (10-50%)	DMR8:125036001	chr8	125036001	125037000	11	1.1	6.6e-07	0.36	Rbms3		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR19:25073001	chr19	25073001	25076000	34	1.133	6.6e-07	-0.41	Adgrl1;Asf1b	Signaling;Epigenetic	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:79793001	chr1	79793001	79794000	10	1.0	6.7e-07	0.47	Pglyrp1;Ccdc61	Epigenetic	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:164295001	chr1	164295001	164297000	15	0.75	6.7e-07	0.43	Map6;Serpinh1	Protease; Proteolysis	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:195001	chr3	195001	198000	23	0.7667	6.7e-07	-0.48	Nxph2	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:58196001	chr4	58196001	58198000	27	1.35	6.7e-07	0.29	Copg2;Tsga13	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR9:27168001	chr9	27168001	27169000	23	2.3	6.7e-07	0.32	Tram2		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:49877001	chr12	49877001	49879000	28	1.4	6.7e-07	0.35	Myo18b		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:80107001	chr1	80107001	80110000	63	2.1	6.8e-07	0.31	Eml2		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:161457001	chr3	161457001	161462000	115	2.3	6.8e-07	0.35	Slc12a5;Ncoa5	Transport;Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR6:56664001	chr6	56664001	56665000	4	0.4	6.8e-07	0.45	Meox2	Development	-	-
+Permethrin_between	partial (10-50%)	DMR8:66948001	chr8	66948001	66949000	23	2.3	6.8e-07	0.38	Paqr5	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:252855001	chr2	252855001	252856000	9	0.9	6.9e-07	0.41	Ttll7	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR13:90382001	chr13	90382001	90384000	93	4.65	6.9e-07	0.42	Vangl2		-	TRF
+Permethrin_between	partial (10-50%)	DMR19:52845001	chr19	52845001	52847000	16	0.8	6.9e-07	0.33	RGD1304884		-	TRF
+Permethrin_between	partial (10-50%)	DMRX:122979001	chrX	122979001	122980000	10	1.0	6.9e-07	-0.29	Lonrf3	Proteolysis	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:174268001	chr1	174268001	174269000	14	1.4	7e-07	0.38	St5;LOC108349575		-	-
+Permethrin_between	partial (10-50%)	DMR16:68586001	chr16	68586001	68587000	19	1.9	7e-07	-0.36	RGD1562638		-	TRF
+Permethrin_between	partial (10-50%)	DMR19:47441001	chr19	47441001	47442000	6	0.6	7e-07	0.46	Wwox		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:226747001	chr1	226747001	226748000	14	1.4	7.1e-07	-0.41	Vps37c		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR7:130799001	chr7	130799001	130800000	20	2.0	7.1e-07	-0.38	Syt10	Transport	-	-
+Permethrin_between	partial (10-50%)	DMR15:60155001	chr15	60155001	60157000	77	3.85	7.1e-07	0.39	Epsti1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:106643001	chr15	106643001	106645000	28	1.4	7.1e-07	0.36	Stk24		-	-
+Permethrin_between	partial (10-50%)	DMR2:33024001	chr2	33024001	33025000	21	2.1	7.2e-07	0.42	NEWGENE_1310139		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:16940001	chr12	16940001	16942000	23	1.15	7.2e-07	0.4	Mafk;LOC102546414;Ints1	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:17755001	chr12	17755001	17756000	30	3.0	7.2e-07	-0.41	Pdgfa	Growth Factors	-	TRF
+Permethrin_between	partial (10-50%)	DMR17:77814001	chr17	77814001	77817000	38	1.267	7.2e-07	0.38	Frmd4a		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:71778001	chr10	71778001	71780000	43	2.15	7.3e-07	0.52	Aatf	Epigenetic	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:164835001	chr3	164835001	164837000	46	2.3	7.4e-07	0.34	Pard6b;LOC102552887	Cell Junction	-	TRF
+Permethrin_between	partial (10-50%)	DMR6:102838001	chr6	102838001	102840000	18	0.9	7.4e-07	0.46	Rad51b	Transcription	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR15:25093001	chr15	25093001	25096000	31	1.033	7.4e-07	-0.35	Peli2	Proteolysis	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR19:21249001	chr19	21249001	21250000	9	0.9	7.4e-07	-0.36	N4bp1	Translation	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:79748001	chr1	79748001	79749000	15	1.5	7.5e-07	-0.41	LOC100362871;Micb	Immune	-	Low_complexity
+Permethrin_between	partial (10-50%)	DMR9:21236001	chr9	21236001	21237000	9	0.9	7.5e-07	-0.34	Ptchd4	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR9:46710001	chr9	46710001	46711000	9	0.9	7.5e-07	0.5	Map4k4	Signaling	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:276726001	chr1	276726001	276732000	106	1.767	7.6e-07	0.58	Tcf7l2	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:282145001	chr1	282145001	282146000	21	2.1	7.6e-07	0.4	Nanos1;Eif3a	Metabolism;Translation	-	TRF
+Permethrin_between	partial (10-50%)	DMR2:188580001	chr2	188580001	188581000	17	1.7	7.6e-07	-0.4	Dpm3;Slc50a1;Efna1	Transport;Signaling	-	-
+Permethrin_between	partial (10-50%)	DMR13:84518001	chr13	84518001	84519000	6	0.6	7.6e-07	0.36	Ildr2	Immune	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:69850001	chr1	69850001	69851000	8	0.8	7.7e-07	-0.38	Zfp773-ps1;LOC108349540;Zfp772;LOC102547517	Transcription;Transcription	-	-
+Permethrin_between	partial (10-50%)	DMR3:124572001	chr3	124572001	124573000	15	1.5	7.7e-07	-0.35	Rassf2	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:159826001	chr3	159826001	159829000	48	1.6	7.7e-07	0.36	Gdap1l1		-	-
+Permethrin_between	partial (10-50%)	DMR20:30921001	chr20	30921001	30922000	11	1.1	7.8e-07	0.4	Prf1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:241467001	chr2	241467001	241469000	21	1.05	7.9e-07	0.33	Bank1		-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:45669001	chr10	45669001	45671000	14	0.7	7.9e-07	0.39	Wnt9a	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR13:97379001	chr13	97379001	97380000	7	0.7	7.9e-07	0.32	Smyd3		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:178212001	chr4	178212001	178215000	42	1.4	8e-07	0.34	Sox5		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR10:92622001	chr10	92622001	92625000	42	1.4	8.1e-07	0.32	Myl4	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR12:46144001	chr12	46144001	46149000	74	1.48	8.1e-07	0.33	Ccdc60		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:157105001	chr4	157105001	157107000	29	1.45	8.2e-07	0.41	LOC102553636;C1rl	Protease	-	TRF
+Permethrin_between	partial (10-50%)	DMR9:43835001	chr9	43835001	43839000	26	0.65	8.2e-07	0.74	Cnga3	Ion Channel	-	-
+Permethrin_between	partial (10-50%)	DMR11:79427001	chr11	79427001	79429000	13	0.65	8.2e-07	0.49	Lpp	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR11:82670001	chr11	82670001	82673000	42	1.4	8.2e-07	0.41	Senp2;Liph	Protease;Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR19:55901001	chr19	55901001	55903000	28	1.4	8.2e-07	0.38	Spg7	Protease	-	TRF
+Permethrin_between	partial (10-50%)	DMR4:100784001	chr4	100784001	100785000	3	0.3	8.3e-07	0.5	Kcmf1	Proteolysis	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:108864001	chr10	108864001	108868000	66	1.65	8.3e-07	0.41	Rptor		-	-
+Permethrin_between	partial (10-50%)	DMR12:32180001	chr12	32180001	32182000	35	1.75	8.3e-07	0.34	Tmem132d		-	TRF
+Permethrin_between	partial (10-50%)	DMR12:41654001	chr12	41654001	41655000	9	0.9	8.3e-07	0.52	Sdsl;Lhx5	Metabolism;Development	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR4:66514001	chr4	66514001	66516000	10	0.5	8.4e-07	0.45	Hipk2		-	TRF
+Permethrin_between	partial (10-50%)	DMR9:4164001	chr9	4164001	4166000	5	0.25	8.5e-07	0.56	Sult1c2a	Transport	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR17:21651001	chr17	21651001	21654000	57	1.9	8.5e-07	0.37	Gcnt2	Golgi	-	-
+Permethrin_between	partial (10-50%)	DMRX:76876001	chrX	76876001	76877000	11	1.1	8.6e-07	-0.59	Atrx	Transcription	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:279942001	chr1	279942001	279945000	30	1.0	8.7e-07	0.43	LOC681006;Hspa12a		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:3598001	chr2	3598001	3605000	92	1.314	8.7e-07	-0.34	Mctp1		-	TRF
+Permethrin_between	partial (10-50%)	DMR12:37875001	chr12	37875001	37877000	25	1.25	8.7e-07	0.44	Pitpnm2	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR14:9435001	chr14	9435001	9440000	83	1.66	8.7e-07	0.43	Cds1	Transport	-	-
+Permethrin_between	partial (10-50%)	DMRX:123788001	chrX	123788001	123790000	21	1.05	8.7e-07	0.56	Akap14	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:155989001	chr2	155989001	155990000	67	6.7	8.8e-07	0.47	Kcnab1;LOC108350024		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR8:128536001	chr8	128536001	128538000	45	2.25	8.8e-07	-0.43	Scn11a;LOC108351800	Transport	-	Low_complexity
+Permethrin_between	partial (10-50%)	DMR10:107790001	chr10	107790001	107792000	54	2.7	8.8e-07	0.37	Rbfox3	Translation	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR12:14843001	chr12	14843001	14845000	49	2.45	8.8e-07	0.61	Sdk1		-	-
+Permethrin_between	partial (10-50%)	DMR3:119076001	chr3	119076001	119077000	14	1.4	8.9e-07	0.41	Hdc	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR3:140091001	chr3	140091001	140094000	33	1.1	8.9e-07	0.45	Rin2;LOC102555365	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR18:27992001	chr18	27992001	27994000	22	1.1	8.9e-07	0.38	Ctnna1	Cytoskeleton	-	TRF
+Permethrin_between	partial (10-50%)	DMR20:45944001	chr20	45944001	45946000	30	1.5	8.9e-07	0.27	Fig4	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR10:75607001	chr10	75607001	75610000	28	0.9333	9e-07	0.27	Ccdc182		-	TRF
+Permethrin_between	partial (10-50%)	DMR12:45877001	chr12	45877001	45878000	14	1.4	9.1e-07	0.47	Srrm4		-	TRF
+Permethrin_between	partial (10-50%)	DMR4:117954001	chr4	117954001	117955000	15	1.5	9.2e-07	-0.41	Tgfa	Growth Factors	-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR14:37640001	chr14	37640001	37641000	11	1.1	9.2e-07	0.34	Fryl	Cytoskeleton	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:191068001	chr1	191068001	191070000	27	1.35	9.3e-07	0.42	Otoa	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR2:20849001	chr2	20849001	20851000	25	1.25	9.4e-07	-0.3	Acot12	Metabolism	-	TRF
+Permethrin_between	partial (10-50%)	DMR7:109101001	chr7	109101001	109102000	7	0.7	9.4e-07	0.41	Zfat	Transcription	-	Low_complexity
+Permethrin_between	partial (10-50%)	DMR11:31382001	chr11	31382001	31384000	22	1.1	9.4e-07	0.33	Olig2	Transcription	-	TRF
+Permethrin_between	partial (10-50%)	DMR1:101319001	chr1	101319001	101320000	17	1.7	9.5e-07	0.51	Trpm4;Hrc;Ppfia3	Transport	-	Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:171790001	chr3	171790001	171791000	24	2.4	9.5e-07	-0.48	Rab22a		-	TRF,Low_complexity
+Permethrin_between	partial (10-50%)	DMR11:88934001	chr11	88934001	88936000	16	0.8	9.5e-07	0.51	Pkp2;LOC103693606		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR1:6440001	chr1	6440001	6443000	29	0.9667	9.6e-07	0.44	Utrn		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:63025001	chr3	63025001	63028000	38	1.267	9.7e-07	-0.43	Pde11a	Signaling	-	TRF
+Permethrin_between	partial (10-50%)	DMR7:25927001	chr7	25927001	25928000	19	1.9	9.8e-07	0.31	LOC100910996;LOC108351424;Ric8b		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR16:7675001	chr16	7675001	7676000	7	0.7	9.9e-07	0.43	Colq;LOC108353071	Extracellular Matrix	-	TRF
+Permethrin_between	partial (10-50%)	DMR17:87464001	chr17	87464001	87465000	1	0.1	9.9e-07	0.58	Etl4		-	TRF
+Permethrin_between	partial (10-50%)	DMR3:110898001	chr3	110898001	110899000	10	1.0	1e-06	-0.46	Knl1		-	TRF,Simple_repeat
+Permethrin_between	partial (10-50%)	DMR3:160261001	chr3	160261001	160265000	68	1.7	1e-06	0.31	Rims4	Transport	-	TRF
+Permethrin_between	partial (10-50%)	DMR17:76092001	chr17	76092001	76094000	33	1.65	1e-06	0.39	Proser2		-	TRF,Simple_repeat

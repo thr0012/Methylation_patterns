@@ -1,0 +1,41 @@
+set	label	feature	n_dmrs	obs_10	null_10	fold_10	p_10	n_hit_10	obs_50	null_50	fold_50	p_50	n_hit_50
+Permethrin_between	Beck 2022 permethrin+DEET F3 vs control (p<1e-6)	Artifact-prone (union)	8093	0.1933	0.1392	1.388	0.001998	1564	0.02064	0.007903	2.611	0.001998	167
+Permethrin_between	Beck 2022 permethrin+DEET F3 vs control (p<1e-6)	Tandem repeat (TRF)	8093	0.1643	0.1002	1.64	0.001998	1330	0.01977	0.006504	3.04	0.001998	160
+Permethrin_between	Beck 2022 permethrin+DEET F3 vs control (p<1e-6)	Simple repeat	8093	0.07327	0.05292	1.385	0.001998	593	0.002348	0.0006931	3.387	0.001998	19
+Permethrin_between	Beck 2022 permethrin+DEET F3 vs control (p<1e-6)	Low complexity	8093	0.003954	0.00448	0.8825	0.5275	32	0.0001236	5.054e-05	2.445	0.6933	1
+Permethrin_between	Beck 2022 permethrin+DEET F3 vs control (p<1e-6)	Satellite	8093	0.002224	0.004844	0.4591	0.003996	18	0.0003707	0.001946	0.1905	0.001998	3
+Permethrin_between	Beck 2022 permethrin+DEET F3 vs control (p<1e-6)	ERVK	8093	0.06376	0.1016	0.6276	0.001998	516	0.009391	0.01873	0.5014	0.001998	76
+Permethrin_between	Beck 2022 permethrin+DEET F3 vs control (p<1e-6)	LINE	8093	0.4779	0.3019	1.583	0.001998	3868	0.3446	0.0983	3.506	0.001998	2789
+Permethrin_between	Beck 2022 permethrin+DEET F3 vs control (p<1e-6)	CpG island	8093	0.00692	0.02698	0.2565	0.001998	56	0.0004943	0.003519	0.1405	0.001998	4
+Permethrin_prostate	Thorson 2020 permethrin+DEET F3 prostate vs none (p<1e-4)	Artifact-prone (union)	218	0.2156	0.1428	1.51	0.01399	47	0.04128	0.01274	3.241	0.005994	9
+Permethrin_prostate	Thorson 2020 permethrin+DEET F3 prostate vs none (p<1e-4)	Tandem repeat (TRF)	218	0.1789	0.1024	1.747	0.001998	39	0.0367	0.01063	3.453	0.00999	8
+Permethrin_prostate	Thorson 2020 permethrin+DEET F3 prostate vs none (p<1e-4)	Simple repeat	218	0.09174	0.06862	1.337	0.2118	20	0.009174	0.001413	6.494	0.08392	2
+Permethrin_prostate	Thorson 2020 permethrin+DEET F3 prostate vs none (p<1e-4)	Low complexity	218	0.01835	0.007555	2.429	0.1658	4	0	0.0001376	0	1	0
+Permethrin_prostate	Thorson 2020 permethrin+DEET F3 prostate vs none (p<1e-4)	Satellite	218	0.004587	0.004963	0.9242	1	1	0.004587	0.002555	1.795	0.8511	1
+Permethrin_prostate	Thorson 2020 permethrin+DEET F3 prostate vs none (p<1e-4)	ERVK	218	0.08716	0.08181	1.065	0.8252	19	0.04128	0.02654	1.556	0.2517	9
+Permethrin_prostate	Thorson 2020 permethrin+DEET F3 prostate vs none (p<1e-4)	LINE	218	0.2982	0.2667	1.118	0.3217	65	0.156	0.1188	1.313	0.1179	34
+Permethrin_prostate	Thorson 2020 permethrin+DEET F3 prostate vs none (p<1e-4)	CpG island	218	0	0.01846	0	0.02797	0	0	0.005573	0	0.5694	0
+Permethrin_kidney	Thorson 2020 permethrin+DEET F3 kidney vs none (p<1e-4)	Artifact-prone (union)	463	0.2462	0.144	1.71	0.001998	114	0.04752	0.0133	3.571	0.001998	22
+Permethrin_kidney	Thorson 2020 permethrin+DEET F3 kidney vs none (p<1e-4)	Tandem repeat (TRF)	463	0.203	0.1033	1.966	0.001998	94	0.0432	0.01134	3.809	0.001998	20
+Permethrin_kidney	Thorson 2020 permethrin+DEET F3 kidney vs none (p<1e-4)	Simple repeat	463	0.1145	0.06657	1.719	0.001998	53	0.00432	0.00133	3.247	0.2577	2
+Permethrin_kidney	Thorson 2020 permethrin+DEET F3 kidney vs none (p<1e-4)	Low complexity	463	0.0108	0.00676	1.597	0.4216	5	0	0.0001166	0	1	0
+Permethrin_kidney	Thorson 2020 permethrin+DEET F3 kidney vs none (p<1e-4)	Satellite	463	0.008639	0.005603	1.542	0.5554	4	0.006479	0.002704	2.396	0.2737	3
+Permethrin_kidney	Thorson 2020 permethrin+DEET F3 kidney vs none (p<1e-4)	ERVK	463	0.1058	0.08353	1.267	0.09391	49	0.03672	0.02544	1.443	0.2018	17
+Permethrin_kidney	Thorson 2020 permethrin+DEET F3 kidney vs none (p<1e-4)	LINE	463	0.3045	0.2411	1.263	0.001998	141	0.149	0.1005	1.483	0.003996	69
+Permethrin_kidney	Thorson 2020 permethrin+DEET F3 kidney vs none (p<1e-4)	CpG island	463	0.0216	0.0471	0.4586	0.007992	10	0.006479	0.01006	0.6439	0.6254	3
+Permethrin_testis	Thorson 2020 permethrin+DEET F3 testis vs none (p<1e-4)	Artifact-prone (union)	163	0.2209	0.1422	1.554	0.01399	36	0.0184	0.01256	1.465	0.6573	3
+Permethrin_testis	Thorson 2020 permethrin+DEET F3 testis vs none (p<1e-4)	Tandem repeat (TRF)	163	0.1656	0.1026	1.614	0.02198	27	0.006135	0.01033	0.5942	1	1
+Permethrin_testis	Thorson 2020 permethrin+DEET F3 testis vs none (p<1e-4)	Simple repeat	163	0.1472	0.06994	2.105	0.001998	24	0.006135	0.001669	3.676	0.4615	1
+Permethrin_testis	Thorson 2020 permethrin+DEET F3 testis vs none (p<1e-4)	Low complexity	163	0.01227	0.007472	1.642	0.6893	2	0	6.748e-05	0	1	0
+Permethrin_testis	Thorson 2020 permethrin+DEET F3 testis vs none (p<1e-4)	Satellite	163	0.006135	0.004497	1.364	1	1	0.006135	0.002448	2.506	0.6693	1
+Permethrin_testis	Thorson 2020 permethrin+DEET F3 testis vs none (p<1e-4)	ERVK	163	0.1043	0.08284	1.259	0.3796	17	0.04294	0.02608	1.647	0.2857	7
+Permethrin_testis	Thorson 2020 permethrin+DEET F3 testis vs none (p<1e-4)	LINE	163	0.4356	0.2916	1.494	0.001998	71	0.2393	0.1343	1.782	0.001998	39
+Permethrin_testis	Thorson 2020 permethrin+DEET F3 testis vs none (p<1e-4)	CpG island	163	0.006135	0.01705	0.3598	0.4436	1	0	0.004258	0	0.985	0
+Permethrin_multiple	Thorson 2020 permethrin+DEET F3 multiple vs none (p<1e-4)	Artifact-prone (union)	2100	0.4657	0.1429	3.26	0.001998	978	0.09381	0.01281	7.32	0.001998	197
+Permethrin_multiple	Thorson 2020 permethrin+DEET F3 multiple vs none (p<1e-4)	Tandem repeat (TRF)	2100	0.4271	0.1023	4.176	0.001998	897	0.08476	0.01058	8.015	0.001998	178
+Permethrin_multiple	Thorson 2020 permethrin+DEET F3 multiple vs none (p<1e-4)	Simple repeat	2100	0.2652	0.06587	4.027	0.001998	557	0.03286	0.001457	22.56	0.001998	69
+Permethrin_multiple	Thorson 2020 permethrin+DEET F3 multiple vs none (p<1e-4)	Low complexity	2100	0.06952	0.006692	10.39	0.001998	146	0.008095	0.0001029	78.7	0.001998	17
+Permethrin_multiple	Thorson 2020 permethrin+DEET F3 multiple vs none (p<1e-4)	Satellite	2100	0.005238	0.005217	1.004	1	11	0.001905	0.00262	0.7269	0.6973	4
+Permethrin_multiple	Thorson 2020 permethrin+DEET F3 multiple vs none (p<1e-4)	ERVK	2100	0.1119	0.08977	1.247	0.001998	235	0.03	0.02532	1.185	0.1678	63
+Permethrin_multiple	Thorson 2020 permethrin+DEET F3 multiple vs none (p<1e-4)	LINE	2100	0.2852	0.3003	0.9498	0.1239	599	0.1262	0.1327	0.9512	0.3576	265
+Permethrin_multiple	Thorson 2020 permethrin+DEET F3 multiple vs none (p<1e-4)	CpG island	2100	0.02143	0.03483	0.6153	0.001998	45	0.00381	0.007667	0.4969	0.04995	8

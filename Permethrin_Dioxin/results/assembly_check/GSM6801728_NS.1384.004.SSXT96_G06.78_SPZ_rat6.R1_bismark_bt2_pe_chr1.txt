@@ -1,0 +1,15 @@
+FASTA: ref/genome/rn6.fa.gz
+COV:   ref/methyl/sperm/GSM6801728_NS.1384.004.SSXT96_G06.78_SPZ_rat6.R1_bismark_bt2_pe.bismark.cov.gz
+
+Chromosome names in .cov (first 2M lines): {'10': 317591, '5': 309901, '7': 299152, '4': 270504, '8': 245463, '9': 207430, '13': 160542, '19': 157444}
+chr1 length in FASTA: 282,763,074 bp
+Positions tested on chr1: 200,000  (beyond chromosome end: 0)
+
+category                                                              n      %  median depth
+CpG, - strand (G)                                               131,841   65.9            15
+CpG, + strand (C)                                                58,859   29.4             2
+G not preceded by C (CHG/CHH, - strand)                           9,149    4.6             1
+C not followed by G (CHG/CHH, + strand)                             151    0.1             1
+
+CpG: 95.3%   any cytosine (C or G): 100.0%
+=> SAME assembly. Non-CpG positions are other cytosine contexts; the pipeline keeps only CpGs.

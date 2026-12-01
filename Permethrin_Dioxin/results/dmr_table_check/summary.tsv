@@ -1,0 +1,11 @@
+table	n_dmrs	rows_after_header	n_chrom	len_min	len_median	len_max	chrom_not_in_rn6	past_chrom_end	pct_start_mod1000_eq1	coordinates
+Beck2022_Dioxin_F3_DMRs.tsv	17864	17864	22	1000	2000	37000	none	0	100.0	1-based
+BenMaamar2021_Dioxin_F3_kidney_DMRs.tsv	130	130	21	1000	1000	4000	none	0	100.0	1-based
+BenMaamar2021_Dioxin_F3_obesity_DMRs.tsv	165	165	21	1000	1000	2000	none	0	100.0	1-based
+BenMaamar2021_Dioxin_F3_prostate_DMRs.tsv	177	177	20	1000	1000	7000	none	0	100.0	1-based
+BenMaamar2021_Dioxin_F3_testis_DMRs.tsv	123	123	20	1000	1000	3000	none	0	100.0	1-based
+Beck2022_Permethrin_F3_DMRs.tsv	8093	8093	22	1000	2000	31000	none	0	100.0	1-based
+Thorson2020_Permethrin_F3_kidney_DMRs.tsv	463	463	21	1000	1000	6000	none	0	100.0	1-based
+Thorson2020_Permethrin_F3_multiple_DMRs.tsv	2100	2100	22	1000	1000	10000	none	0	100.0	1-based
+Thorson2020_Permethrin_F3_prostate_DMRs.tsv	218	218	21	1000	1000	3000	none	0	100.0	1-based
+Thorson2020_Permethrin_F3_testis_DMRs.tsv	163	163	21	1000	1000	4000	none	0	100.0	1-based

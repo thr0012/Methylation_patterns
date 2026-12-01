@@ -1,0 +1,979 @@
+set	level	name	chr	start	end	cpg_num	cpg_per_100bp	min_p	max_lfc	gene	gene_category	types_50	types_10
+Permethrin_multiple	core (>=50%)	DMR3:125345001	chr3	125345001	125346000	39	3.9	1.69e-09	-0.67309816	Shld1		TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR10:17462001	chr10	17462001	17464000	9	0.45	3.54e-09	1.01014192	Stk10	Signaling	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR12:14024001	chr12	14024001	14025000	9	0.9	9.1e-09	0.62473972	Mmd2	Development	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR9:113659001	chr9	113659001	113660000	70	7.0	2.47e-08	-0.64512204	Ankrd12	Transcription	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR1:179684001	chr1	179684001	179685000	4	0.4	3.18e-08	0.63266805			TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR3:166890001	chr3	166890001	166891000	16	1.6	5.91e-08	-0.49353343			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR13:102306001	chr13	102306001	102307000	10	1.0	6.72e-08	0.51698614			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR2:177957001	chr2	177957001	177958000	11	1.1	1.5e-07	-0.54110277	Rapgef2		TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR10:4024001	chr10	4024001	4025000	25	2.5	1.75e-07	-0.86733651	Snx29	Cytoskeleton	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR10:68565001	chr10	68565001	68566000	0	0.0	2e-07	-0.38026952			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR1:242676001	chr1	242676001	242678000	6	0.3	2.14e-07	0.61834639	Pgm5	Metabolism	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR6:132008001	chr6	132008001	132009000	2	0.2	2.37e-07	0.43099944			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR9:89787001	chr9	89787001	89788000	11	1.1	4.5e-07	0.47493346			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR2:237180001	chr2	237180001	237181000	5	0.5	4.78e-07	0.53717525	Dkk2		TRF,Low_complexity	TRF,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR11:30726001	chr11	30726001	30729000	12	0.4	5.39e-07	0.55821869			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR1:80990001	chr1	80990001	80991000	63	6.3	7.69e-07	-0.5595954	AC118165.1;AABR07002683.1		TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR9:14042001	chr9	14042001	14046000	27	0.675	8.09e-07	0.50517795			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR12:16153001	chr12	16153001	16154000	2	0.2	8.31e-07	-0.38211687			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR16:82749001	chr16	82749001	82750000	4	0.4	9.29e-07	0.50734788			TRF,Low_complexity	TRF,Low_complexity
+Permethrin_multiple	core (>=50%)	DMRX:131666001	chrX	131666001	131667000	52	5.2	1.46e-06	-0.36135044			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR18:80734001	chr18	80734001	80736000	4	0.2	1.5e-06	-0.50904594			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMRX:155840001	chrX	155840001	155848000	279	3.487	1.57e-06	-0.88723928	Dkc1	Transcription	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR12:25636001	chr12	25636001	25637000	17	1.7	1.65e-06	0.63240983	Castor2		Low_complexity	TRF,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR2:140782001	chr2	140782001	140783000	7	0.7	1.88e-06	-0.62096866			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR3:91723001	chr3	91723001	91724000	21	2.1	1.92e-06	-0.46913889	Ldlrad3	Receptor	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR2:187055001	chr2	187055001	187056000	6	0.6	1.93e-06	1.24371037	Arhgef11	Signaling	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR1:275891001	chr1	275891001	275894000	136	4.533	2.23e-06	-0.63594061	Gpam	Metabolism	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR6:10513001	chr6	10513001	10514000	10	1.0	2.46e-06	0.51761367	Atp6v1e2	Transport	TRF,Low_complexity	TRF,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR5:149484001	chr5	149484001	149485000	4	0.4	2.66e-06	0.64256294			Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR1:13210001	chr1	13210001	13211000	6	0.6	2.75e-06	-0.35489395	Reps1	Signaling	TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR15:9884001	chr15	9884001	9885000	1	0.1	2.81e-06	0.49264879			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR9:25362001	chr9	25362001	25363000	8	0.8	3.02e-06	-0.67221641	Tfap2d	Transcription	TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR19:11487001	chr19	11487001	11489000	61	3.05	3.14e-06	-0.7460895	Amfr	Metabolism	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR2:199866001	chr2	199866001	199867000	1	0.1	3.23e-06	0.51570031	Pde4dip		Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR5:95897001	chr5	95897001	95898000	4	0.4	3.3e-06	-0.89827262			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR14:91563001	chr14	91563001	91564000	3	0.3	3.47e-06	0.69561285	Zpbp;Spata48	Development	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR2:252624001	chr2	252624001	252626000	39	1.95	3.95e-06	-0.58384095	Prkacb	Signaling	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR15:21035001	chr15	21035001	21036000	9	0.9	4.06e-06	-0.33484673			TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR14:26960001	chr14	26960001	26961000	2	0.2	4.25e-06	0.40616207			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR18:57540001	chr18	57540001	57542000	9	0.45	4.79e-06	0.45504501	AABR07032261.3;AABR07032261.4		TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR5:69993001	chr5	69993001	69994000	0	0.0	4.8e-06	-0.45981693	Abca1	Receptor	TRF	TRF,Simple_repeat,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR9:15425001	chr9	15425001	15426000	16	1.6	5.18e-06	-0.86573384			-	TRF
+Permethrin_multiple	core (>=50%)	DMR7:7087001	chr7	7087001	7088000	7	0.7	5.21e-06	-0.77796217			TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR14:35849001	chr14	35849001	35850000	2	0.2	5.25e-06	0.52960958			TRF,Low_complexity	TRF,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR13:77883001	chr13	77883001	77884000	1	0.1	5.66e-06	0.50674222	Tnn;AABR07021545.1;AABR07021546.1	Extracellular Matrix	Low_complexity	TRF,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR13:69549001	chr13	69549001	69550000	6	0.6	6.06e-06	-0.40621874			TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMRY:2378001	chrY	2378001	2379000	3	0.3	6.08e-06	0.45645206			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR18:88082001	chr18	88082001	88084000	41	2.05	6.76e-06	0.55406638			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR12:12724001	chr12	12724001	12725000	16	1.6	6.91e-06	-0.61984429	Pms2;AC126486.1	DNA Repair	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR11:24338001	chr11	24338001	24339000	1	0.1	6.95e-06	0.45651107			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR12:37332001	chr12	37332001	37333000	2	0.2	6.95e-06	0.59094936			TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR7:73133001	chr7	73133001	73135000	8	0.4	7.14e-06	0.44011161	Matn2;AABR07057475.1	Cytoskeleton	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR9:54063001	chr9	54063001	54064000	11	1.1	7.46e-06	0.76983925			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR14:89017001	chr14	89017001	89018000	5	0.5	7.53e-06	0.51289634	5S_rRNA		TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR1:223635001	chr1	223635001	223636000	16	1.6	7.6e-06	0.80156007			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR17:10300001	chr17	10300001	10301000	6	0.6	7.65e-06	0.43714869			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR1:253673001	chr1	253673001	253674000	2	0.2	7.76e-06	0.52394557			TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR13:59621001	chr13	59621001	59623000	1	0.05	8.04e-06	0.54883808			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR9:47467001	chr9	47467001	47468000	18	1.8	8.29e-06	0.4206632	Slc9a2	Transport	Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR18:2221001	chr18	2221001	2222000	7	0.7	8.51e-06	-0.39496236			TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR20:6756001	chr20	6756001	6757000	7	0.7	8.66e-06	-0.3712315	Ppil1;Grm4	Immune;Receptor	TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR15:41336001	chr15	41336001	41337000	8	0.8	9.24e-06	-0.5269859	Tnfrsf19	Receptor	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR20:13877001	chr20	13877001	13878000	6	0.6	9.52e-06	-0.41457547	Cabin1	Signaling	Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR18:74844001	chr18	74844001	74846000	11	0.55	9.62e-06	0.49650135			TRF,Low_complexity	TRF,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR18:47534001	chr18	47534001	47535000	83	8.3	9.93e-06	-0.3872278	Lox	Metabolism	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR19:12843001	chr19	12843001	12846000	6	0.2	1.01e-05	0.39689831	Large1		TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR5:27070001	chr5	27070001	27072000	10	0.5	1.02e-05	-0.27449139			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR1:39536001	chr1	39536001	39540000	158	3.95	1.06e-05	-0.49847662			TRF,Satellite	TRF,Satellite
+Permethrin_multiple	core (>=50%)	DMR12:24872001	chr12	24872001	24873000	0	0.0	1.09e-05	-0.40051344			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR7:23729001	chr7	23729001	23730000	0	0.0	1.1e-05	0.42466371	Syn3	Development	TRF,Low_complexity	TRF,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR8:23352001	chr8	23352001	23357000	0	0.0	1.1e-05	0.61278328	Anln		TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR19:11081001	chr19	11081001	11082000	23	2.3	1.1e-05	-0.8224902			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR3:156306001	chr3	156306001	156307000	15	1.5	1.11e-05	0.44163882			TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR2:89361001	chr2	89361001	89362000	11	1.1	1.16e-05	0.52346632			TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR20:20502001	chr20	20502001	20503000	9	0.9	1.25e-05	0.4885947			TRF,Low_complexity	TRF,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR1:39683001	chr1	39683001	39685000	64	3.2	1.26e-05	-0.4805272			TRF,Satellite	TRF,Satellite
+Permethrin_multiple	core (>=50%)	DMR11:86316001	chr11	86316001	86319000	21	0.7	1.33e-05	-0.37977741	Ufd1		TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR2:233638001	chr2	233638001	233639000	13	1.3	1.35e-05	0.45494177			-	TRF,Simple_repeat,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR1:75455001	chr1	75455001	75456000	12	1.2	1.37e-05	0.57175943	Pla2g4c;7SK;AC127640.1	Metabolism	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMRX:2212001	chrX	2212001	2222000	73	0.73	1.42e-05	0.38926268			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMRX:95364001	chrX	95364001	95366000	39	1.95	1.46e-05	0.86805962			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR1:131257001	chr1	131257001	131258000	4	0.4	1.53e-05	0.41202542			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMRX:32496001	chrX	32496001	32499000	35	1.167	1.54e-05	0.4940486	RGD1565844		-	TRF,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR8:47105001	chr8	47105001	47106000	4	0.4	1.55e-05	-0.69033583			Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR8:31200001	chr8	31200001	31201000	1	0.1	1.62e-05	0.42532986			Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR2:197402001	chr2	197402001	197403000	10	1.0	1.64e-05	0.93888956			TRF,Satellite	TRF,Satellite
+Permethrin_multiple	core (>=50%)	DMR13:71816001	chr13	71816001	71817000	5	0.5	1.74e-05	0.36088138			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR15:86554001	chr15	86554001	86555000	0	0.0	1.82e-05	-0.44337735			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR14:3209001	chr14	3209001	3212000	36	1.2	1.83e-05	-0.52441773	Rpap2;Glmn	Signaling	TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR4:117311001	chr4	117311001	117312000	9	0.9	1.86e-05	-0.41388678	5S_rRNA		TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR16:61989001	chr16	61989001	61990000	2	0.2	1.86e-05	0.58118542	Rbpms	Transcription	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMRX:50268001	chrX	50268001	50269000	6	0.6	1.9e-05	0.70875739			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR2:9879001	chr2	9879001	9880000	3	0.3	1.93e-05	0.45138078			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR5:121415001	chr5	121415001	121416000	23	2.3	1.95e-05	-0.4341745			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR16:5853001	chr16	5853001	5854000	12	1.2	1.96e-05	0.45897386			TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR4:4170001	chr4	4170001	4171000	37	3.7	2.01e-05	-0.55599007	Dpp6	Proteolysis	TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR15:15510001	chr15	15510001	15511000	2	0.2	2.1e-05	0.4700327	Cadps	Metabolism	TRF	TRF,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR1:251633001	chr1	251633001	251635000	3	0.15	2.16e-05	-0.28715099	AC094647.2;7SK		TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR14:4902001	chr14	4902001	4903000	6	0.6	2.16e-05	0.63439674			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR18:57176001	chr18	57176001	57178000	4	0.2	2.17e-05	0.38102125	Ablim3	Cytoskeleton	-	TRF,Simple_repeat,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR20:12106001	chr20	12106001	12107000	9	0.9	2.25e-05	1.14941002	Adarb1	Epigenetic	TRF	TRF,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR18:63103001	chr18	63103001	63104000	7	0.7	2.34e-05	0.44109292	Cidea	Unknown	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR19:48933001	chr19	48933001	48934000	8	0.8	2.34e-05	-0.3683201			TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR14:4972001	chr14	4972001	4974000	9	0.45	2.4e-05	0.46579784			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR15:55228001	chr15	55228001	55230000	14	0.7	2.45e-05	-0.44193785			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR11:64326001	chr11	64326001	64328000	6	0.3	2.49e-05	0.41043613	Igsf11	Extracellular Matrix	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR8:132336001	chr8	132336001	132337000	3	0.3	2.54e-05	-0.50066559	Tmem158	Unknown	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR14:23268001	chr14	23268001	23269000	3	0.3	2.58e-05	-0.41812287	Tmprss11a	Protease	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR15:41484001	chr15	41484001	41485000	2	0.2	2.59e-05	0.43263061	Sacs		Simple_repeat	Simple_repeat
+Permethrin_multiple	core (>=50%)	DMRX:112386001	chrX	112386001	112395000	74	0.8222	2.65e-05	0.32122944	AABR07040864.1		TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR2:247618001	chr2	247618001	247619000	10	1.0	2.69e-05	-0.39932256			TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR17:18945001	chr17	18945001	18946000	3	0.3	2.69e-05	-0.45876546			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR11:36872001	chr11	36872001	36873000	0	0.0	2.71e-05	0.48735076	Pcp4		Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR15:12632001	chr15	12632001	12633000	7	0.7	2.74e-05	-0.51098364			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR12:37378001	chr12	37378001	37380000	59	2.95	2.77e-05	-0.36288142	Atp6v0a2	Metabolism	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR2:212820001	chr2	212820001	212821000	5	0.5	2.8e-05	0.4226705	Ntng1	Development	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR18:81383001	chr18	81383001	81385000	28	1.4	2.96e-05	0.45082333	Zfp407	Transcription	Low_complexity	TRF,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR1:147502001	chr1	147502001	147503000	3	0.3	2.97e-05	0.69252297			TRF	TRF,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR19:12829001	chr19	12829001	12830000	11	1.1	3.08e-05	0.40415362	Large1		TRF,Low_complexity	TRF,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR20:19233001	chr20	19233001	19234000	5	0.5	3.1e-05	-0.38594892			TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR13:109409001	chr13	109409001	109410000	11	1.1	3.16e-05	0.3824997	Rps6kc1	Signaling	TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR5:152873001	chr5	152873001	152876000	17	0.5667	3.2e-05	-0.61930887	Man1c1	Metabolism	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR15:42406001	chr15	42406001	42407000	11	1.1	3.23e-05	-0.39321655			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR1:265557001	chr1	265557001	265558000	3	0.3	3.27e-05	-0.26868467	LOC100911951	Signaling	TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR14:95687001	chr14	95687001	95688000	24	2.4	3.27e-05	0.52600841			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR5:4013001	chr5	4013001	4016000	15	0.5	3.35e-05	0.38848178			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR18:44759001	chr18	44759001	44760000	6	0.6	3.46e-05	0.57946823	Tnfaip8	Unknown	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR19:49352001	chr19	49352001	49353000	4	0.4	3.55e-05	-0.51001707	Cenpn	Cell Cycle	TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR8:52254001	chr8	52254001	52256000	13	0.65	3.56e-05	-0.388434			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR4:132166001	chr4	132166001	132167000	2	0.2	3.63e-05	0.66651491	Prok2	Signaling	TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR19:50981001	chr19	50981001	50983000	16	0.8	3.75e-05	-0.50015472	Cdh13	Extracellular Matrix	-	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR1:129164001	chr1	129164001	129165000	36	3.6	3.77e-05	-0.52791114	Igf1r	Growth Factors & Cytokines	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR6:106926001	chr6	106926001	106927000	2	0.2	3.97e-05	0.51986974	Dpf3	Transcription	TRF	TRF,Simple_repeat,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR2:258729001	chr2	258729001	258730000	24	2.4	4.03e-05	-0.43871953			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR7:123397001	chr7	123397001	123399000	93	4.65	4.09e-05	-0.36888518	Srebf2	Transcription	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR7:99152001	chr7	99152001	99153000	3	0.3	4.2e-05	0.46163118	Cyp2b1	Electron Transport	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMRX:34701001	chrX	34701001	34702000	18	1.8	4.27e-05	-0.95245207	AABR07037878.2		TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR11:64020001	chr11	64020001	64022000	6	0.3	4.34e-05	-0.3526126			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR8:130327001	chr8	130327001	130329000	11	0.55	4.38e-05	0.85528827	Sec22c	Transport	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR10:36804001	chr10	36804001	36805000	5	0.5	4.59e-05	0.49153677	LOC103693323		TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR11:39088001	chr11	39088001	39093000	156	3.12	4.72e-05	-0.33113968			TRF,Satellite	TRF,Satellite
+Permethrin_multiple	core (>=50%)	DMR7:28799001	chr7	28799001	28800000	5	0.5	4.8e-05	-0.63495995	Washc3		TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR15:48016001	chr15	48016001	48017000	2	0.2	4.84e-05	0.354983			TRF,Low_complexity	TRF,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR15:102988001	chr15	102988001	102989000	6	0.6	4.84e-05	0.57431453	Gpc6	Extracellular Matrix	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR7:25524001	chr7	25524001	25526000	24	1.2	4.9e-05	0.57844372			TRF,Low_complexity	TRF,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR12:26179001	chr12	26179001	26180000	1	0.1	4.91e-05	-0.42376242			TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR17:14001	chr17	14001	15000	35	3.5	5.2e-05	-0.44418136			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR19:60329001	chr19	60329001	60330000	8	0.8	5.3e-05	0.64903893	Pard3	Cell Junction	-	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR8:121549001	chr8	121549001	121550000	4	0.4	5.34e-05	-0.68731854			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR15:21525001	chr15	21525001	21526000	3	0.3	5.44e-05	-0.33598615			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR13:86679001	chr13	86679001	86680000	5	0.5	5.65e-05	0.68381224	AABR07021704.1		TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR2:211514001	chr2	211514001	211515000	17	1.7	5.71e-05	-0.36958938	Gpsm2	Signaling	Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR5:168738001	chr5	168738001	168739000	11	1.1	5.71e-05	-0.52609562	Camta1	Transcription	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR10:59110001	chr10	59110001	59112000	25	1.25	5.73e-05	-0.38270584	Spns3	Transport	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR5:16907001	chr5	16907001	16908000	7	0.7	5.76e-05	0.35484608	Sdr16c5	Metabolism	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR19:57373001	chr19	57373001	57374000	16	1.6	5.84e-05	0.43287933	Capn9	Protease	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR5:154001001	chr5	154001001	154002000	8	0.8	5.87e-05	0.46273564			TRF	TRF,Simple_repeat,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR19:10184001	chr19	10184001	10185000	4	0.4	5.99e-05	-0.45579539	Tepp;Cngb1	Unknown;Receptor	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR5:153974001	chr5	153974001	153975000	16	1.6	6e-05	0.40862779	LOC500567		TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR1:92608001	chr1	92608001	92609000	16	1.6	6.05e-05	-0.56143464			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR19:56411001	chr19	56411001	56412000	35	3.5	6.11e-05	-0.61401768	AABR07044079.1		TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR11:7302001	chr11	7302001	7304000	27	1.35	6.21e-05	-0.34857621	Gbe1	Metabolism	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR4:123501001	chr4	123501001	123502000	6	0.6	6.41e-05	-0.27396566	Slc41a3	Transport	TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR3:7597001	chr3	7597001	7598000	18	1.8	6.52e-05	-0.36952026	Cfap77		TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR4:79301001	chr4	79301001	79302000	7	0.7	6.87e-05	-0.41058143			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR17:52835001	chr17	52835001	52836000	13	1.3	6.91e-05	-0.79259192			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR14:95333001	chr14	95333001	95334000	11	1.1	6.92e-05	-0.30151673			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR12:37326001	chr12	37326001	37327000	94	9.4	7.02e-05	-0.36605989			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR7:2249001	chr7	2249001	2252000	120	4.0	7.04e-05	-0.44475473			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR13:35663001	chr13	35663001	35665000	8	0.4	7.07e-05	0.31914967	Epb41l5		TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR3:96892001	chr3	96892001	96893000	22	2.2	7.14e-05	-0.33143561			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR18:70937001	chr18	70937001	70938000	4	0.4	7.18e-05	0.45330188			TRF,Low_complexity	TRF,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR14:95682001	chr14	95682001	95684000	33	1.65	7.28e-05	0.37846478			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR6:124473001	chr6	124473001	124474000	0	0.0	7.32e-05	0.32054209			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR13:99693001	chr13	99693001	99694000	9	0.9	7.42e-05	-0.40313177	Cnih3	Signaling	Simple_repeat	Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR1:102596001	chr1	102596001	102597000	2	0.2	7.56e-05	-0.400154	Sergef	Signaling	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR8:50892001	chr8	50892001	50893000	23	2.3	7.81e-05	0.36536606			TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR10:15474001	chr10	15474001	15476000	8	0.4	7.84e-05	0.4591187	Nme4;Tmem8a	Signaling	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR1:125325001	chr1	125325001	125326000	8	0.8	7.9e-05	0.54856059			TRF,Low_complexity	TRF,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR20:34538001	chr20	34538001	34540000	106	5.3	7.95e-05	-0.32736634			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR17:70842001	chr17	70842001	70843000	17	1.7	8.02e-05	0.61774973			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR17:8844001	chr17	8844001	8845000	5	0.5	8.1e-05	0.43931613			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR10:105981001	chr10	105981001	105982000	11	1.1	8.19e-05	-0.3610682			TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR10:12872001	chr10	12872001	12873000	14	1.4	8.32e-05	0.40506329	AABR07029195.1		TRF	TRF,Simple_repeat,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR8:23224001	chr8	23224001	23225000	5	0.5	8.39e-05	-0.62854336			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR20:13524001	chr20	13524001	13525000	5	0.5	8.44e-05	0.57698202	Slc5a4b		TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR10:70352001	chr10	70352001	70358000	18	0.3	8.52e-05	0.46357288	Slfn13;AC128859.5;AC128859.2	Translation	TRF,Low_complexity	TRF,Low_complexity
+Permethrin_multiple	core (>=50%)	DMR2:156992001	chr2	156992001	156993000	48	4.8	8.6e-05	-0.44027409			TRF	TRF,Satellite
+Permethrin_multiple	core (>=50%)	DMR1:18085001	chr1	18085001	18086000	6	0.6	8.75e-05	0.52996482	AABR07000574.1		TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR14:11144001	chr14	11144001	11145000	18	1.8	8.87e-05	-0.3139122	Tmem150c	Unknown	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR8:120521001	chr8	120521001	120523000	5	0.25	8.94e-05	0.42483776			TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR3:120313001	chr3	120313001	120315000	11	0.55	9.19e-05	-0.46665377	Mall;AABR07053687.1		TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR16:20896001	chr16	20896001	20899000	3	0.1	9.3e-05	-0.27626102	Homer3	Signaling	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR1:7305001	chr1	7305001	7306000	0	0.0	9.41e-05	-0.48820691	Zc2hc1b;AABR07000261.1		TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR19:57379001	chr19	57379001	57380000	5	0.5	9.49e-05	-0.34810042	Capn9	Protease	TRF	TRF,Simple_repeat
+Permethrin_multiple	core (>=50%)	DMR13:108675001	chr13	108675001	108677000	65	3.25	9.79e-05	-0.72159993	Smyd2	Transcription	TRF	TRF
+Permethrin_multiple	core (>=50%)	DMR14:103352001	chr14	103352001	103353000	6	0.6	9.99e-05	0.4631964	AABR07016556.1		TRF,Low_complexity	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR3:108734001	chr3	108734001	108735000	8	0.8	2.25e-11	0.66082143			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:176296001	chr4	176296001	176298000	91	4.55	4.4e-11	-0.6078992	Slc21a4		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR4:51838001	chr4	51838001	51840000	33	1.65	8.12e-11	-0.79185099	Gpr37	Receptor	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMRX:156176001	chrX	156176001	156180000	86	2.15	1.63e-10	-1.09896571			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR20:2063001	chr20	2063001	2064000	3	0.3	1.79e-09	0.78979406	AC108572.6;RT1-M6-1	Immune	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:58320001	chr3	58320001	58321000	6	0.6	2.82e-09	0.74612407			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMRX:155852001	chrX	155852001	155857000	207	4.14	8.84e-09	-1.09881614	Dkc1	Transcription	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR6:133061001	chr6	133061001	133064000	22	0.7333	1.45e-08	0.72732396			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR16:45514001	chr16	45514001	45518000	44	1.1	1.46e-08	0.89461068			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR14:9496001	chr14	9496001	9497000	7	0.7	1.74e-08	0.54159005			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR16:7240001	chr16	7240001	7241000	34	3.4	2.54e-08	-0.68360577	Stab1	Extracellular Matrix	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR7:94461001	chr7	94461001	94462000	43	4.3	2.74e-08	-0.54560504			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR1:148425001	chr1	148425001	148430000	246	4.92	2.89e-08	-0.78295329	Vbp1	Protein Binding	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR17:49658001	chr17	49658001	49659000	46	4.6	3.26e-08	-0.42827657			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR3:166220001	chr3	166220001	166222000	16	0.8	3.37e-08	0.54321257			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR6:135139001	chr6	135139001	135141000	19	0.95	4.29e-08	0.63571216	LOC103690996		-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR14:59576001	chr14	59576001	59578000	7	0.35	4.4e-08	0.32889526			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR10:74613001	chr10	74613001	74614000	8	0.8	4.51e-08	0.50289973	Ppm1e	Signaling	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR3:174869001	chr3	174869001	174871000	24	1.2	4.67e-08	0.4984718			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:8905001	chr5	8905001	8906000	8	0.8	4.75e-08	0.67339435			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR14:28567001	chr14	28567001	28568000	9	0.9	4.92e-08	0.75833087	Adgrl3		-	-
+Permethrin_multiple	partial (10-50%)	DMR3:117962001	chr3	117962001	117964000	7	0.35	5.27e-08	0.70276715	Shc4	Signaling	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR6:26653001	chr6	26653001	26654000	13	1.3	5.77e-08	0.75425713	Slc30a3;Cad	Metabolism	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:114204001	chr5	114204001	114205000	2	0.2	6.03e-08	0.52699002	AABR07049292.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR10:106192001	chr10	106192001	106193000	40	4.0	8.11e-08	-0.70074805			-	Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR6:60456001	chr6	60456001	60457000	8	0.8	1.05e-07	0.9195004			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR16:10549001	chr16	10549001	10551000	18	0.9	1.08e-07	0.54653025	Syt15	Transport	-	Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR6:122854001	chr6	122854001	122855000	3	0.3	1.25e-07	0.50269916	Eml5	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR19:10982001	chr19	10982001	10983000	8	0.8	1.29e-07	0.74681327	Nlrc5;AABR07042821.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:36825001	chr15	36825001	36827000	30	1.5	1.32e-07	0.46541903	AABR07018038.1		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR19:52295001	chr19	52295001	52297000	29	1.45	1.37e-07	0.49319285			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR10:105591001	chr10	105591001	105592000	35	3.5	1.52e-07	-0.49731489	Rhbdf2	Protease	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:36999001	chr7	36999001	37000000	1	0.1	1.58e-07	0.65502008			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR14:17067001	chr14	17067001	17069000	12	0.6	1.82e-07	0.66977168	Scarb2	Receptor	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR18:4282001	chr18	4282001	4283000	17	1.7	1.83e-07	-0.5725699	Osbpl1a	Binding Protein	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR5:151724001	chr5	151724001	151726000	19	0.95	1.89e-07	0.37274461			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:274399001	chr1	274399001	274402000	32	1.067	1.9e-07	0.71101836	Rbm20		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR10:59708001	chr10	59708001	59709000	70	7.0	1.93e-07	-0.6229197	Itgae;Haspin;AABR07072145.1	Extracellular Matrix	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR4:161583001	chr4	161583001	161584000	10	1.0	1.98e-07	0.48186758	Tead4	Transcription	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR11:71034001	chr11	71034001	71035000	28	2.8	2.01e-07	-0.41810241	Iqcg;Lrch3	Unknown	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:63830001	chr4	63830001	63831000	5	0.5	2.06e-07	0.5250761			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:133598001	chr6	133598001	133601000	10	0.3333	2.26e-07	0.45010974			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR16:49858001	chr16	49858001	49859000	3	0.3	2.41e-07	0.65880813			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:128011001	chr7	128011001	128012000	2	0.2	2.57e-07	0.73084182	AABR07058618.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:43529001	chr15	43529001	43531000	9	0.45	2.58e-07	0.43797885	Dpysl2	Metabolism	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:34633001	chr1	34633001	34636000	32	1.067	2.72e-07	0.57911486			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:189035001	chr2	189035001	189038000	17	0.5667	2.83e-07	-0.49211949			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:41102001	chr4	41102001	41103000	2	0.2	2.92e-07	0.2887166			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:118011001	chr4	118011001	118012000	5	0.5	2.94e-07	0.40508578	Tgfa	Growth Factors & Cytokines	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR20:31870001	chr20	31870001	31871000	17	1.7	2.95e-07	-0.5924054			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR16:46746001	chr16	46746001	46748000	13	0.65	3.28e-07	0.57892626	Tenm3		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR17:4665001	chr17	4665001	4666000	9	0.9	3.49e-07	0.50061571			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMRX:120591001	chrX	120591001	120592000	3	0.3	3.66e-07	0.58352471			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR17:28638001	chr17	28638001	28639000	12	1.2	3.67e-07	-0.86112194	F13a1	Immune	-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR10:10158001	chr10	10158001	10159000	7	0.7	3.79e-07	-0.61973434			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:76963001	chr4	76963001	76964000	3	0.3	3.96e-07	0.59934146	AABR07060487.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:29086001	chr4	29086001	29087000	6	0.6	4.25e-07	0.39349013	Bet1	Golgi	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR4:11641001	chr4	11641001	11642000	7	0.7	4.39e-07	0.67100938			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:130765001	chr5	130765001	130766000	2	0.2	4.66e-07	0.46248758			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR12:11894001	chr12	11894001	11897000	42	1.4	4.67e-07	0.47754964			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:44539001	chr9	44539001	44541000	20	1.0	4.88e-07	0.76213744	Lyg1;NEWGENE_1308196;Mitd1		-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR3:170003001	chr3	170003001	170004000	12	1.2	5.2e-07	0.42302452			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR14:39374001	chr14	39374001	39375000	19	1.9	5.39e-07	-0.65659881	Cox7b2	Metabolism	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR18:77675001	chr18	77675001	77677000	7	0.35	5.52e-07	0.84384336			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR5:115176001	chr5	115176001	115177000	27	2.7	6.49e-07	-0.59930835	Cyp2j10		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR8:125047001	chr8	125047001	125048000	13	1.3	6.89e-07	-0.57912973	Rbms3	Epigenetic	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:79960001	chr1	79960001	79961000	14	1.4	7.23e-07	-0.75824622	Sympk;Rsph6a	Extracellular Matrix;Cytoskeleton	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR2:254485001	chr2	254485001	254486000	5	0.5	7.63e-07	0.67173345			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR16:22022001	chr16	22022001	22024000	33	1.65	7.75e-07	-0.28608555	Potem		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR1:8801001	chr1	8801001	8802000	9	0.9	7.76e-07	0.58295237			-	TRF,Simple_repeat,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR2:231971001	chr2	231971001	231974000	31	1.033	7.77e-07	0.58538571	Neurog2	Transcription	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:96661001	chr6	96661001	96663000	13	0.65	7.92e-07	0.49932511	Prkch	Binding Protein	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:132686001	chr3	132686001	132687000	7	0.7	8.25e-07	0.39975301	Sptlc3	Metabolism	-	Simple_repeat,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR4:177613001	chr4	177613001	177614000	9	0.9	8.39e-07	0.72225108			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:9057001	chr15	9057001	9058000	3	0.3	8.39e-07	-0.84534075	Thrb		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR19:3572001	chr19	3572001	3573000	6	0.6	8.88e-07	0.73683703			-	TRF,Simple_repeat,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR8:22629001	chr8	22629001	22630000	4	0.4	9.03e-07	0.49971313	Carm1;Yipf2;Timm29	Metabolism	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR14:86361001	chr14	86361001	86363000	19	0.95	9.38e-07	0.47954317	Npc1l1;U4	Receptor	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:7257001	chr2	7257001	7258000	2	0.2	9.68e-07	0.52502221			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR14:87324001	chr14	87324001	87327000	32	1.067	9.89e-07	0.59888912	Adcy1	Signaling	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR8:23009001	chr8	23009001	23012000	20	0.6667	1.02e-06	0.87902008	Rgl3;Ccdc151;Prkcsh	Signaling	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR17:19523001	chr17	19523001	19527000	63	1.575	1.03e-06	0.32698708	Atxn1	Transcription	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:29447001	chr4	29447001	29449000	12	0.6	1.04e-06	0.61896293			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR13:52699001	chr13	52699001	52700000	7	0.7	1.08e-06	-0.62992099	Pkp1		-	TRF
+Permethrin_multiple	partial (10-50%)	DMRX:53564001	chrX	53564001	53565000	3	0.3	1.08e-06	0.65593744			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR20:19115001	chr20	19115001	19116000	11	1.1	1.14e-06	0.50430433			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR10:31478001	chr10	31478001	31479000	7	0.7	1.2e-06	0.53103344	Itk	Signaling	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR10:78222001	chr10	78222001	78223000	17	1.7	1.21e-06	-0.61897765	Tom1l1;AABR07030257.1	Transport	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:224036001	chr1	224036001	224038000	18	0.9	1.23e-06	0.60570831			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:110344001	chr9	110344001	110345000	10	1.0	1.23e-06	0.70309062			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR12:31543001	chr12	31543001	31544000	13	1.3	1.25e-06	0.46324763	Rimbp2	Unknown	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR12:12039001	chr12	12039001	12040000	37	3.7	1.3e-06	-0.6217753			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR2:3634001	chr2	3634001	3635000	4	0.4	1.38e-06	-0.87483004	Mctp1;Gm24519	Unknown	-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:68459001	chr5	68459001	68460000	7	0.7	1.44e-06	0.59616993			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:36588001	chr6	36588001	36589000	5	0.5	1.48e-06	0.59700883			-	TRF,Simple_repeat,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR9:95400001	chr9	95400001	95402000	16	0.8	1.61e-06	0.68176815	Trpm8	Receptor	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:161699001	chr5	161699001	161700000	10	1.0	1.62e-06	0.54055454			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:247219001	chr1	247219001	247220000	8	0.8	1.79e-06	0.76028125	Rcl1	Transcription	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:115125001	chr4	115125001	115127000	18	0.9	1.79e-06	0.67839087	Tet3		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:62134001	chr4	62134001	62136000	6	0.3	1.8e-06	0.52266493			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:125551001	chr8	125551001	125553000	17	0.85	1.82e-06	0.57913567	Rbms3	Epigenetic	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR10:94843001	chr10	94843001	94845000	49	2.45	1.83e-06	-0.5722715			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR1:28039001	chr1	28039001	28040000	2	0.2	1.86e-06	-0.56954733	Nkain2	Transport	-	TRF,Simple_repeat,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR9:110161001	chr9	110161001	110163000	31	1.55	1.87e-06	0.50842261	Efna5	Signaling	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR13:87106001	chr13	87106001	87107000	3	0.3	1.89e-06	0.73806237			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR16:80533001	chr16	80533001	80534000	8	0.8	1.89e-06	0.58420049			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:165900001	chr3	165900001	165901000	21	2.1	1.9e-06	0.65556131			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:170820001	chr5	170820001	170821000	7	0.7	1.93e-06	-0.93878251			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR10:4277001	chr10	4277001	4282000	133	2.66	1.93e-06	-0.52173416			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR4:120069001	chr4	120069001	120070000	9	0.9	1.99e-06	0.7547912			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:95496001	chr15	95496001	95497000	1	0.1	1.99e-06	0.55865939			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR19:10050001	chr19	10050001	10052000	20	1.0	2.01e-06	0.44629929			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:274268001	chr1	274268001	274269000	5	0.5	2.04e-06	0.54246344	Dusp5	Signaling	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:133240001	chr5	133240001	133242000	15	0.75	2.04e-06	0.57894192	Trabd2b		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR5:5346001	chr5	5346001	5347000	40	4.0	2.09e-06	0.50695395			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR20:42867001	chr20	42867001	42868000	10	1.0	2.11e-06	0.68833032			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR12:16458001	chr12	16458001	16460000	18	0.9	2.14e-06	-0.89968405	Mad1l1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:78640001	chr5	78640001	78642000	31	1.55	2.19e-06	0.58761619			-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:12444001	chr9	12444001	12445000	38	3.8	2.22e-06	-0.28256518			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR4:170725001	chr4	170725001	170726000	3	0.3	2.23e-06	0.50421601	Gucy2c	Metabolism	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:86811001	chr1	86811001	86813000	12	0.6	2.28e-06	0.46660831	AABR07002845.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:5441001	chr3	5441001	5444000	96	3.2	2.28e-06	-0.80783408	Surf6;Med22	Development;Transcription	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR5:15499001	chr5	15499001	15500000	10	1.0	2.43e-06	0.77727198			-	Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR14:16573001	chr14	16573001	16574000	5	0.5	2.49e-06	0.73259748			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR19:12935001	chr19	12935001	12936000	21	2.1	2.5e-06	-0.51379519	Large1		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR13:102675001	chr13	102675001	102676000	5	0.5	2.54e-06	0.48917516			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:122127001	chr5	122127001	122129000	34	1.7	2.58e-06	-0.66336459	Pde4b;AABR07049466.1	Metabolism	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR1:11478001	chr1	11478001	11479000	7	0.7	2.62e-06	-1.00772578			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR10:49238001	chr10	49238001	49240000	12	0.6	2.65e-06	1.2424687	Trim16	Metabolism	-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:44017001	chr8	44017001	44019000	10	0.5	2.68e-06	0.64728942			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR19:29245001	chr19	29245001	29248000	18	0.6	2.68e-06	0.87747992	AABR07043564.1		-	TRF,Satellite
+Permethrin_multiple	partial (10-50%)	DMR20:15805001	chr20	15805001	15806000	15	1.5	2.74e-06	-0.53157721			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR11:9650001	chr11	9650001	9651000	1	0.1	2.83e-06	0.62818586	Robo1	Development	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:150449001	chr1	150449001	150450000	3	0.3	2.84e-06	0.52998614			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR20:45620001	chr20	45620001	45622000	20	1.0	2.85e-06	0.77775027			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:100014001	chr7	100014001	100016000	14	0.7	2.87e-06	0.69917363			-	TRF,Simple_repeat,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR6:30117001	chr6	30117001	30118000	11	1.1	2.9e-06	-0.52056093	Itsn2	EST	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR5:129230001	chr5	129230001	129231000	15	1.5	2.96e-06	0.45816433			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR1:278457001	chr1	278457001	278459000	14	0.7	3.05e-06	0.46366894			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR6:15136001	chr6	15136001	15137000	0	0.0	3.11e-06	0.49961358	Nrxn1	Receptor	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR10:54406001	chr10	54406001	54407000	12	1.2	3.15e-06	0.57314422	Usp43		-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR1:206089001	chr1	206089001	206090000	13	1.3	3.21e-06	-0.58518842	Adam12	Protease	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:37572001	chr13	37572001	37574000	23	1.15	3.23e-06	-0.40026961			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:24872001	chr15	24872001	24873000	11	1.1	3.31e-06	0.55316786	AABR07017513.1		-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR11:5589001	chr11	5589001	5590000	11	1.1	3.37e-06	-0.82851478			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR8:115228001	chr8	115228001	115229000	40	4.0	3.39e-06	-0.45191828	Iqcf3		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR8:128390001	chr8	128390001	128393000	30	1.0	3.39e-06	0.44683835	Scn10a	Transport	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR11:74573001	chr11	74573001	74574000	12	1.2	3.43e-06	0.57325544			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:94508001	chr1	94508001	94509000	7	0.7	3.44e-06	0.54154352			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR1:258740001	chr1	258740001	258741000	1	0.1	3.44e-06	0.56138525	Cyp2c12		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR18:73646001	chr18	73646001	73647000	35	3.5	3.48e-06	-0.64777821	Loxhd1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR20:21420001	chr20	21420001	21421000	18	1.8	3.56e-06	0.41760096	Cabcoco1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR12:25675001	chr12	25675001	25677000	15	0.75	3.57e-06	0.49092659			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR10:94552001	chr10	94552001	94554000	15	0.75	3.58e-06	0.54674712	Scn4a	Transport	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR9:17009001	chr9	17009001	17010000	5	0.5	3.6e-06	0.53155503			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR1:164310001	chr1	164310001	164311000	6	0.6	3.65e-06	0.86280015	Serpinh1	Development	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR14:40092001	chr14	40092001	40094000	3	0.15	3.75e-06	0.76097231			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR3:30068001	chr3	30068001	30069000	9	0.9	3.84e-06	0.46748329			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:19822001	chr9	19822001	19825000	22	0.7333	3.94e-06	0.42763661	Cyp39a1	Metabolism	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:86368001	chr15	86368001	86369000	7	0.7	3.94e-06	0.53108619	Lmo7	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR18:58109001	chr18	58109001	58111000	21	1.05	3.97e-06	0.42402561			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:92854001	chr8	92854001	92856000	9	0.45	3.99e-06	0.51365715			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR10:98749001	chr10	98749001	98750000	8	0.8	4.02e-06	0.47433734	Map2k6	Signaling	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR14:98515001	chr14	98515001	98516000	4	0.4	4.03e-06	0.46364653			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR14:10947001	chr14	10947001	10948000	21	2.1	4.13e-06	-0.50765447	AABR07014350.1		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR4:47986001	chr4	47986001	47987000	1	0.1	4.16e-06	0.61016127			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR16:48325001	chr16	48325001	48326000	5	0.5	4.23e-06	0.49363873	Enpp6	Signaling	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR20:12239001	chr20	12239001	12240000	19	1.9	4.24e-06	0.80142585	Col18a1	Extracellular Matrix	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR10:107521001	chr10	107521001	107523000	35	1.75	4.26e-06	0.5455058	Engase;Rbfox3	Metabolism	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:134233001	chr7	134233001	134234000	8	0.8	4.32e-06	0.69581397			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR9:55368001	chr9	55368001	55369000	4	0.4	4.33e-06	0.88014564			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR12:13132001	chr12	13132001	13133000	18	1.8	4.41e-06	-0.66433298	Daglb		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:221469001	chr1	221469001	221470000	8	0.8	4.44e-06	0.38212461	Cdca5;Naaladl1	Protease	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR18:78169001	chr18	78169001	78170000	10	1.0	4.51e-06	-0.63466821			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR19:25233001	chr19	25233001	25235000	10	0.5	4.52e-06	0.47920118	Podnl1	Receptor	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR1:210195001	chr1	210195001	210197000	14	0.7	4.55e-06	0.43196109			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:225793001	chr2	225793001	225795000	19	0.95	4.59e-06	0.74953277	Abca4;AABR07013165.1	Transport	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR1:119999001	chr1	119999001	120000000	3	0.3	4.61e-06	0.7433993			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:130479001	chr4	130479001	130481000	25	1.25	4.65e-06	0.48239551			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:95319001	chr1	95319001	95321000	15	0.75	4.69e-06	0.78955557			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:5833001	chr7	5833001	5835000	16	0.8	4.69e-06	0.45682329			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR13:106427001	chr13	106427001	106429000	21	1.05	4.82e-06	0.4148921			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:144402001	chr1	144402001	144403000	22	2.2	4.99e-06	-0.81287373	Adamtsl3	Extracellular Matrix	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:8967001	chr15	8967001	8968000	7	0.7	5e-06	0.43253746	Thrb		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:242623001	chr2	242623001	242625000	7	0.35	5.01e-06	0.60546833	Emcn	Development	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR16:3399001	chr16	3399001	3401000	6	0.3	5.01e-06	0.65821313	Erc2	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:37051001	chr5	37051001	37052000	7	0.7	5.04e-06	0.63485835			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR16:59811001	chr16	59811001	59813000	12	0.6	5.09e-06	0.5870766			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:79433001	chr15	79433001	79434000	6	0.6	5.2e-06	-0.70123981			-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:45970001	chr8	45970001	45971000	5	0.5	5.22e-06	-0.70019989			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:24136001	chr15	24136001	24138000	20	1.0	5.37e-06	-0.62560753	Lgals3	Cytoskeleton	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR2:36671001	chr2	36671001	36673000	7	0.35	5.39e-06	0.60165692			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:80663001	chr6	80663001	80664000	6	0.6	5.41e-06	0.55435743			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:125918001	chr6	125918001	125919000	22	2.2	5.57e-06	0.5324246	AABR07065406.2		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR12:51837001	chr12	51837001	51838000	14	1.4	5.59e-06	-0.56681229	AC095390.2;Chek2	Signaling	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:137606001	chr7	137606001	137607000	22	2.2	5.62e-06	-0.51647962			-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:45732001	chr15	45732001	45733000	23	2.3	5.87e-06	0.87258161	Fam124a		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR10:31392001	chr10	31392001	31394000	89	4.45	5.88e-06	-0.64545176	Cyfip2	Development	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR17:70967001	chr17	70967001	70970000	31	1.033	5.91e-06	0.75556875	Prkcq	Binding Protein	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:104161001	chr13	104161001	104162000	8	0.8	5.96e-06	0.48714494	AABR07022046.1		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR10:92072001	chr10	92072001	92073000	6	0.6	5.99e-06	0.39005012			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR4:177153001	chr4	177153001	177154000	13	1.3	6.01e-06	0.52627298	St8sia1	Metabolism	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR1:278500001	chr1	278500001	278501000	6	0.6	6.02e-06	0.85565443			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:8564001	chr15	8564001	8565000	1	0.1	6.02e-06	0.414368			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:13281001	chr15	13281001	13282000	10	1.0	6.04e-06	0.56438312			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR1:91193001	chr1	91193001	91195000	29	1.45	6.06e-06	0.65954423			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:55279001	chr7	55279001	55280000	26	2.6	6.08e-06	-0.48654385			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:60879001	chr13	60879001	60880000	7	0.7	6.12e-06	-0.86581441			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR18:73690001	chr18	73690001	73692000	28	1.4	6.17e-06	0.64449024	Loxhd1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR19:47013001	chr19	47013001	47015000	32	1.6	6.27e-06	-0.58518984			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR8:120509001	chr8	120509001	120510000	9	0.9	6.37e-06	0.55401427			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:40247001	chr5	40247001	40249000	16	0.8	6.56e-06	0.47381353	Fut9	Metabolism	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR19:10686001	chr19	10686001	10688000	12	0.6	6.57e-06	0.50881476	Ccl22	Signaling	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR19:19195001	chr19	19195001	19198000	40	1.333	6.64e-06	-0.62681665			-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR16:50753001	chr16	50753001	50755000	8	0.4	6.7e-06	0.70759186			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR19:56116001	chr19	56116001	56118000	47	2.35	7.13e-06	-0.61672856	Fanca		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR20:26179001	chr20	26179001	26180000	4	0.4	7.15e-06	0.49589771			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:116274001	chr8	116274001	116276000	21	1.05	7.18e-06	0.40287237	Cacna2d2	Transport	-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:42188001	chr13	42188001	42189000	3	0.3	7.18e-06	0.5491583			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR20:38145001	chr20	38145001	38146000	17	1.7	7.19e-06	0.75607642	AABR07045217.1		-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:101767001	chr9	101767001	101768000	3	0.3	7.4e-06	0.62539221			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:23107001	chr3	23107001	23108000	2	0.2	7.59e-06	0.44176505			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR18:24455001	chr18	24455001	24456000	9	0.9	7.6e-06	-0.58403527	Sap130	Transcription	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR7:60757001	chr7	60757001	60758000	30	3.0	7.64e-06	-0.51914209	Slc35e3	Transport	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR15:108030001	chr15	108030001	108032000	28	1.4	7.78e-06	0.48304242	Dock9	Cell Cycle	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:80120001	chr13	80120001	80121000	13	1.3	7.87e-06	-0.4838271	Dnm3;AABR07021591.1;Mir199a2;Mir3120	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR17:82833001	chr17	82833001	82834000	5	0.5	7.95e-06	0.58327785	Malrd1		-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:2917001	chr15	2917001	2918000	24	2.4	7.99e-06	-0.60784807	Kat6b	Epigenetic	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR18:32310001	chr18	32310001	32311000	4	0.4	8.1e-06	0.4575038	Fgf1	Growth Factors & Cytokines	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:29772001	chr9	29772001	29773000	4	0.4	8.14e-06	0.43529725			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR5:171637001	chr5	171637001	171638000	11	1.1	8.22e-06	-0.54433798	Arhgef16		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR16:44825001	chr16	44825001	44826000	2	0.2	8.44e-06	0.56545546			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:51447001	chr9	51447001	51448000	7	0.7	8.46e-06	-0.52545778	Gulp1	Development	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:15291001	chr8	15291001	15293000	12	0.6	8.57e-06	0.36697206			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:80908001	chr2	80908001	80909000	10	1.0	8.63e-06	0.55863773			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:155164001	chr4	155164001	155165000	6	0.6	8.68e-06	0.59995065	AABR07061962.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:65677001	chr9	65677001	65679000	17	0.85	8.72e-06	0.43832956	Flacc1		-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR20:30270001	chr20	30270001	30272000	32	1.6	8.84e-06	-0.320633	AABR07044980.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:79287001	chr13	79287001	79288000	10	1.0	8.85e-06	0.62509944	Tnfsf4		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:164784001	chr1	164784001	164785000	9	0.9	8.99e-06	0.64885093			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:75464001	chr15	75464001	75465000	30	3.0	9.05e-06	-0.65622915			-	-
+Permethrin_multiple	partial (10-50%)	DMR1:274110001	chr1	274110001	274112000	34	1.7	9.08e-06	-0.47556648	Smndc1	Transcription	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR15:8969001	chr15	8969001	8970000	2	0.2	9.19e-06	0.43584285	Thrb		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR3:30151001	chr3	30151001	30152000	2	0.2	9.31e-06	0.47576107			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR19:29256001	chr19	29256001	29259000	23	0.7667	9.31e-06	0.61467694	AABR07043564.1		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR7:2171001	chr7	2171001	2172000	5	0.5	9.56e-06	0.3834199			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMRX:156166001	chrX	156166001	156168000	59	2.95	9.66e-06	-0.77426393			-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:54394001	chr3	54394001	54396000	16	0.8	9.7e-06	0.42117548	Stk39		-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR3:56296001	chr3	56296001	56297000	9	0.9	9.72e-06	0.79039183			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:55105001	chr6	55105001	55106000	0	0.0	9.98e-06	0.46376635			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR8:63123001	chr8	63123001	63124000	7	0.7	9.98e-06	0.4411128	Rpl38	Transcription	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR8:63585001	chr8	63585001	63586000	20	2.0	1.01e-05	-0.52461673			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR12:47570001	chr12	47570001	47571000	39	3.9	1.01e-05	-0.54537489	Ankrd13a		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR7:25386001	chr7	25386001	25387000	4	0.4	1.02e-05	0.48717275			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:168097001	chr5	168097001	168100000	65	2.167	1.03e-05	-0.42949019	Per3	Development	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR2:239073001	chr2	239073001	239074000	5	0.5	1.04e-05	0.55176945	AABR07013477.2		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:148205001	chr5	148205001	148206000	8	0.8	1.04e-05	0.50594718	Adgrb2		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:51595001	chr13	51595001	51596000	7	0.7	1.04e-05	0.52442639	Ppp1r12b	Signaling	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR14:104985001	chr14	104985001	104986000	7	0.7	1.04e-05	0.68077017	LOC108352861		-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR6:3548001	chr6	3548001	3549000	13	1.3	1.05e-05	-0.45235959			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR12:26620001	chr12	26620001	26622000	10	0.5	1.05e-05	0.52180694			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR8:46598001	chr8	46598001	46600000	25	1.25	1.08e-05	0.46331943	AC133265.1;Tecta	Extracellular Matrix	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR12:11916001	chr12	11916001	11917000	16	1.6	1.08e-05	-0.51381939			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:41872001	chr13	41872001	41873000	5	0.5	1.08e-05	-0.42560481			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR3:171366001	chr3	171366001	171368000	72	3.6	1.09e-05	-0.56589685			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR17:70470001	chr17	70470001	70472000	26	1.3	1.09e-05	0.52698069	Il15ra	Immune	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR18:81197001	chr18	81197001	81199000	20	1.0	1.09e-05	0.54318888	Zfp407	Transcription	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR2:248571001	chr2	248571001	248573000	12	0.6	1.1e-05	0.78124669	AABR07013654.1		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR3:1696001	chr3	1696001	1698000	73	3.65	1.1e-05	-0.52174813			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR11:83631001	chr11	83631001	83632000	8	0.8	1.1e-05	1.04783987			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR16:19138001	chr16	19138001	19139000	7	0.7	1.1e-05	0.78426183	Eps15l1	Signaling	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR17:29837001	chr17	29837001	29839000	6	0.3	1.1e-05	0.45365487	Cdyl	Metabolism	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:4025001	chr15	4025001	4026000	7	0.7	1.12e-05	0.54458135	Zswim8;Chchd1;U6;Fut11;Sec24c	Transcription;Metabolism;Transport	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR3:123231001	chr3	123231001	123232000	10	1.0	1.13e-05	0.48156972	Itpa;Slc4a11;U6	Signaling;Transport	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR13:107871001	chr13	107871001	107872000	15	1.5	1.13e-05	0.41413824	Kcnk2	Transport	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR2:27550001	chr2	27550001	27552000	8	0.4	1.16e-05	0.59162572			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR15:104858001	chr15	104858001	104860000	18	0.9	1.16e-05	0.54404276	Hs6st3	Metabolism	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR5:105219001	chr5	105219001	105221000	8	0.4	1.17e-05	0.68904709	LOC100911372;Acer2	Translation;Metabolism	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR16:45695001	chr16	45695001	45696000	2	0.2	1.17e-05	0.57453423			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:33516001	chr3	33516001	33518000	9	0.45	1.18e-05	0.78337271			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:156435001	chr2	156435001	156437000	14	0.7	1.19e-05	-0.27018738			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:162239001	chr3	162239001	162243000	44	1.1	1.2e-05	0.35020918	AABR07054583.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:132868001	chr7	132868001	132869000	10	1.0	1.21e-05	0.5449757	Lrrk2	Unknown	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:108717001	chr3	108717001	108718000	7	0.7	1.24e-05	0.54465465	AABR07053471.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:1048001	chr4	1048001	1049000	1	0.1	1.24e-05	-0.64528689			-	TRF,Simple_repeat,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMRX:114532001	chrX	114532001	114534000	11	0.55	1.24e-05	0.55765035			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR4:22376001	chr4	22376001	22378000	14	0.7	1.26e-05	0.51475222	Abcb4	Receptor	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR5:113044001	chr5	113044001	113045000	52	5.2	1.26e-05	-0.48591557			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR6:27243001	chr6	27243001	27244000	21	2.1	1.28e-05	-0.46865236	Cib4	Signaling	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:57435001	chr5	57435001	57436000	13	1.3	1.29e-05	-0.52392297	Aqp3;Nol6	Transport;Transcription	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:107980001	chr6	107980001	107982000	15	0.75	1.3e-05	0.46237182			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR11:86760001	chr11	86760001	86761000	42	4.2	1.3e-05	-0.59398011	Arvcf;AC121199.1	Extracellular Matrix	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR8:22962001	chr8	22962001	22964000	17	0.85	1.34e-05	-0.61969602	Plppr2;Swsap1;Epor	Receptor	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR13:86270001	chr13	86270001	86271000	19	1.9	1.35e-05	0.94119653			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR19:52054001	chr19	52054001	52056000	4	0.2	1.36e-05	0.43599375	Mlycd;AABR07044001.4;AABR07044001.2;AABR07044001.3		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR4:155167001	chr4	155167001	155168000	9	0.9	1.37e-05	0.57645295	AABR07061962.1		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR7:32380001	chr7	32380001	32381000	5	0.5	1.38e-05	-0.75529129			-	Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR9:3046001	chr9	3046001	3047000	12	1.2	1.38e-05	-0.71646293	AABR07066114.1		-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR12:3226001	chr12	3226001	3227000	28	2.8	1.38e-05	-0.58728309	AABR07035008.3;AABR07035008.1;AABR07035008.2;AABR07035012.1		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR10:84632001	chr10	84632001	84633000	15	1.5	1.4e-05	-0.45886076	Snx11	Signaling	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR17:22905001	chr17	22905001	22908000	27	0.9	1.4e-05	0.4843201			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR20:21668001	chr20	21668001	21670000	32	1.6	1.4e-05	-0.79675582	Arid5b;Tmem26	Transcription	-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:42488001	chr9	42488001	42490000	24	1.2	1.41e-05	0.69505152			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:112274001	chr13	112274001	112275000	6	0.6	1.42e-05	0.44436431			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:75708001	chr5	75708001	75710000	30	1.5	1.43e-05	-0.54085209			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:107173001	chr8	107173001	107174000	19	1.9	1.43e-05	-0.49052059			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMRX:130251001	chrX	130251001	130252000	3	0.3	1.45e-05	0.40264817			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:169617001	chr5	169617001	169618000	30	3.0	1.47e-05	0.65965	Kcnab2	Transport	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:73685001	chr6	73685001	73687000	19	0.95	1.47e-05	-0.60821945	Akap6	Signaling	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR11:86472001	chr11	86472001	86473000	3	0.3	1.48e-05	0.55146578			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR20:30923001	chr20	30923001	30924000	10	1.0	1.48e-05	-0.53174299	Prf1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:44708001	chr4	44708001	44709000	5	0.5	1.49e-05	0.43990504			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:3382001	chr9	3382001	3383000	5	0.5	1.49e-05	0.82389958	Kcnh8;U1	Transport	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR19:27671001	chr19	27671001	27675000	22	0.55	1.5e-05	0.81222597	AABR07043354.1		-	Satellite
+Permethrin_multiple	partial (10-50%)	DMR10:21123001	chr10	21123001	21124000	8	0.8	1.54e-05	0.54262432	Tenm2		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR16:22054001	chr16	22054001	22057000	42	1.4	1.55e-05	0.2478184	Potem		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:142826001	chr6	142826001	142827000	30	3.0	1.56e-05	-0.63604348	AABR07065821.1		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR1:144215001	chr1	144215001	144216000	12	1.2	1.57e-05	0.57772201			-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:149094001	chr5	149094001	149095000	11	1.1	1.57e-05	0.39272797	Matn1	Extracellular Matrix	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:110689001	chr8	110689001	110690000	12	1.2	1.59e-05	0.5831152	Ephb1	Receptor	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR16:63888001	chr16	63888001	63889000	15	1.5	1.6e-05	0.67681815	Nrg1	Signaling	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR20:20875001	chr20	20875001	20877000	27	1.35	1.61e-05	0.60781279			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR9:85437001	chr9	85437001	85439000	22	1.1	1.63e-05	-0.61287906	Ap1s3	Transport	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR8:40171001	chr8	40171001	40172000	6	0.6	1.66e-05	0.49029043			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR12:44915001	chr12	44915001	44917000	20	1.0	1.7e-05	0.51766682	Ksr2	Signaling	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:50182001	chr13	50182001	50183000	7	0.7	1.72e-05	0.56210267	Lax1		-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR17:18131001	chr17	18131001	18132000	5	0.5	1.72e-05	0.53633979			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR5:118366001	chr5	118366001	118368000	13	0.65	1.73e-05	0.4248017			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:73250001	chr6	73250001	73252000	13	0.65	1.73e-05	0.4921714			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR2:206032001	chr2	206032001	206034000	25	1.25	1.74e-05	0.53991504			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:141750001	chr7	141750001	141751000	42	4.2	1.75e-05	-0.59097268	Dip2b	Development	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR4:157067001	chr4	157067001	157068000	9	0.9	1.77e-05	-0.69128133	Clstn3;AC128967.2	Extracellular Matrix	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR5:146857001	chr5	146857001	146858000	34	3.4	1.81e-05	-0.44694371			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR1:12900001	chr1	12900001	12901000	7	0.7	1.82e-05	0.59248032	AC128394.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR14:30983001	chr14	30983001	30984000	4	0.4	1.82e-05	0.68087164			-	Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR1:222063001	chr1	222063001	222064000	11	1.1	1.83e-05	-0.40547685			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:75471001	chr6	75471001	75473000	23	1.15	1.88e-05	-1.0519593	AABR07064312.1		-	-
+Permethrin_multiple	partial (10-50%)	DMR8:48070001	chr8	48070001	48073000	43	1.433	1.88e-05	0.46624271			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR20:18875001	chr20	18875001	18876000	24	2.4	1.88e-05	-0.46399447	Bicc1	Transcription	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR1:131755001	chr1	131755001	131756000	9	0.9	1.89e-05	0.46228408			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR10:82170001	chr10	82170001	82172000	23	1.15	1.89e-05	-0.29657512	Cacna1g	Transport	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR17:37249001	chr17	37249001	37250000	8	0.8	1.89e-05	0.60408602	Cdkal1;AABR07027569.3	Cell Cycle	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:89901001	chr1	89901001	89902000	14	1.4	1.91e-05	0.45435205	Scgb2b24;Apbh	Unknown	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:19457001	chr2	19457001	19459000	11	0.55	1.91e-05	0.58338095	AABR07007566.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:44108001	chr9	44108001	44110000	27	1.35	1.92e-05	-0.53093037	Mgat4a;AC133270.2	Golgi	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR3:51260001	chr3	51260001	51262000	7	0.35	1.93e-05	0.60134026	Cobll1	Development	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR17:79012001	chr17	79012001	79013000	8	0.8	1.95e-05	0.48542208			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR12:7114001	chr12	7114001	7116000	21	1.05	1.96e-05	0.52625932	Metazoa_SRP;AABR07035218.2		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:89527001	chr15	89527001	89528000	5	0.5	1.96e-05	0.40709546	Mycbp2	Metabolism	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR14:29587001	chr14	29587001	29589000	8	0.4	1.97e-05	0.57349213			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:177838001	chr1	177838001	177839000	21	2.1	1.98e-05	-0.52947959			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:129522001	chr7	129522001	129523000	13	1.3	1.98e-05	0.61060519			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR12:46929001	chr12	46929001	46930000	21	2.1	1.98e-05	-0.72199204	Msi1	Transcription	-	-
+Permethrin_multiple	partial (10-50%)	DMR2:104707001	chr2	104707001	104709000	6	0.3	1.99e-05	0.38620946			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:116206001	chr4	116206001	116208000	9	0.45	2e-05	0.3877707			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR9:89932001	chr9	89932001	89933000	5	0.5	2.02e-05	-0.45465388	AABR07068198.2		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR6:25516001	chr6	25516001	25518000	19	0.95	2.03e-05	0.48360867	Plb1	Metabolism	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR1:238439001	chr1	238439001	238441000	13	0.65	2.07e-05	-0.48141842	Tmc1		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR10:97973001	chr10	97973001	97975000	22	1.1	2.08e-05	0.46617654	Fam20a	Unknown	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:124617001	chr4	124617001	124618000	4	0.4	2.09e-05	0.5374932			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR7:101474001	chr7	101474001	101475000	5	0.5	2.09e-05	-0.9225917			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:41898001	chr13	41898001	41899000	8	0.8	2.09e-05	0.59213413	Slc35f5	Binding Protein	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR16:39204001	chr16	39204001	39206000	16	0.8	2.09e-05	0.51116856			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR18:60565001	chr18	60565001	60566000	22	2.2	2.09e-05	-0.44864634	Nedd4l	Protease	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR4:115862001	chr4	115862001	115864000	20	1.0	2.11e-05	1.18065294	Dysf	Transport	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR5:158931001	chr5	158931001	158932000	19	1.9	2.12e-05	-0.41203107			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:69908001	chr8	69908001	69909000	7	0.7	2.12e-05	0.76024399			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR14:102338001	chr14	102338001	102340000	47	2.35	2.13e-05	-0.41336772			-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:228869001	chr1	228869001	228871000	10	0.5	2.19e-05	0.48794533			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR14:16760001	chr14	16760001	16761000	6	0.6	2.2e-05	0.62895961	Shroom3	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:177558001	chr4	177558001	177560000	24	1.2	2.24e-05	0.50350588			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:131360001	chr5	131360001	131361000	3	0.3	2.24e-05	0.42582217			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR11:32348001	chr11	32348001	32352000	35	0.875	2.25e-05	-0.81065713			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR18:73783001	chr18	73783001	73784000	3	0.3	2.25e-05	0.76236881	Loxhd1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:159698001	chr3	159698001	159700000	21	1.05	2.26e-05	-0.4013988	Tox2		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:137122001	chr4	137122001	137123000	6	0.6	2.27e-05	0.66626108			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:12034001	chr8	12034001	12037000	55	1.833	2.29e-05	-0.50779237	Maml2	Transcription	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR12:26520001	chr12	26520001	26521000	5	0.5	2.33e-05	0.50779044			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR5:160946001	chr5	160946001	160947000	3	0.3	2.34e-05	0.41738793			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR20:8280001	chr20	8280001	8282000	28	1.4	2.36e-05	0.55672165	Tbc1d22b;Rnf8	Signaling;Proteolysis	-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR12:50775001	chr12	50775001	50779000	69	1.725	2.37e-05	-0.4710274			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR17:12216001	chr17	12216001	12217000	13	1.3	2.37e-05	0.37846288			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:151098001	chr3	151098001	151101000	43	1.433	2.38e-05	-0.47026328	Gss	Metabolism	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR9:24860001	chr9	24860001	24861000	9	0.9	2.39e-05	-0.48743169			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR2:63144001	chr2	63144001	63147000	17	0.5667	2.41e-05	0.43320732	Cdh6	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:121116001	chr8	121116001	121117000	5	0.5	2.47e-05	0.58105743	AC098284.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:119308001	chr7	119308001	119312000	61	1.525	2.49e-05	0.50991444	Cacng2	Transport	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:19307001	chr8	19307001	19308000	42	4.2	2.49e-05	-0.45140409			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR15:108138001	chr15	108138001	108139000	7	0.7	2.49e-05	-0.58284832	Dock9	Cell Cycle	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR18:79560001	chr18	79560001	79561000	13	1.3	2.49e-05	-0.64438154			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR7:77083001	chr7	77083001	77085000	22	1.1	2.5e-05	0.84418381	Odf1	Cytoskeleton	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR17:18126001	chr17	18126001	18128000	26	1.3	2.5e-05	0.43530687			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:117553001	chr9	117553001	117554000	21	2.1	2.52e-05	-0.45784256	Epb41l3	Cytoskeleton	-	-
+Permethrin_multiple	partial (10-50%)	DMR1:2151001	chr1	2151001	2152000	4	0.4	2.53e-05	0.48787343			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:30926001	chr7	30926001	30928000	10	0.5	2.54e-05	0.46838588	Anks1b	Receptor	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR14:78384001	chr14	78384001	78385000	6	0.6	2.54e-05	-0.40966722	AABR07015812.1;AABR07015812.2		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR10:35385001	chr10	35385001	35389000	48	1.2	2.55e-05	0.44106494	Rasgef1c	Signaling	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR6:4208001	chr6	4208001	4210000	11	0.55	2.56e-05	0.76308709			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR19:35457001	chr19	35457001	35458000	1	0.1	2.57e-05	0.58792353			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:45034001	chr8	45034001	45036000	21	1.05	2.58e-05	0.55070922			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:123937001	chr8	123937001	123938000	8	0.8	2.6e-05	0.47416456			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR17:71316001	chr17	71316001	71319000	11	0.3667	2.62e-05	0.47817992	Gm23877		-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR12:44731001	chr12	44731001	44732000	9	0.9	2.63e-05	-0.5163601	Ksr2	Signaling	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR17:43939001	chr17	43939001	43940000	8	0.8	2.63e-05	-0.85165229	AABR07027758.1;Abt1		-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:112108001	chr8	112108001	112109000	13	1.3	2.64e-05	-0.62915442			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR19:46136001	chr19	46136001	46137000	7	0.7	2.64e-05	0.48692934			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR2:7298001	chr2	7298001	7300000	8	0.4	2.65e-05	0.40259604			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:110075001	chr9	110075001	110076000	20	2.0	2.65e-05	0.34653926	Efna5	Signaling	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR17:14141001	chr17	14141001	14142000	38	3.8	2.66e-05	-0.38737854			-	-
+Permethrin_multiple	partial (10-50%)	DMR6:114512001	chr6	114512001	114513000	4	0.4	2.67e-05	0.45708707			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:52845001	chr8	52845001	52846000	12	1.2	2.68e-05	0.40337331			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:219703001	chr1	219703001	219704000	6	0.6	2.69e-05	0.63000591	Syt12	Transport	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:27034001	chr2	27034001	27036000	19	0.95	2.7e-05	0.44979773	Poc5		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:44765001	chr3	44765001	44766000	3	0.3	2.7e-05	0.73593897	7SK		-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR17:81349001	chr17	81349001	81352000	30	1.0	2.72e-05	0.48857878	Tmem236;Mrc1	Receptor	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:154409001	chr4	154409001	154410000	47	4.7	2.73e-05	-0.54319008	Mug1	Immune	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR5:1894001	chr5	1894001	1896000	16	0.8	2.73e-05	-0.77441643			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR5:168405001	chr5	168405001	168406000	5	0.5	2.73e-05	0.50508182	Camta1	Transcription	-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR14:80085001	chr14	80085001	80086000	6	0.6	2.73e-05	0.44366852	Ablim2	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR14:101413001	chr14	101413001	101414000	7	0.7	2.74e-05	0.36672027			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR16:2185001	chr16	2185001	2187000	11	0.55	2.75e-05	0.38618466	Slmap;SNORA71	Protein Binding	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:93375001	chr13	93375001	93376000	1	0.1	2.79e-05	0.52667589			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:106106001	chr13	106106001	106108000	12	0.6	2.8e-05	1.11883994			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR11:32817001	chr11	32817001	32818000	21	2.1	2.81e-05	0.43386368	Runx1	Transcription	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:80820001	chr2	80820001	80821000	4	0.4	2.84e-05	-0.55386471			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:53847001	chr9	53847001	53848000	4	0.4	2.86e-05	0.51457963			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:19110001	chr9	19110001	19112000	10	0.5	2.9e-05	0.53779363	Clic5	Transport	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:196321001	chr2	196321001	196322000	10	1.0	2.92e-05	0.35903071	Tnfaip8l2	Unknown	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR3:127483001	chr3	127483001	127485000	20	1.0	2.96e-05	-0.86087414	Hao1	Metabolism	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR10:91937001	chr10	91937001	91938000	16	1.6	2.96e-05	-0.44602935	Nsf	Development	-	-
+Permethrin_multiple	partial (10-50%)	DMR14:11892001	chr14	11892001	11893000	13	1.3	2.97e-05	0.7621723			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR10:76984001	chr10	76984001	76985000	6	0.6	3.02e-05	-0.80390834			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR3:137885001	chr3	137885001	137886000	21	2.1	3.07e-05	-0.50431968	Pcsk2	Proteolysis	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR12:29453001	chr12	29453001	29454000	6	0.6	3.07e-05	0.50413286	Caln1	Signaling	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR14:6741001	chr14	6741001	6742000	11	1.1	3.07e-05	-0.54158485			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:176278001	chr3	176278001	176280000	21	1.05	3.08e-05	0.5656431	Bhlhe23	Transcription	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:52714001	chr1	52714001	52715000	12	1.2	3.1e-05	0.32851141			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR7:121001001	chr7	121001001	121003000	18	0.9	3.1e-05	0.49428988	Dnal4;Nptxr	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR17:72832001	chr17	72832001	72833000	5	0.5	3.12e-05	0.55304019			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR18:68032001	chr18	68032001	68034000	15	0.75	3.14e-05	0.51634637			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR5:120092001	chr5	120092001	120093000	6	0.6	3.2e-05	0.41439237	Jak1;U1	Signaling	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR10:104934001	chr10	104934001	104935000	9	0.9	3.2e-05	0.47327165	RGD1562667	Immune	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:62937001	chr15	62937001	62938000	2	0.2	3.21e-05	0.36107512			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR18:15272001	chr18	15272001	15273000	4	0.4	3.24e-05	0.58492238	7SK;LOC498826		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:112382001	chr1	112382001	112383000	5	0.5	3.25e-05	-0.60581467	Luzp2;Gabrg3	Receptor	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR8:34032001	chr8	34032001	34033000	11	1.1	3.27e-05	0.4732703			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR4:123604001	chr4	123604001	123605000	10	1.0	3.28e-05	-0.47458718	Grip2	Signaling	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR5:153483001	chr5	153483001	153484000	36	3.6	3.29e-05	-0.42799069			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR20:47644001	chr20	47644001	47645000	6	0.6	3.29e-05	0.54960962	Scml4	Transcription	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:26209001	chr5	26209001	26210000	5	0.5	3.36e-05	0.63622405			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR17:12511001	chr17	12511001	12513000	7	0.35	3.38e-05	0.39414528			-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:3871001	chr2	3871001	3873000	9	0.45	3.39e-05	0.62525417	Mctp1	Unknown	-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:93343001	chr13	93343001	93345000	17	0.85	3.39e-05	0.60333867			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR20:45755001	chr20	45755001	45756000	9	0.9	3.45e-05	0.36681686			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR3:84315001	chr3	84315001	84316000	3	0.3	3.46e-05	0.44428756			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR20:48626001	chr20	48626001	48627000	4	0.4	3.47e-05	0.4181042	Mettl24	Epigenetic	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:49119001	chr13	49119001	49121000	21	1.05	3.48e-05	0.39602494	Nuak2	Signaling	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:209076001	chr1	209076001	209077000	5	0.5	3.54e-05	0.49666558	AABR07005961.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR16:17679001	chr16	17679001	17681000	13	0.65	3.55e-05	0.60624575	Sh2d4b		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:176387001	chr4	176387001	176388000	4	0.4	3.57e-05	0.52099214	Slco1a6		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR16:54777001	chr16	54777001	54779000	17	0.85	3.6e-05	-0.87857306	Mtmr7	Signaling	-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:145648001	chr5	145648001	145649000	8	0.8	3.61e-05	0.62748697			-	Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR9:108733001	chr9	108733001	108734000	7	0.7	3.65e-05	0.43743979			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR17:77939001	chr17	77939001	77940000	4	0.4	3.65e-05	0.5285331			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR6:136565001	chr6	136565001	136566000	21	2.1	3.67e-05	-0.39362674	Tdrd9	Transcription	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR4:55325001	chr4	55325001	55326000	9	0.9	3.68e-05	0.7036324	Grm8	Receptor	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR11:37745001	chr11	37745001	37746000	34	3.4	3.69e-05	0.51792458			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR5:36359001	chr5	36359001	36360000	6	0.6	3.71e-05	-0.71055132			-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:101537001	chr2	101537001	101540000	13	0.4333	3.76e-05	0.45252087			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR12:17128001	chr12	17128001	17129000	4	0.4	3.76e-05	0.41112348			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR19:24605001	chr19	24605001	24607000	23	1.15	3.78e-05	0.430389	Scoc	Golgi	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:228009001	chr1	228009001	228011000	9	0.45	3.83e-05	0.44817526	Oosp2		-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR4:67830001	chr4	67830001	67831000	4	0.4	3.83e-05	-0.59738989			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:55646001	chr9	55646001	55647000	3	0.3	3.84e-05	0.40879504	Tmeff2	Signaling	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR10:96643001	chr10	96643001	96644000	12	1.2	3.84e-05	0.57181527	Apoh	Binding Protein	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR10:43578001	chr10	43578001	43579000	17	1.7	3.85e-05	-0.54305359	Gemin5		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR13:12958001	chr13	12958001	12959000	60	6.0	3.86e-05	-0.47713446			-	TRF
+Permethrin_multiple	partial (10-50%)	DMRX:37825001	chrX	37825001	37827000	8	0.4	3.88e-05	0.6665839	Sh3kbp1	Signaling	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR1:52730001	chr1	52730001	52731000	2	0.2	3.9e-05	0.60742177			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR2:28011001	chr2	28011001	28012000	13	1.3	3.9e-05	-0.3940102	Hexb	Golgi	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:79845001	chr13	79845001	79846000	7	0.7	3.93e-05	0.57546107			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:17707001	chr9	17707001	17711000	30	0.75	3.95e-05	0.39395498	Mrpl14;Tmem63b	Transcription;EST	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:97935001	chr9	97935001	97937000	12	0.6	3.95e-05	1.05883262	AABR07068316.1		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR14:34239001	chr14	34239001	34240000	12	1.2	3.96e-05	-0.64292005			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR16:16166001	chr16	16166001	16167000	7	0.7	3.99e-05	0.5351858			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:46937001	chr9	46937001	46940000	35	1.167	4.01e-05	0.63677634			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR17:60529001	chr17	60529001	60532000	32	1.067	4.01e-05	0.64532808	Mkx	Epigenetic	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMRX:100517001	chrX	100517001	100518000	10	1.0	4.05e-05	0.80374216			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR1:128827001	chr1	128827001	128828000	17	1.7	4.08e-05	0.4756302			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:7088001	chr6	7088001	7089000	7	0.7	4.08e-05	0.59244886			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR14:39118001	chr14	39118001	39119000	4	0.4	4.09e-05	0.47456332	Gabrb1	Receptor	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR11:83338001	chr11	83338001	83339000	8	0.8	4.11e-05	0.45239323			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR17:43859001	chr17	43859001	43860000	4	0.4	4.11e-05	-0.52431075	Btn2a2		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:170572001	chr3	170572001	170574000	21	1.05	4.13e-05	0.48190736			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:2642001	chr6	2642001	2644000	21	1.05	4.13e-05	0.49902833			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:46550001	chr1	46550001	46552000	23	1.15	4.14e-05	-0.39859871	Zdhhc14	Unknown	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR16:85182001	chr16	85182001	85183000	15	1.5	4.15e-05	0.55618036			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMRX:155850001	chrX	155850001	155851000	67	6.7	4.15e-05	-1.07110677	Dkc1	Transcription	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR1:95295001	chr1	95295001	95296000	15	1.5	4.2e-05	-0.4777131			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:81804001	chr13	81804001	81807000	18	0.6	4.2e-05	0.52023319			-	Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR19:8751001	chr19	8751001	8753000	9	0.45	4.21e-05	0.59207579			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR10:107791001	chr10	107791001	107792000	32	3.2	4.24e-05	-0.53553072			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:26737001	chr7	26737001	26740000	56	1.867	4.25e-05	-0.46521768	Chst11	Metabolism	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:72940001	chr1	72940001	72941000	8	0.8	4.29e-05	-0.78746451	Eps8l1	Receptor	-	Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR10:100263001	chr10	100263001	100265000	5	0.25	4.32e-05	-0.60468052			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR16:3897001	chr16	3897001	3898000	6	0.6	4.32e-05	0.36076116	Anxa11	Signaling	-	TRF,Simple_repeat,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR19:22651001	chr19	22651001	22654000	7	0.2333	4.34e-05	0.54953751			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR18:31953001	chr18	31953001	31954000	14	1.4	4.37e-05	0.5988859	Arhgap26	Signaling	-	TRF,Simple_repeat,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR5:132045001	chr5	132045001	132046000	5	0.5	4.38e-05	0.65117262			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:130700001	chr7	130700001	130702000	13	0.65	4.42e-05	0.39700566			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR15:57729001	chr15	57729001	57731000	15	0.75	4.45e-05	0.37192205			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR17:19627001	chr17	19627001	19630000	44	1.467	4.46e-05	0.7529407			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:252598001	chr1	252598001	252600000	11	0.55	4.5e-05	0.57083615	Fas;U6	Receptor	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR10:77926001	chr10	77926001	77927000	30	3.0	4.56e-05	-0.59319691	Hlf	Transcription	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:151898001	chr2	151898001	151899000	4	0.4	4.59e-05	-0.70692511			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR7:79333001	chr7	79333001	79335000	30	1.5	4.59e-05	0.45884028			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR8:31751001	chr8	31751001	31752000	4	0.4	4.6e-05	0.61272057			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:31804001	chr1	31804001	31805000	5	0.5	4.61e-05	0.59849809			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:58327001	chr5	58327001	58329000	17	0.85	4.63e-05	-0.48662592			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR6:146810001	chr6	146810001	146811000	7	0.7	4.63e-05	0.49312152	Abcb5	Transcription	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR16:80628001	chr16	80628001	80630000	49	2.45	4.65e-05	-0.49410124	Erich1	Unknown	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR4:174512001	chr4	174512001	174514000	14	0.7	4.66e-05	0.40092264			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR18:11503001	chr18	11503001	11504000	4	0.4	4.67e-05	0.46004912			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR18:57231001	chr18	57231001	57232000	23	2.3	4.73e-05	0.43306671	Ablim3	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:58093001	chr7	58093001	58095000	14	0.7	4.76e-05	-0.47780044	Tph2	Metabolism	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:18366001	chr1	18366001	18368000	26	1.3	4.81e-05	0.81245296			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR1:226792001	chr1	226792001	226794000	11	0.55	4.82e-05	-0.37753591	Cd5;AABR07072028.1	Receptor	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:60816001	chr7	60816001	60817000	12	1.2	4.82e-05	-0.58179764	Nup107	Transport	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR7:74609001	chr7	74609001	74610000	7	0.7	4.86e-05	0.73353773			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR10:67232001	chr10	67232001	67233000	20	2.0	4.86e-05	-0.54551033			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:3973001	chr4	3973001	3974000	7	0.7	4.87e-05	0.78686674	Paxip1		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR11:20196001	chr11	20196001	20197000	6	0.6	4.87e-05	-0.75180933			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:91633001	chr7	91633001	91634000	12	1.2	4.88e-05	0.68576018			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR1:166661001	chr1	166661001	166662000	7	0.7	4.92e-05	0.56373912	Art2b		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:160717001	chr2	160717001	160719000	24	1.2	4.95e-05	-0.31187652			-	Satellite
+Permethrin_multiple	partial (10-50%)	DMR10:103046001	chr10	103046001	103048000	27	1.35	4.97e-05	0.47904142			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR12:13400001	chr12	13400001	13402000	20	1.0	4.97e-05	0.45451731	Spdye4	Cell Cycle	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR12:48067001	chr12	48067001	48070000	58	1.933	4.99e-05	-0.43446034	AABR07036556.1		-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:131083001	chr6	131083001	131084000	10	1.0	5.02e-05	0.38640193			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR4:174187001	chr4	174187001	174188000	7	0.7	5.06e-05	0.73971099	Plcz1;Capza3	Metabolism;Cytoskeleton	-	-
+Permethrin_multiple	partial (10-50%)	DMR8:17652001	chr8	17652001	17653000	1	0.1	5.08e-05	0.44763214	7SK		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR12:924001	chr12	924001	925000	19	1.9	5.08e-05	0.71878605			-	-
+Permethrin_multiple	partial (10-50%)	DMR1:231132001	chr1	231132001	231133000	51	5.1	5.1e-05	0.48623576			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR1:267537001	chr1	267537001	267538000	20	2.0	5.11e-05	-0.57635903	Cfap43		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR18:23442001	chr18	23442001	23444000	2	0.1	5.12e-05	0.46964861			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:20947001	chr15	20947001	20948000	5	0.5	5.13e-05	0.62156765			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:21127001	chr15	21127001	21128000	4	0.4	5.13e-05	-0.44269603			-	Satellite
+Permethrin_multiple	partial (10-50%)	DMR2:25086001	chr2	25086001	25087000	25	2.5	5.14e-05	-0.47295502	Aggf1		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR11:39639001	chr11	39639001	39642000	21	0.7	5.15e-05	0.4458744	AABR07033829.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:144102001	chr1	144102001	144103000	9	0.9	5.19e-05	-0.41786376	Sh3gl3	Signaling	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:44908001	chr9	44908001	44909000	16	1.6	5.22e-05	0.97903095	Aff3	Unknown	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR10:62047001	chr10	62047001	62048000	25	2.5	5.26e-05	-0.49074484	Rtn4rl1	Receptor	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:16337001	chr15	16337001	16338000	7	0.7	5.28e-05	0.50187135			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:34830001	chr7	34830001	34831000	4	0.4	5.29e-05	-0.5155147	SNORA73		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:175143001	chr1	175143001	175145000	30	1.5	5.34e-05	-0.34049864	Sbf2	Epigenetic	-	TRF
+Permethrin_multiple	partial (10-50%)	DMRX:111113001	chrX	111113001	111115000	12	0.6	5.36e-05	0.57028758	Cldn2	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR11:55895001	chr11	55895001	55896000	4	0.4	5.37e-05	0.46886132			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:81264001	chr9	81264001	81265000	14	1.4	5.38e-05	-0.651099	Tns1	Signaling	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR14:45094001	chr14	45094001	45095000	11	1.1	5.39e-05	0.50170816			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:4296001	chr15	4296001	4298000	33	1.65	5.4e-05	-0.62063398	Cfap70;AC115418.1		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR1:248776001	chr1	248776001	248777000	5	0.5	5.41e-05	0.60075367			-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:103015001	chr13	103015001	103017000	89	4.45	5.41e-05	-0.50795212			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR2:243239001	chr2	243239001	243241000	6	0.3	5.42e-05	0.51390329			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR14:85743001	chr14	85743001	85744000	20	2.0	5.42e-05	-0.56891443	Xbp1	Transcription	-	-
+Permethrin_multiple	partial (10-50%)	DMR14:34245001	chr14	34245001	34246000	15	1.5	5.45e-05	0.55724262			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR12:46001	chr12	46001	49000	21	0.7	5.46e-05	0.36911031	AABR07034833.1;AABR07034833.2		-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:110834001	chr6	110834001	110835000	20	2.0	5.47e-05	-0.54651879	LOC108351370		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:7312001	chr1	7312001	7316000	50	1.25	5.51e-05	0.41193608	Zc2hc1b;AABR07000261.1;Ltv1	Development	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR3:28605001	chr3	28605001	28606000	11	1.1	5.52e-05	0.45314147			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR9:98713001	chr9	98713001	98715000	18	0.9	5.53e-05	0.51030473			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMRX:113722001	chrX	113722001	113723000	8	0.8	5.55e-05	0.47076973			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:74147001	chr13	74147001	74148000	9	0.9	5.56e-05	0.45983453	Abl2	Signaling	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR19:40064001	chr19	40064001	40066000	24	1.2	5.57e-05	0.85055405			-	-
+Permethrin_multiple	partial (10-50%)	DMRX:92207001	chrX	92207001	92209000	43	2.15	5.58e-05	0.82168748			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:44553001	chr2	44553001	44556000	24	0.8	5.59e-05	0.57912767	Slc38a9;AABR07008123.1		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR11:26611001	chr11	26611001	26612000	2	0.2	5.59e-05	0.50161857			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:135957001	chr3	135957001	135958000	5	0.5	5.61e-05	0.506604			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:192206001	chr1	192206001	192207000	9	0.9	5.64e-05	0.67059202			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:28355001	chr8	28355001	28356000	4	0.4	5.66e-05	0.34431503	Igsf9b		-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR15:3154001	chr15	3154001	3155000	4	0.4	5.66e-05	-0.47461848	Adk	Signaling	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR6:99447001	chr6	99447001	99448000	2	0.2	5.67e-05	0.4152637	Ppp1r36		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR2:23532001	chr2	23532001	23533000	12	1.2	5.69e-05	0.39486818	Arsb	Metabolism	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:21095001	chr13	21095001	21096000	8	0.8	5.7e-05	-0.75270661			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR19:16372001	chr19	16372001	16374000	20	1.0	5.72e-05	0.40355552			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:10493001	chr4	10493001	10494000	12	1.2	5.74e-05	0.32197967	Gsap	Receptor	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:72232001	chr4	72232001	72233000	4	0.4	5.74e-05	-0.50042026	Olr806;Olr807	Receptor	-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:158987001	chr5	158987001	158989000	38	1.9	5.81e-05	0.74017815			-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:468001	chr4	468001	469000	28	2.8	5.82e-05	-0.50713357	Cnpy1		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR7:131254001	chr7	131254001	131255000	9	0.9	5.84e-05	0.46985048			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR8:7079001	chr8	7079001	7081000	29	1.45	5.85e-05	-0.42238492			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR5:169881001	chr5	169881001	169884000	12	0.4	5.87e-05	0.44521821			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR5:157275001	chr5	157275001	157276000	12	1.2	5.93e-05	-0.28545316	Pla2g5;U1;Pla2g2a	Metabolism;Signaling	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:51188001	chr8	51188001	51190000	17	0.85	5.94e-05	-0.8493863			-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:45528001	chr9	45528001	45529000	11	1.1	5.94e-05	-0.65931582	Chst10	Metabolism	-	-
+Permethrin_multiple	partial (10-50%)	DMR19:57921001	chr19	57921001	57924000	60	2.0	5.94e-05	-0.75289921	Disc1		-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:44582001	chr4	44582001	44583000	6	0.6	5.98e-05	0.67661834	Cav2	Epigenetic	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:7301001	chr3	7301001	7302000	15	1.5	6.01e-05	0.54210022	Ak8		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR2:62719001	chr2	62719001	62721000	11	0.55	6.06e-05	-0.76749009			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR13:37585001	chr13	37585001	37588000	18	0.6	6.1e-05	0.40223794			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR4:149150001	chr4	149150001	149152000	18	0.9	6.11e-05	0.59395188			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:2625001	chr6	2625001	2628000	40	1.333	6.21e-05	0.75304411			-	-
+Permethrin_multiple	partial (10-50%)	DMR2:138902001	chr2	138902001	138903000	7	0.7	6.22e-05	-0.65818724			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMRX:65774001	chrX	65774001	65775000	1	0.1	6.27e-05	0.51614559			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:127727001	chr7	127727001	127728000	5	0.5	6.3e-05	0.57301539			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:27155001	chr7	27155001	27156000	26	2.6	6.32e-05	-0.5077341			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR17:22727001	chr17	22727001	22729000	9	0.45	6.32e-05	-0.58764298			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:166646001	chr5	166646001	166647000	8	0.8	6.33e-05	-0.2560452			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:154086001	chr1	154086001	154087000	3	0.3	6.34e-05	0.52998542	Ccdc81		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:113149001	chr2	113149001	113150000	39	3.9	6.37e-05	-0.51549635	Fndc3b	Cytoskeleton	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR9:99910001	chr9	99910001	99911000	6	0.6	6.37e-05	0.37899461			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:45288001	chr13	45288001	45289000	15	1.5	6.37e-05	-0.58066558			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR2:38406001	chr2	38406001	38407000	3	0.3	6.39e-05	0.51830484			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR10:99781001	chr10	99781001	99783000	8	0.4	6.41e-05	0.62334463	AABR07030690.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR19:22010001	chr19	22010001	22011000	22	2.2	6.44e-05	-0.52297955			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR20:295001	chr20	295001	296000	13	1.3	6.44e-05	-0.57526501	Clic2	Metabolism	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR14:29310001	chr14	29310001	29311000	1	0.1	6.46e-05	0.52253053			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:104050001	chr15	104050001	104051000	11	1.1	6.48e-05	0.4027323	Cldn10	Cell Junction	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:30315001	chr13	30315001	30316000	2	0.2	6.5e-05	-0.84188901			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR15:22945001	chr15	22945001	22947000	16	0.8	6.53e-05	0.43774171			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR2:103427001	chr2	103427001	103428000	4	0.4	6.56e-05	0.68498076			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:125839001	chr8	125839001	125840000	2	0.2	6.56e-05	0.68142396			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR17:86755001	chr17	86755001	86757000	11	0.55	6.57e-05	0.48191333			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR11:37632001	chr11	37632001	37633000	7	0.7	6.64e-05	0.56492647			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR12:50401001	chr12	50401001	50402000	10	1.0	6.68e-05	0.42531703	Crybb1;Cryba4	Unknown	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:18500001	chr15	18500001	18501000	10	1.0	6.72e-05	0.37981425	Kctd6	Transport	-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:67292001	chr13	67292001	67293000	7	0.7	6.75e-05	0.47679812			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR10:97467001	chr10	97467001	97468000	2	0.2	6.76e-05	0.7770246			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:140650001	chr7	140650001	140653000	39	1.3	6.77e-05	0.53240173	Tuba1a	Cytoskeleton	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR13:111286001	chr13	111286001	111289000	42	1.4	6.77e-05	0.55583558	Hhat	Metabolism	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR7:94586001	chr7	94586001	94587000	8	0.8	6.78e-05	0.64156542			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:82380001	chr3	82380001	82381000	20	2.0	6.86e-05	-0.24276568	AABR07052895.2		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:134608001	chr6	134608001	134609000	7	0.7	6.86e-05	0.43422671			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:61714001	chr15	61714001	61715000	2	0.2	6.88e-05	0.7701387	AABR07018496.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:148455001	chr1	148455001	148457000	53	2.65	6.9e-05	-0.76505759			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR3:56191001	chr3	56191001	56192000	4	0.4	6.9e-05	0.47264906	Ubr3	Metabolism	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR18:81904001	chr18	81904001	81906000	14	0.7	6.92e-05	0.46852376			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR5:163615001	chr5	163615001	163617000	5	0.25	6.98e-05	0.77030278	AABR07050391.2		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR1:92716001	chr1	92716001	92718000	38	1.9	6.99e-05	-0.45280827	Tshz3;7SK	Transcription	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR3:9285001	chr3	9285001	9286000	7	0.7	7.02e-05	-0.56185069	Lamc3	Extracellular Matrix	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:38283001	chr15	38283001	38286000	32	1.067	7.09e-05	0.9551747	Micu2		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR8:79836001	chr8	79836001	79838000	13	0.65	7.1e-05	-0.85036081			-	-
+Permethrin_multiple	partial (10-50%)	DMR3:149852001	chr3	149852001	149853000	35	3.5	7.12e-05	-0.45074734	Cdk5rap1	Signaling	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:105437001	chr15	105437001	105440000	19	0.6333	7.17e-05	0.47382362			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:89057001	chr8	89057001	89058000	4	0.4	7.2e-05	-0.71430683			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:139944001	chr2	139944001	139946000	27	1.35	7.22e-05	-0.46009678	AABR07010550.2		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:52882001	chr13	52882001	52883000	15	1.5	7.25e-05	0.54518304	Ascl5;Cacna1s	Transcription;Transport	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:189880001	chr2	189880001	189882000	59	2.95	7.28e-05	0.52476005	Ilf2;Snapin;Chtop	Transcription;Epigenetic	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:252189001	chr2	252189001	252190000	15	1.5	7.29e-05	0.39092923			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR6:76290001	chr6	76290001	76291000	7	0.7	7.29e-05	-0.75195376			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR18:24409001	chr18	24409001	24413000	23	0.575	7.32e-05	0.36793706	Sap130	Transcription	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR1:175021001	chr1	175021001	175023000	75	3.75	7.36e-05	-0.43959339	Sbf2	Epigenetic	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR3:165846001	chr3	165846001	165847000	20	2.0	7.36e-05	-0.48468299			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:24631001	chr15	24631001	24632000	10	1.0	7.37e-05	0.55844844			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:113052001	chr6	113052001	113053000	3	0.3	7.39e-05	-1.13637751	Nrxn3	Receptor	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:52491001	chr8	52491001	52492000	5	0.5	7.42e-05	-0.79830329			-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR17:34409001	chr17	34409001	34410000	4	0.4	7.45e-05	0.38649366			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR11:18917001	chr11	18917001	18919000	3	0.15	7.47e-05	0.49045061	AABR07033366.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:171910001	chr3	171910001	171912000	14	0.7	7.52e-05	0.5303534	Apcdd1l		-	-
+Permethrin_multiple	partial (10-50%)	DMR1:143522001	chr1	143522001	143523000	4	0.4	7.53e-05	0.42449965	Homer2	Signaling	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR16:31822001	chr16	31822001	31825000	28	0.9333	7.54e-05	0.89296047	AABR07025295.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR12:5636001	chr12	5636001	5637000	18	1.8	7.57e-05	-0.45758111	Fry	Development	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:19384001	chr15	19384001	19386000	15	0.75	7.58e-05	0.42397158			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR5:172669001	chr5	172669001	172671000	18	0.9	7.59e-05	0.41946653	Prkcz	Signaling	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:53406001	chr2	53406001	53407000	32	3.2	7.62e-05	-0.46969475	Ghr	Receptor	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:58218001	chr15	58218001	58219000	44	4.4	7.69e-05	-0.38329409			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR8:128990001	chr8	128990001	128991000	8	0.8	7.72e-05	0.56884712	Myrip	Metabolism	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR8:34077001	chr8	34077001	34078000	5	0.5	7.76e-05	0.66889568			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR18:2519001	chr18	2519001	2520000	7	0.7	7.82e-05	0.49473692	AABR07031164.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR10:89850001	chr10	89850001	89852000	29	1.45	7.83e-05	-0.46663302			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:44778001	chr2	44778001	44779000	4	0.4	7.88e-05	0.42623111	Mtrex;Dhx29	Transcription	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:79937001	chr9	79937001	79938000	35	3.5	7.9e-05	-0.6167754	Smarcal1	Epigenetic	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR15:5818001	chr15	5818001	5819000	8	0.8	7.91e-05	0.48708482	LOC108348081;LOC102550314		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR13:10360001	chr13	10360001	10361000	5	0.5	7.93e-05	0.43436949			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR10:29972001	chr10	29972001	29973000	23	2.3	7.94e-05	-0.80737762			-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:105318001	chr1	105318001	105319000	6	0.6	7.96e-05	0.91335066	Slc6a5	Transport	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR16:72208001	chr16	72208001	72210000	19	0.95	7.97e-05	-0.98888449	Adam18;Ido1	Protease;Signaling	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR16:31815001	chr16	31815001	31818000	47	1.567	8e-05	-0.68566673	AABR07025295.1		-	-
+Permethrin_multiple	partial (10-50%)	DMR1:226424001	chr1	226424001	226426000	16	0.8	8.02e-05	0.47811731	Syt7		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR5:143892001	chr5	143892001	143894000	22	1.1	8.03e-05	-0.46401666			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR16:21919001	chr16	21919001	21922000	17	0.5667	8.05e-05	0.34742343			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR20:16225001	chr20	16225001	16226000	4	0.4	8.05e-05	0.35531055			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:218047001	chr1	218047001	218048000	5	0.5	8.08e-05	-0.41918663			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:88815001	chr5	88815001	88816000	8	0.8	8.09e-05	-0.77399507			-	-
+Permethrin_multiple	partial (10-50%)	DMR2:188127001	chr2	188127001	188128000	19	1.9	8.1e-05	-0.58254841	Syt11	Development	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:39450001	chr1	39450001	39451000	16	1.6	8.13e-05	-0.61282619			-	TRF,Satellite
+Permethrin_multiple	partial (10-50%)	DMR18:69972001	chr18	69972001	69973000	22	2.2	8.14e-05	-0.59327427			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR4:177493001	chr4	177493001	177494000	4	0.4	8.15e-05	-0.52299863			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR4:168905001	chr4	168905001	168907000	30	1.5	8.17e-05	-0.44886845	Hebp1;AABR07062323.1	Metabolism	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR11:36238001	chr11	36238001	36240000	16	0.8	8.2e-05	-0.76611914			-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:4017001	chr3	4017001	4018000	15	1.5	8.21e-05	-0.44003066	AC111292.4;AC111292.7;U6		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR11:30819001	chr11	30819001	30821000	24	1.2	8.21e-05	0.47840229			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:175147001	chr3	175147001	175151000	39	0.975	8.26e-05	0.63324266	Cdh4	Extracellular Matrix	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR20:54854001	chr20	54854001	54855000	9	0.9	8.26e-05	0.36266424			-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:162051001	chr2	162051001	162052000	17	1.7	8.27e-05	-0.55260183			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:145542001	chr5	145542001	145543000	5	0.5	8.28e-05	-0.42538645			-	TRF
+Permethrin_multiple	partial (10-50%)	DMRX:139528001	chrX	139528001	139529000	4	0.4	8.29e-05	0.44677641			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:46168001	chr8	46168001	46170000	21	1.05	8.31e-05	0.62435687			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR1:121354001	chr1	121354001	121355000	5	0.5	8.4e-05	0.9686349			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:49288001	chr8	49288001	49289000	9	0.9	8.46e-05	1.06116493	Cd3g;Cd3d;Cd3e	Immune;Receptor	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR17:16271001	chr17	16271001	16272000	37	3.7	8.46e-05	-0.56708887	Phf2		-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:42393001	chr1	42393001	42394000	4	0.4	8.47e-05	0.41665235			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR2:93615001	chr2	93615001	93616000	8	0.8	8.47e-05	0.84734539	Chmp4c	Epigenetic	-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:173497001	chr5	173497001	173498000	10	1.0	8.48e-05	0.56352065	Mir429;Mir3548;Mir200b		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:50796001	chr8	50796001	50799000	32	1.067	8.49e-05	0.66430823			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR16:24266001	chr16	24266001	24268000	33	1.65	8.49e-05	0.50054802			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:62001	chr1	62001	63000	2	0.2	8.53e-05	0.65024187			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:41776001	chr3	41776001	41778000	12	0.6	8.53e-05	-0.37484548	5S_rRNA;AABR07052199.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR18:10635001	chr18	10635001	10636000	1	0.1	8.53e-05	1.05301307			-	-
+Permethrin_multiple	partial (10-50%)	DMR6:132397001	chr6	132397001	132398000	5	0.5	8.58e-05	0.50455021	Eml1		-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR11:77368001	chr11	77368001	77369000	3	0.3	8.59e-05	0.76506179			-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:6527001	chr7	6527001	6528000	11	1.1	8.6e-05	0.43410895			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:132069001	chr3	132069001	132070000	2	0.2	8.62e-05	-0.7664919			-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:161518001	chr5	161518001	161519000	3	0.3	8.63e-05	0.529937	AABR07050336.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:13102001	chr13	13102001	13103000	7	0.7	8.68e-05	0.66970576			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR2:194004001	chr2	194004001	194005000	4	0.4	8.69e-05	0.82524765	RGD1564513	Unknown	-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:29731001	chr7	29731001	29733000	17	0.85	8.69e-05	0.46421862			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR7:80695001	chr7	80695001	80696000	11	1.1	8.69e-05	-0.41431856	Oxr1	Development	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR19:59685001	chr19	59685001	59687000	7	0.35	8.7e-05	0.73824707	AABR07072667.1		-	TRF,Simple_repeat,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR7:14444001	chr7	14444001	14445000	10	1.0	8.71e-05	0.71863382	Pglyrp2;Cyp4f39	Receptor;Metabolism	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:66776001	chr6	66776001	66778000	31	1.55	8.74e-05	0.55645796			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR20:19259001	chr20	19259001	19260000	6	0.6	8.75e-05	0.38825815			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:114361001	chr6	114361001	114362000	10	1.0	8.76e-05	0.73976527			-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR18:18452001	chr18	18452001	18453000	6	0.6	8.76e-05	-0.38890755			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR12:5963001	chr12	5963001	5965000	45	2.25	8.78e-05	0.57666974			-	Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR2:20016001	chr2	20016001	20018000	34	1.7	8.79e-05	-0.64019846	Atg10		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:101387001	chr3	101387001	101388000	3	0.3	8.84e-05	0.49922751			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR19:6017001	chr19	6017001	6019000	21	1.05	8.85e-05	0.7488495	AABR07042733.1;AABR07042733.2		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:158609001	chr4	158609001	158610000	7	0.7	8.86e-05	0.53254387			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:162414001	chr2	162414001	162416000	24	1.2	8.88e-05	-0.30549979			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:2219001	chr3	2219001	2220000	21	2.1	8.89e-05	-0.92576808	Pnpla7	Metabolism	-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:32817001	chr15	32817001	32818000	10	1.0	8.97e-05	0.41845732	AABR07017902.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:148079001	chr2	148079001	148081000	33	1.65	9e-05	-0.70306987			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR9:21475001	chr9	21475001	21477000	5	0.25	9.01e-05	0.62083634			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR9:12374001	chr9	12374001	12376000	60	3.0	9.03e-05	-0.28679977			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR1:248382001	chr1	248382001	248384000	7	0.35	9.04e-05	0.39432267	Gldc	Metabolism	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:107547001	chr15	107547001	107549000	23	1.15	9.09e-05	-0.34628033			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR19:21183001	chr19	21183001	21185000	25	1.25	9.09e-05	0.57906932			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:138027001	chr7	138027001	138029000	30	1.5	9.11e-05	-0.38908418	Slc38a1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:106836001	chr2	106836001	106837000	5	0.5	9.12e-05	0.45286147			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:1510001	chr7	1510001	1511000	7	0.7	9.18e-05	0.70756492			-	-
+Permethrin_multiple	partial (10-50%)	DMR1:255985001	chr1	255985001	255986000	11	1.1	9.22e-05	0.65825511	Ide	Protease	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR4:1213001	chr4	1213001	1214000	10	1.0	9.23e-05	-0.60757514			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR7:12239001	chr7	12239001	12242000	93	3.1	9.24e-05	-0.54542456	Adamtsl5;AC120291.3;Reep6;Pcsk4	Receptor;Protease	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR1:82565001	chr1	82565001	82566000	12	1.2	9.25e-05	-0.39132062	Axl	Receptor	-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR20:9576001	chr20	9576001	9577000	4	0.4	9.26e-05	0.37882101	Glp1r	Receptor	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR9:10577001	chr9	10577001	10579000	9	0.45	9.27e-05	0.44608544			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:28221001	chr2	28221001	28222000	6	0.6	9.28e-05	0.64377436			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:112925001	chr3	112925001	112926000	11	1.1	9.29e-05	0.52036154	Tmem62;AABR07072916.1	Transcription	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR3:164992001	chr3	164992001	164993000	12	1.2	9.3e-05	0.50470592	Dpm1;Mocs3	Golgi;Metabolism	-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR2:155135001	chr2	155135001	155137000	21	1.05	9.33e-05	0.25757149			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:128084001	chr5	128084001	128086000	16	0.8	9.34e-05	-0.94661415	AABR07049550.1;Tut4		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR5:169722001	chr5	169722001	169725000	71	2.367	9.36e-05	-0.48848017	Nphp4	Development	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR6:49159001	chr6	49159001	49160000	10	1.0	9.37e-05	0.60028345	Sntg2	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:126171001	chr7	126171001	126173000	23	1.15	9.4e-05	0.57827876	Fbln1	Cytoskeleton	-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR7:70314001	chr7	70314001	70316000	32	1.6	9.41e-05	-0.59603051	Avil;Tsfm;Eef1akmt3	Cytoskeleton;Transcription	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR1:94645001	chr1	94645001	94646000	5	0.5	9.43e-05	0.39146657			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR4:11955001	chr4	11955001	11956000	8	0.8	9.43e-05	0.91779266			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR14:87025001	chr14	87025001	87027000	21	1.05	9.44e-05	0.45554992			-	TRF,Low_complexity
+Permethrin_multiple	partial (10-50%)	DMR3:30657001	chr3	30657001	30659000	15	0.75	9.45e-05	0.52625823			-	Satellite
+Permethrin_multiple	partial (10-50%)	DMR6:103303001	chr6	103303001	103304000	7	0.7	9.47e-05	-0.67501038	Zfp36l1	Transcription	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR10:106279001	chr10	106279001	106280000	13	1.3	9.5e-05	-0.35733166	9-Sep Cytoskeleton		-	TRF
+Permethrin_multiple	partial (10-50%)	DMR20:8052001	chr20	8052001	8054000	45	2.25	9.5e-05	-0.58935699			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR9:107071001	chr9	107071001	107072000	5	0.5	9.51e-05	-0.4580291			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR2:191949001	chr2	191949001	191950000	2	0.2	9.54e-05	0.43364792			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR8:33427001	chr8	33427001	33428000	6	0.6	9.54e-05	0.64275426	Kcnj5	Transport	-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:93321001	chr15	93321001	93322000	3	0.3	9.56e-05	-0.85097824	Mycbp2	Metabolism	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR6:33642001	chr6	33642001	33643000	3	0.3	9.57e-05	-0.35112854			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR18:59818001	chr18	59818001	59819000	21	2.1	9.61e-05	-0.43296339	AABR07032289.1;RGD1562699		-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:47419001	chr5	47419001	47420000	16	1.6	9.65e-05	0.45489967			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:123214001	chr5	123214001	123215000	20	2.0	9.65e-05	0.65741567			-	Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR13:36562001	chr13	36562001	36563000	4	0.4	9.7e-05	0.54148324			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:16714001	chr5	16714001	16716000	15	0.75	9.77e-05	0.33534663	Rps20;Gm24016	Translation	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR2:141304001	chr2	141304001	141308000	46	1.15	9.79e-05	0.34407117			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:159306001	chr5	159306001	159307000	9	0.9	9.8e-05	0.40578072	Padi3	Metabolism	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR2:46513001	chr2	46513001	46515000	17	0.85	9.82e-05	0.57024741			-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR15:1548001	chr15	1548001	1549000	2	0.2	9.83e-05	-0.84376209	AABR07016845.1		-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR5:88020001	chr5	88020001	88021000	4	0.4	9.86e-05	-0.71881407			-	TRF
+Permethrin_multiple	partial (10-50%)	DMR18:59332001	chr18	59332001	59333000	15	1.5	9.86e-05	-0.40385714	Wdr7;U6;AABR07032277.3	Unknown	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR10:103732001	chr10	103732001	103733000	14	1.4	9.94e-05	-0.63115761	Slc9a3r1;Nat9;Tmem104	Metabolism	-	TRF
+Permethrin_multiple	partial (10-50%)	DMR14:23977001	chr14	23977001	23978000	3	0.3	9.97e-05	0.41516948	AABR07014630.1;Tmprss11f	Protease	-	TRF,Simple_repeat
+Permethrin_multiple	partial (10-50%)	DMR19:23041001	chr19	23041001	23042000	11	1.1	9.97e-05	0.4301114			-	TRF,Low_complexity

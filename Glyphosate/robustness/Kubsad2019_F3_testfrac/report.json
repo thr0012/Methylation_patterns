@@ -1,0 +1,29 @@
+{
+  "label": "Kubsad2019_F3 testfrac",
+  "n_dmrs_input": 378,
+  "n_dmrs_canonical": 378,
+  "n_dmrs_tested": 300,
+  "testable_universe": "results_medip/Kubsad2019_100bp/testable_windows.bed.gz",
+  "coverage_matched": false,
+  "univ_match": "bin",
+  "univ_tol": 0.1,
+  "univ_anchor": "uniform",
+  "cov_denom": "testable",
+  "coverage_bin_edges": null,
+  "testable_fraction_bin_edges": [
+    0.3333333333333333,
+    0.5,
+    0.6666666666666666,
+    0.8573271889400922
+  ],
+  "dmr_length_median": 800.0,
+  "dmr_cpg_per_100bp_median": 1.2792207792207793,
+  "cpg_density_bin_edges": [
+    0.4,
+    0.9450000000000001,
+    1.6145454545454558,
+    2.8212121212121217
+  ],
+  "n_perm": 1000,
+  "H2_dmrs_topped_up": 167
+}

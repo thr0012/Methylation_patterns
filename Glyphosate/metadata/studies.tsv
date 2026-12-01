@@ -1,0 +1,30 @@
+set_id	compound	design	window_bp	generation	comparison	p_threshold	n_dmrs_extracted	assembly	geo	dmr_table	owner	notes
+McBirney_F1	atrazine	between_lineage	100	F1	control vs atrazine lineage	1e-06	519	rn6	GSE98683	McBirney2017_F1	thr0012	
+McBirney_F2	atrazine	between_lineage	100	F2	control vs atrazine lineage	1e-05	431	rn6	GSE98683	McBirney2017_F2	thr0012	
+McBirney_F3	atrazine	between_lineage	100	F3	control vs atrazine lineage	1e-09	958	rn6	GSE98683	McBirney2017_F3	thr0012	DMR spans merge adjacent windows
+Thorson_S2_lean	atrazine	within_lineage	1000	F3	lean vs no disease	1e-04	301	rn6	GSE156530	Thorson2020_S2_lean	thr0012	
+Thorson_S3_kidney	atrazine	within_lineage	1000	F3	kidney disease vs no disease	1e-04	261	rn6	GSE156530	Thorson2020_S3_kidney	thr0012	
+Thorson_S4_testis	atrazine	within_lineage	1000	F3	testis disease vs no disease	1e-04	693	rn6	GSE156530	Thorson2020_S4_testis	thr0012	
+Thorson_S5_puberty	atrazine	within_lineage	1000	F3	puberty vs no disease	1e-04	322	rn6	GSE156530	Thorson2020_S5_puberty	thr0012	
+Thorson_S6_multiple	atrazine	within_lineage	1000	F3	multiple disease vs no disease	1e-04	336	rn6	GSE156530	Thorson2020_S6_multiple	thr0012	
+Nilsson2020_S2_prostate	methoxychlor	within_lineage	1000	F3	prostate disease vs no disease	1e-04	190	rn6	GSE158086	Nilsson2020_S2_prostate	thr0012	
+Nilsson2020_S3_kidney	methoxychlor	within_lineage	1000	F3	kidney disease vs no disease	1e-04	216	rn6	GSE158086	Nilsson2020_S3_kidney	thr0012	
+Nilsson2020_S4_obesity	methoxychlor	within_lineage	1000	F3	obesity vs no disease	1e-04	180	rn6	GSE158086	Nilsson2020_S4_obesity	thr0012	
+Nilsson2020_S5_multiple	methoxychlor	within_lineage	1000	F3	multiple disease vs no disease	1e-04	404	rn6	GSE158086	Nilsson2020_S5_multiple	thr0012	Suppl Table S1 of this paper is pathology, not DMRs
+Kubsad2019_F1	glyphosate	between_lineage	100	F1	control vs glyphosate lineage	1e-06	264	rn6	GSE118557	Kubsad2019_F1	samitha	includes DMRMT:1, the whole mitochondrial genome; dropped as non-canonical
+Kubsad2019_F2	glyphosate	between_lineage	100	F2	control vs glyphosate lineage	1e-06	172	rn6	GSE118557	Kubsad2019_F2	samitha	paper text states 174; the published table contains 172 rows
+Kubsad2019_F3	glyphosate	between_lineage	100	F3	control vs glyphosate lineage	1e-06	378	rn6	GSE118557	Kubsad2019_F3	samitha	
+BenMaamar2021_S2_lineage	glyphosate	between_lineage	1000	F3	control vs glyphosate lineage	1e-05	340	rn6	GSE152678	BenMaamar2021_S2_lineage	samitha	only between-lineage set in the project called on 1000 bp windows; separates design from window size
+BenMaamar2021_S3_prostate	glyphosate	within_lineage	1000	F3	prostate disease vs no disease	1e-04	242	rn6	GSE152678	BenMaamar2021_S3_prostate	samitha	one stop coordinate printed as 3.00E+07 in the PDF; recomputed as start+length-1
+BenMaamar2021_S4_kidney	glyphosate	within_lineage	1000	F3	kidney disease vs no disease	1e-04	180	rn6	GSE152678	BenMaamar2021_S4_kidney	samitha	
+BenMaamar2021_S5_obesity	glyphosate	within_lineage	1000	F3	obesity vs no disease	1e-04	250	rn6	GSE152678	BenMaamar2021_S5_obesity	samitha	
+BenMaamar2021_S6_multiple	glyphosate	within_lineage	1000	F3	multiple disease vs no disease	1e-04	345	rn6	GSE152678	BenMaamar2021_S6_multiple	samitha	
+Skinner2018_F1	DDT	between_lineage	100	F1	control vs DDT lineage		651	rn6		Skinner2018_F1	somraj	threshold and accession to be confirmed by owner
+Skinner2018_F2	DDT	between_lineage	100	F2	control vs DDT lineage		4886	rn6		Skinner2018_F2	somraj	threshold and accession to be confirmed by owner
+Skinner2018_F3	DDT	between_lineage	100	F3	control vs DDT lineage		951	rn6		Skinner2018_F3	somraj	threshold and accession to be confirmed by owner
+King2019_S4_puberty	DDT	within_lineage	100		puberty vs no disease		966	rn6		King2019_S4_puberty	somraj	generation, threshold and accession to be confirmed by owner
+King2019_S5_prostate	DDT	within_lineage	100		prostate disease vs no disease		371	rn6		King2019_S5_prostate	somraj	generation, threshold and accession to be confirmed by owner
+King2019_S6_kidney	DDT	within_lineage	100		kidney disease vs no disease		154	rn6		King2019_S6_kidney	somraj	generation, threshold and accession to be confirmed by owner
+King2019_S7_testis	DDT	within_lineage	100		testis disease vs no disease		178	rn6		King2019_S7_testis	somraj	generation, threshold and accession to be confirmed by owner
+King2019_S8_obesity	DDT	within_lineage	100		obesity vs no disease		95	rn6		King2019_S8_obesity	somraj	generation, threshold and accession to be confirmed by owner
+King2019_S9_multiple	DDT	within_lineage	100		multiple disease vs no disease		416	rn6		King2019_S9_multiple	somraj	generation, threshold and accession to be confirmed by owner

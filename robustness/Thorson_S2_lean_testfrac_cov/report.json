@@ -1,0 +1,24 @@
+{
+  "label": "Thorson S2_lean, testable-fraction + coverage matched",
+  "n_dmrs_input": 301,
+  "n_dmrs_canonical": 301,
+  "n_dmrs_tested": 221,
+  "dmr_length_median": 1000.0,
+  "dmr_cpg_per_100bp_median": 0.9,
+  "cpg_density_bin_edges": [
+    0.6,
+    0.8,
+    1.0,
+    1.4
+  ],
+  "n_perm": 1000,
+  "testable_universe": "results_medip_thorson/testable_windows.bed.gz",
+  "coverage_matched": true,
+  "coverage_bin_edges": [
+    10.60000000000582,
+    11.199999999953434,
+    11.699999999953434,
+    12.450000000011642
+  ],
+  "H2_dmrs_topped_up": 0
+}

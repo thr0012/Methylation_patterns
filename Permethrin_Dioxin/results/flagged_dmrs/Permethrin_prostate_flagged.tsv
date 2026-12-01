@@ -1,0 +1,48 @@
+set	level	name	chr	start	end	cpg_num	cpg_per_100bp	min_p	max_lfc	gene	gene_category	types_50	types_10
+Permethrin_prostate	core (>=50%)	DMR15:50052001	chr15	50052001	50053000	17	1.7	5.48e-06	0.9415179			TRF,Satellite	TRF,Satellite
+Permethrin_prostate	core (>=50%)	DMR3:113144001	chr3	113144001	113146000	4	0.2	8.77e-06	0.6072478	Tubgcp4	Cytoskeleton	TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_prostate	core (>=50%)	DMR14:95682001	chr14	95682001	95683000	14	1.4	2.3e-05	0.5719498			TRF	TRF
+Permethrin_prostate	core (>=50%)	DMR17:86172001	chr17	86172001	86173000	6	0.6	3.23e-05	-0.7273304			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_prostate	core (>=50%)	DMR1:248827001	chr1	248827001	248828000	0	0.0	3.31e-05	-0.9402592			-	TRF,Simple_repeat,Low_complexity
+Permethrin_prostate	core (>=50%)	DMR10:17462001	chr10	17462001	17464000	9	0.45	3.88e-05	0.9028018	Stk10	Signaling	TRF	TRF
+Permethrin_prostate	core (>=50%)	DMR7:125245001	chr7	125245001	125247000	14	0.7	6.74e-05	1.1761986	Parvb	Cytoskeleton	TRF	TRF
+Permethrin_prostate	core (>=50%)	DMR1:242677001	chr1	242677001	242678000	0	0.0	6.98e-05	0.5857485	Pgm5	Metabolism	TRF	TRF
+Permethrin_prostate	core (>=50%)	DMR15:2906001	chr15	2906001	2908000	55	2.75	8.7e-05	-0.7305242	Kat6b	Epigenetic	TRF	TRF
+Permethrin_prostate	partial (10-50%)	DMR4:161823001	chr4	161823001	161825000	50	2.5	5.94e-06	-0.9360543	Pzp;AC118427.1	Development	-	TRF
+Permethrin_prostate	partial (10-50%)	DMR5:156338001	chr5	156338001	156340000	21	1.05	1e-05	0.8138921			-	-
+Permethrin_prostate	partial (10-50%)	DMR5:130765001	chr5	130765001	130766000	2	0.2	1.42e-05	0.4757109			-	TRF,Simple_repeat
+Permethrin_prostate	partial (10-50%)	DMR18:51591001	chr18	51591001	51592000	32	3.2	1.56e-05	0.9515831	Gramd2b		-	Simple_repeat
+Permethrin_prostate	partial (10-50%)	DMR5:159410001	chr5	159410001	159411000	37	3.7	1.59e-05	-0.9887539			-	TRF,Simple_repeat
+Permethrin_prostate	partial (10-50%)	DMR6:98660001	chr6	98660001	98661000	6	0.6	1.64e-05	0.9340361	AABR07064867.1		-	TRF,Simple_repeat
+Permethrin_prostate	partial (10-50%)	DMR2:247106001	chr2	247106001	247107000	9	0.9	2.2e-05	-1.2638253			-	Simple_repeat
+Permethrin_prostate	partial (10-50%)	DMR5:25571001	chr5	25571001	25572000	6	0.6	2.3e-05	-1.0151071	Pdp1	Transcription	-	TRF
+Permethrin_prostate	partial (10-50%)	DMR8:20524001	chr8	20524001	20525000	7	0.7	2.4e-05	0.9473564			-	TRF
+Permethrin_prostate	partial (10-50%)	DMR1:188674001	chr1	188674001	188675000	10	1.0	2.49e-05	-1.2434827	Iqck		-	TRF
+Permethrin_prostate	partial (10-50%)	DMR5:59213001	chr5	59213001	59214000	12	1.2	2.57e-05	0.7405296	Olr834	Receptor	-	Simple_repeat
+Permethrin_prostate	partial (10-50%)	DMR18:73017001	chr18	73017001	73018000	14	1.4	2.68e-05	-0.9371011			-	TRF
+Permethrin_prostate	partial (10-50%)	DMR5:113044001	chr5	113044001	113045000	52	5.2	3.13e-05	-0.7530502			-	TRF
+Permethrin_prostate	partial (10-50%)	DMR2:30749001	chr2	30749001	30750000	17	1.7	3.19e-05	-1.0385766	Mrps36		-	TRF,Simple_repeat
+Permethrin_prostate	partial (10-50%)	DMR4:154052001	chr4	154052001	154053000	19	1.9	3.42e-05	-0.8002809	Iqsec3	Signaling	-	Low_complexity
+Permethrin_prostate	partial (10-50%)	DMR9:87037001	chr9	87037001	87038000	12	1.2	3.67e-05	-1.3833931	Nyap2		-	Low_complexity
+Permethrin_prostate	partial (10-50%)	DMR7:89795001	chr7	89795001	89796000	6	0.6	4.17e-05	-1.075596			-	TRF,Simple_repeat
+Permethrin_prostate	partial (10-50%)	DMR3:58609001	chr3	58609001	58610000	18	1.8	4.4e-05	-0.901571			-	TRF
+Permethrin_prostate	partial (10-50%)	DMR18:63063001	chr18	63063001	63064000	14	1.4	4.94e-05	-1.0252066			-	TRF
+Permethrin_prostate	partial (10-50%)	DMR2:29468001	chr2	29468001	29469000	4	0.4	5.07e-05	0.6979455	Zfp366	Transcription	-	TRF,Simple_repeat
+Permethrin_prostate	partial (10-50%)	DMR15:36824001	chr15	36824001	36826000	28	1.4	5.12e-05	0.318836	AABR07018038.1		-	TRF
+Permethrin_prostate	partial (10-50%)	DMR17:70038001	chr17	70038001	70039000	12	1.2	5.28e-05	0.6217101	AABR07028446.1		-	TRF,Simple_repeat
+Permethrin_prostate	partial (10-50%)	DMR4:57184001	chr4	57184001	57185000	7	0.7	5.3e-05	-0.4753067	Ahcyl2	Metabolism	-	TRF,Simple_repeat
+Permethrin_prostate	partial (10-50%)	DMR9:17009001	chr9	17009001	17010000	5	0.5	5.61e-05	0.4002774			-	TRF,Low_complexity
+Permethrin_prostate	partial (10-50%)	DMR1:11314001	chr1	11314001	11315000	8	0.8	5.63e-05	-1.0648991			-	TRF,Simple_repeat
+Permethrin_prostate	partial (10-50%)	DMR5:143738001	chr5	143738001	143739000	11	1.1	6.09e-05	0.730998			-	TRF,Simple_repeat
+Permethrin_prostate	partial (10-50%)	DMR6:58579001	chr6	58579001	58580000	4	0.4	7.17e-05	0.8441809			-	TRF,Simple_repeat
+Permethrin_prostate	partial (10-50%)	DMR3:29657001	chr3	29657001	29658000	3	0.3	7.83e-05	-1.0543532	Gtdc1	Metabolism	-	TRF,Simple_repeat
+Permethrin_prostate	partial (10-50%)	DMR5:68459001	chr5	68459001	68460000	7	0.7	7.85e-05	0.6287253			-	TRF,Simple_repeat
+Permethrin_prostate	partial (10-50%)	DMRX:114265001	chrX	114265001	114266000	15	1.5	7.92e-05	-0.6681248			-	TRF
+Permethrin_prostate	partial (10-50%)	DMR13:16531001	chr13	16531001	16532000	8	0.8	8.31e-05	1.0208931			-	TRF
+Permethrin_prostate	partial (10-50%)	DMR13:2044001	chr13	2044001	2045000	3	0.3	8.5e-05	1.1220112			-	TRF
+Permethrin_prostate	partial (10-50%)	DMR2:122919001	chr2	122919001	122920000	23	2.3	9e-05	-1.0936835	Qrfpr	Receptor	-	TRF
+Permethrin_prostate	partial (10-50%)	DMR4:6769001	chr4	6769001	6770000	12	1.2	9.09e-05	0.8948203	Prkag2	Signaling	-	TRF
+Permethrin_prostate	partial (10-50%)	DMR1:52902001	chr1	52902001	52903000	10	1.0	9.43e-05	-0.7119201	Tbxt;T2		-	TRF,Simple_repeat
+Permethrin_prostate	partial (10-50%)	DMR16:2040001	chr16	2040001	2041000	12	1.2	9.54e-05	0.5882924	Zcchc24		-	TRF
+Permethrin_prostate	partial (10-50%)	DMR8:1461001	chr8	1461001	1462000	6	0.6	9.56e-05	0.7026418	Kbtbd3	Transcription	-	-
+Permethrin_prostate	partial (10-50%)	DMR12:49763001	chr12	49763001	49764000	10	1.0	9.77e-05	0.9689338	Myo18b	Cytoskeleton	-	-

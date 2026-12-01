@@ -1,0 +1,25 @@
+TABLE: data/Permethrin/Betn_Permethrin/Beck2022_Permethrin_F3_DMRs.tsv
+
+First 6 rows as read:
+             0     1        2        3       4              5        6        7        8            9            10             11
+0          name   chr    start     stop  length  n_sig_windows    min_p  max_lfc  cpg_num  cpg_density         gene  gene_category
+1  DMR1:1762001  chr1  1762001  1764000    2000              1  5.3e-07    -0.49       15         0.75  Pcmt1;Nup43     Epigenetic
+2  DMR1:1975001  chr1  1975001  1978000    3000              1  2.3e-07    -0.45       57          1.9      Zc3h12d    Translation
+3  DMR1:2566001  chr1  2566001  2570000    4000              1  3.2e-08     0.32       54         1.35          Ust      Transport
+4  DMR1:2852001  chr1  2852001  2855000    3000              1  5.4e-07     0.37       63          2.1        Sash1            NaN
+5  DMR1:3840001  chr1  3840001  3841000    1000              1  6.2e-08    -0.45       19          1.9   RGD1560633    Translation
+
+Header found on row 0. Columns: ['name', 'chr', 'start', 'stop', 'length', 'n_sig_windows', 'min_p', 'max_lfc', 'cpg_num', 'cpg_density', 'gene', 'gene_category']
+Using: chr = 'chr', start = 'start', end = 'stop'
+
+DMRs with valid coordinates: 8093 (rows after header: 8093)
+Chromosomes: {'chr1': 1010, 'chr2': 606, 'chr3': 555, 'chr4': 544, 'chr5': 525, 'chr8': 462, 'chr7': 457, 'chr10': 455, 'chr6': 374, 'chr9': 344, 'chr13': 323, 'chr15': 287, 'chr14': 277, 'chr16': 262, 'chr17': 258, 'chr20': 249, 'chr12': 234, 'chr11': 227, 'chr18': 227, 'chrX': 208, 'chr19': 200, 'chrY': 9}
+Length (bp): {'min': 1000.0, '25%': 1000.0, '50%': 2000.0, '75%': 4000.0, 'max': 31000.0}
+CpG density ('cpg_density'): {'min': 0.0, '50%': 1.2, 'max': 8.5}
+
+Chromosomes not in rn6: none
+DMRs ending past the chromosome end: 0
+
+Most common start mod 1000: {1: 8093}
+Most common end   mod 1000: {0: 8093}
+=> 1-BASED coordinates (MEDIPS windows). Default of dmr_escape.py is correct.

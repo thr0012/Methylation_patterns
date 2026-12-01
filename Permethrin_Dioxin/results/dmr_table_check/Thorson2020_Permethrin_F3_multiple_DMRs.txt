@@ -1,0 +1,25 @@
+TABLE: data/Permethrin/Within_Permethrin/Thorson2020_Permethrin_F3_multiple_DMRs.tsv
+
+First 6 rows as read:
+             0     1        2        3       4              5         6            7        8            9                         10             11
+0          name   chr    start     stop  length  n_sig_windows     min_p      max_lfc  cpg_num  cpg_density                      gene  gene_category
+1    DMR1:62001  chr1    62001    63000    1000              1  8.53e-05   0.65024187        2          0.2                       NaN            NaN
+2  DMR1:2151001  chr1  2151001  2152000    1000              1  2.53e-05   0.48787343        4          0.4                       NaN            NaN
+3  DMR1:7305001  chr1  7305001  7306000    1000              1  9.41e-05  -0.48820691        0          0.0    Zc2hc1b;AABR07000261.1            NaN
+4  DMR1:7312001  chr1  7312001  7316000    4000              1  5.51e-05   0.41193608       50         1.25  Zc2hc1b;AABR07000261....    Development
+5  DMR1:7822001  chr1  7822001  7823000    1000              1  4.77e-06  -0.73671674       24          2.4                      Aig1            NaN
+
+Header found on row 0. Columns: ['name', 'chr', 'start', 'stop', 'length', 'n_sig_windows', 'min_p', 'max_lfc', 'cpg_num', 'cpg_density', 'gene', 'gene_category']
+Using: chr = 'chr', start = 'start', end = 'stop'
+
+DMRs with valid coordinates: 2100 (rows after header: 2100)
+Chromosomes: {'chr1': 204, 'chr2': 162, 'chr5': 152, 'chr7': 123, 'chr6': 117, 'chr3': 116, 'chr4': 114, 'chr8': 110, 'chr9': 97, 'chr10': 96, 'chr15': 95, 'chr14': 94, 'chr13': 92, 'chr17': 75, 'chr18': 75, 'chr19': 74, 'chr16': 68, 'chr12': 67, 'chr11': 61, 'chr20': 58, 'chrX': 49, 'chrY': 1}
+Length (bp): {'min': 1000.0, '25%': 1000.0, '50%': 1000.0, '75%': 2000.0, 'max': 10000.0}
+CpG density ('cpg_density'): {'min': 0.0, '50%': 1.07, 'max': 9.4}
+
+Chromosomes not in rn6: none
+DMRs ending past the chromosome end: 0
+
+Most common start mod 1000: {1: 2100}
+Most common end   mod 1000: {0: 2100}
+=> 1-BASED coordinates (MEDIPS windows). Default of dmr_escape.py is correct.

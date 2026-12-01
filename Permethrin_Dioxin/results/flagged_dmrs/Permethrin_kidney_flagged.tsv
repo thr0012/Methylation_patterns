@@ -1,0 +1,115 @@
+set	level	name	chr	start	end	cpg_num	cpg_per_100bp	min_p	max_lfc	gene	gene_category	types_50	types_10
+Permethrin_kidney	core (>=50%)	DMR4:32768001	chr4	32768001	32769000	3	0.3	7.11e-08	0.9434094			Satellite	TRF,Simple_repeat,Satellite
+Permethrin_kidney	core (>=50%)	DMR12:15630001	chr12	15630001	15633000	13	0.4333	1.57e-06	1.1248439			TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_kidney	core (>=50%)	DMR19:11487001	chr19	11487001	11489000	61	3.05	1.11e-05	-0.8562619	Amfr	Metabolism	TRF	TRF
+Permethrin_kidney	core (>=50%)	DMR8:14247001	chr8	14247001	14248000	27	2.7	1.12e-05	-0.5341318	Slc36a4	Transport	TRF	TRF
+Permethrin_kidney	core (>=50%)	DMR3:169188001	chr3	169188001	169190000	28	1.4	1.2e-05	0.8682252			TRF,Satellite	TRF,Satellite
+Permethrin_kidney	core (>=50%)	DMR17:55386001	chr17	55386001	55387000	12	1.2	1.2e-05	0.9817173			TRF	TRF
+Permethrin_kidney	core (>=50%)	DMR6:10805001	chr6	10805001	10809000	138	3.45	1.46e-05	-0.7018037			TRF	TRF
+Permethrin_kidney	core (>=50%)	DMR7:136039001	chr7	136039001	136042000	51	1.7	1.72e-05	-0.8108821	AABR07058745.1		TRF	TRF,Simple_repeat
+Permethrin_kidney	core (>=50%)	DMR18:74336001	chr18	74336001	74338000	35	1.75	1.93e-05	-0.6084028	Epg5		TRF	TRF
+Permethrin_kidney	core (>=50%)	DMR6:10465001	chr6	10465001	10468000	130	4.333	2.51e-05	-0.8449755			TRF	TRF
+Permethrin_kidney	core (>=50%)	DMR17:14001	chr17	14001	15000	35	3.5	2.82e-05	-0.6527067			TRF	TRF
+Permethrin_kidney	core (>=50%)	DMR7:123397001	chr7	123397001	123399000	93	4.65	3.38e-05	-0.5873018	Srebf2	Transcription	TRF	TRF
+Permethrin_kidney	core (>=50%)	DMR12:32181001	chr12	32181001	32182000	13	1.3	3.81e-05	-0.6212413	Tmem132d	Unknown	TRF	TRF
+Permethrin_kidney	core (>=50%)	DMR6:137835001	chr6	137835001	137836000	5	0.5	5.27e-05	0.6182525	Pacs2		TRF,Simple_repeat	TRF,Simple_repeat
+Permethrin_kidney	core (>=50%)	DMR9:98048001	chr9	98048001	98052000	192	4.8	6.16e-05	-0.6355326			TRF	TRF
+Permethrin_kidney	core (>=50%)	DMR20:50233001	chr20	50233001	50234000	38	3.8	6.55e-05	-0.8247211	Prep	Protease	TRF	TRF
+Permethrin_kidney	core (>=50%)	DMR10:17462001	chr10	17462001	17464000	9	0.45	7.26e-05	0.7353021	Stk10	Signaling	TRF	TRF
+Permethrin_kidney	core (>=50%)	DMR6:78354001	chr6	78354001	78355000	7	0.7	7.83e-05	-0.733184	Mipol1		TRF	TRF
+Permethrin_kidney	core (>=50%)	DMR1:179684001	chr1	179684001	179685000	4	0.4	7.99e-05	0.6485341			TRF	TRF,Simple_repeat
+Permethrin_kidney	core (>=50%)	DMR6:10810001	chr6	10810001	10816000	254	4.233	8.01e-05	-0.5436022			TRF	TRF
+Permethrin_kidney	core (>=50%)	DMR5:143945001	chr5	143945001	143946000	3	0.3	8.86e-05	0.920835			TRF	TRF
+Permethrin_kidney	core (>=50%)	DMR9:21495001	chr9	21495001	21496000	6	0.6	9.08e-05	0.7967038			Satellite	Satellite
+Permethrin_kidney	partial (10-50%)	DMR9:54062001	chr9	54062001	54065000	30	1.0	3.29e-07	0.9323059			-	TRF
+Permethrin_kidney	partial (10-50%)	DMR7:133588001	chr7	133588001	133589000	7	0.7	4e-07	1.2056852	Cntn1;AABR07058699.2	Extracellular Matrix	-	Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR20:3953001	chr20	3953001	3954000	18	1.8	4.1e-07	-1.4289848	RT1-DMb		-	-
+Permethrin_kidney	partial (10-50%)	DMR7:137606001	chr7	137606001	137607000	22	2.2	1.06e-06	-0.7869565			-	Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR9:119965001	chr9	119965001	119966000	4	0.4	1.1e-06	0.8794781			-	TRF
+Permethrin_kidney	partial (10-50%)	DMR8:59258001	chr8	59258001	59259000	11	1.1	1.15e-06	1.0029332			-	Low_complexity
+Permethrin_kidney	partial (10-50%)	DMR13:106234001	chr13	106234001	106235000	16	1.6	1.22e-06	-0.8859774			-	Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR7:74980001	chr7	74980001	74981000	23	2.3	1.96e-06	0.7390309	Polr2k	Transcription	-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR18:4282001	chr18	4282001	4283000	17	1.7	2.04e-06	-0.5574041	Osbpl1a	Binding Protein	-	TRF
+Permethrin_kidney	partial (10-50%)	DMR10:99118001	chr10	99118001	99119000	10	1.0	2.12e-06	0.8056166			-	TRF,Simple_repeat,Low_complexity
+Permethrin_kidney	partial (10-50%)	DMR1:74954001	chr1	74954001	74955000	4	0.4	2.2e-06	0.8293128			-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR7:80695001	chr7	80695001	80696000	11	1.1	2.4e-06	-0.5628651	Oxr1	Development	-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR16:35298001	chr16	35298001	35299000	12	1.2	2.57e-06	-0.6308765			-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR12:28571001	chr12	28571001	28573000	14	0.7	2.65e-06	-0.7888659	Galnt17		-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR13:61615001	chr13	61615001	61617000	56	2.8	3.11e-06	-0.8660917			-	TRF
+Permethrin_kidney	partial (10-50%)	DMR20:18052001	chr20	18052001	18053000	8	0.8	3.18e-06	-0.7617799	LOC100364062;AABR07044711.1		-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR13:109691001	chr13	109691001	109692000	19	1.9	3.81e-06	-0.8191195	Nsl1		-	TRF
+Permethrin_kidney	partial (10-50%)	DMR19:56766001	chr19	56766001	56767000	17	1.7	3.86e-06	-0.7909609	Abcb10	Transport	-	TRF
+Permethrin_kidney	partial (10-50%)	DMR11:79529001	chr11	79529001	79530000	20	2.0	5.29e-06	-1.02283	Lpp	Cytoskeleton	-	-
+Permethrin_kidney	partial (10-50%)	DMR5:5001	chr5	5001	7000	51	2.55	5.56e-06	1.0616279			-	TRF
+Permethrin_kidney	partial (10-50%)	DMR17:88078001	chr17	88078001	88079000	16	1.6	5.85e-06	-1.1806371	Enkur;7SK	Metabolism	-	TRF
+Permethrin_kidney	partial (10-50%)	DMR10:97350001	chr10	97350001	97352000	48	2.4	5.94e-06	-0.5989028	AABR07030642.1		-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR5:168453001	chr5	168453001	168454000	10	1.0	6.26e-06	-0.7472994	Camta1	Transcription	-	TRF
+Permethrin_kidney	partial (10-50%)	DMR3:149852001	chr3	149852001	149853000	35	3.5	6.32e-06	-0.5671682	Cdk5rap1	Signaling	-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR5:113044001	chr5	113044001	113045000	52	5.2	6.76e-06	-0.7569138			-	TRF
+Permethrin_kidney	partial (10-50%)	DMR13:84908001	chr13	84908001	84910000	29	1.45	8.8e-06	-0.7647563	AABR07021666.2		-	TRF
+Permethrin_kidney	partial (10-50%)	DMR6:42045001	chr6	42045001	42046000	19	1.9	9.68e-06	-0.5132867			-	Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR4:81338001	chr4	81338001	81340000	26	1.3	1.01e-05	-0.7935857	Snx10	Transport	-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMRX:143388001	chrX	143388001	143390000	48	2.4	1.11e-05	-0.5818821	Atp11c	Transport	-	TRF
+Permethrin_kidney	partial (10-50%)	DMR12:16237001	chr12	16237001	16238000	12	1.2	1.4e-05	0.9933304	AC117065.1		-	Low_complexity
+Permethrin_kidney	partial (10-50%)	DMR5:168097001	chr5	168097001	168099000	38	1.9	1.41e-05	-0.6152862	Per3	Development	-	TRF
+Permethrin_kidney	partial (10-50%)	DMR8:8166001	chr8	8166001	8167000	2	0.2	1.45e-05	0.6803422	Cntn5	Extracellular Matrix	-	TRF
+Permethrin_kidney	partial (10-50%)	DMR3:1697001	chr3	1697001	1698000	43	4.3	1.62e-05	-0.425945			-	TRF
+Permethrin_kidney	partial (10-50%)	DMR15:97620001	chr15	97620001	97621000	4	0.4	1.77e-05	0.8232334			-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR4:58844001	chr4	58844001	58845000	6	0.6	1.94e-05	-1.1197072	Podxl	Metabolism	-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR14:7676001	chr14	7676001	7678000	38	1.9	2.29e-05	-1.1504838	Slc10a6;7SK	Transport	-	Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR15:75595001	chr15	75595001	75596000	7	0.7	2.31e-05	0.5173599			-	TRF
+Permethrin_kidney	partial (10-50%)	DMR16:70979001	chr16	70979001	70980000	12	1.2	2.35e-05	-1.2791294	Kcnu1		-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR18:24455001	chr18	24455001	24456000	9	0.9	2.48e-05	-0.6616465	Sap130	Transcription	-	TRF
+Permethrin_kidney	partial (10-50%)	DMR10:42557001	chr10	42557001	42558000	12	1.2	2.53e-05	0.7651667			-	Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR14:45657001	chr14	45657001	45658000	10	1.0	2.71e-05	-0.8796939	Tbc1d1	Signaling	-	TRF
+Permethrin_kidney	partial (10-50%)	DMR10:79456001	chr10	79456001	79457000	5	0.5	2.74e-05	-1.3002999			-	TRF,Low_complexity
+Permethrin_kidney	partial (10-50%)	DMR3:62105001	chr3	62105001	62106000	23	2.3	2.97e-05	-0.6448954			-	TRF
+Permethrin_kidney	partial (10-50%)	DMR14:59952001	chr14	59952001	59953000	14	1.4	3.05e-05	-0.7824302			-	TRF
+Permethrin_kidney	partial (10-50%)	DMR1:45404001	chr1	45404001	45406000	49	2.45	3.63e-05	-1.4864352	AABR07001452.1		-	Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR19:19197001	chr19	19197001	19198000	16	1.6	3.68e-05	-0.7344393			-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR16:14151001	chr16	14151001	14153000	38	1.9	3.72e-05	-0.5155727	Ccser2		-	TRF
+Permethrin_kidney	partial (10-50%)	DMR6:40943001	chr6	40943001	40944000	21	2.1	3.73e-05	0.8064474			-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR15:20141001	chr15	20141001	20142000	11	1.1	3.82e-05	-0.5170915			-	TRF
+Permethrin_kidney	partial (10-50%)	DMR1:276046001	chr1	276046001	276048000	47	2.35	3.9e-05	-0.4914977			-	-
+Permethrin_kidney	partial (10-50%)	DMR1:187733001	chr1	187733001	187734000	18	1.8	3.92e-05	-0.8665003			-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR15:10104001	chr15	10104001	10105000	20	2.0	3.99e-05	-0.7855187			-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR12:41533001	chr12	41533001	41534000	20	2.0	4.01e-05	-0.8204622	Tpcn1	Metabolism	-	Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR15:20947001	chr15	20947001	20948000	5	0.5	4.01e-05	0.7420312			-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR20:5497001	chr20	5497001	5498000	18	1.8	4.14e-05	-0.8948988	AA926063;AC128962.3;AC128962.2		-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR16:53246001	chr16	53246001	53247000	9	0.9	4.2e-05	0.940437			-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR3:2863001	chr3	2863001	2864000	14	1.4	4.26e-05	-0.844242	Fcna;Lcn8	Binding Protein	-	-
+Permethrin_kidney	partial (10-50%)	DMR19:25485001	chr19	25485001	25486000	9	0.9	4.42e-05	0.6496544			-	TRF,Low_complexity,Satellite
+Permethrin_kidney	partial (10-50%)	DMR16:63888001	chr16	63888001	63889000	15	1.5	4.7e-05	0.759881	Nrg1	Signaling	-	TRF
+Permethrin_kidney	partial (10-50%)	DMR13:77455001	chr13	77455001	77456000	2	0.2	4.88e-05	-0.8521023	AABR07021536.1		-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR5:60519001	chr5	60519001	60521000	23	1.15	5e-05	0.6659418	AABR07048075.1;AABR07048075.2;Grhpr		-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR10:42980001	chr10	42980001	42981000	18	1.8	5e-05	-0.8899079			-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR15:77369001	chr15	77369001	77370000	9	0.9	5.22e-05	0.9926899			-	TRF
+Permethrin_kidney	partial (10-50%)	DMR7:98230001	chr7	98230001	98232000	24	1.2	5.39e-05	-1.0819576	Anxa13	Signaling	-	TRF
+Permethrin_kidney	partial (10-50%)	DMR3:168840001	chr3	168840001	168841000	23	2.3	5.5e-05	-0.5080949			-	-
+Permethrin_kidney	partial (10-50%)	DMR8:115228001	chr8	115228001	115229000	40	4.0	5.57e-05	-0.4086591	Iqcf3		-	TRF
+Permethrin_kidney	partial (10-50%)	DMR11:84548001	chr11	84548001	84549000	5	0.5	5.59e-05	-0.9577638	Yeats2;Parl;AABR07034697.1	Transcription;Protease	-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR3:55210001	chr3	55210001	55211000	28	2.8	5.61e-05	-0.5097923	Cers6		-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR6:58579001	chr6	58579001	58580000	4	0.4	5.66e-05	0.7822219			-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR18:21283001	chr18	21283001	21284000	6	0.6	5.82e-05	0.8108781			-	Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR9:111576001	chr9	111576001	111577000	13	1.3	6e-05	0.9311375			-	TRF
+Permethrin_kidney	partial (10-50%)	DMR19:35206001	chr19	35206001	35207000	12	1.2	6.05e-05	0.8755385			-	Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR16:62610001	chr16	62610001	62611000	16	1.6	6.17e-05	-0.673002	Wrn		-	TRF
+Permethrin_kidney	partial (10-50%)	DMR13:41552001	chr13	41552001	41553000	21	2.1	6.47e-05	-1.1319348			-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR15:2917001	chr15	2917001	2918000	24	2.4	6.52e-05	-0.8246895	Kat6b	Epigenetic	-	TRF
+Permethrin_kidney	partial (10-50%)	DMR4:44582001	chr4	44582001	44583000	6	0.6	6.73e-05	0.9420506	Cav2	Epigenetic	-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR1:24177001	chr1	24177001	24179000	23	1.15	6.77e-05	0.977734	Sgk1	Signaling	-	TRF
+Permethrin_kidney	partial (10-50%)	DMR5:68459001	chr5	68459001	68460000	7	0.7	7.05e-05	0.5947481			-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR19:10982001	chr19	10982001	10983000	8	0.8	7.5e-05	0.8027405	Nlrc5;AABR07042821.1		-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR19:44080001	chr19	44080001	44081000	4	0.4	7.62e-05	1.0933906	Cfdp1;Tmem170a		-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR11:79417001	chr11	79417001	79418000	13	1.3	7.72e-05	-1.0663995	Lpp	Cytoskeleton	-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR1:100783001	chr1	100783001	100784000	14	1.4	7.79e-05	-0.6163343	Vrk3	Signaling	-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR4:42266001	chr4	42266001	42267000	5	0.5	7.9e-05	0.8947677	Mdfic	Transcription	-	Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR12:14291001	chr12	14291001	14292000	13	1.3	7.91e-05	-0.6446486			-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR8:14259001	chr8	14259001	14260000	32	3.2	7.99e-05	-0.3241209	Slc36a4	Transport	-	TRF
+Permethrin_kidney	partial (10-50%)	DMR19:59684001	chr19	59684001	59686000	20	1.0	8.31e-05	0.8006625	AABR07072667.1		-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR18:44794001	chr18	44794001	44795000	9	0.9	8.48e-05	-0.9277112			-	TRF
+Permethrin_kidney	partial (10-50%)	DMR7:12127001	chr7	12127001	12130000	119	3.967	9.01e-05	-0.7797129			-	-
+Permethrin_kidney	partial (10-50%)	DMR4:174682001	chr4	174682001	174684000	28	1.4	9.11e-05	-0.658864	Plekha5	Signaling	-	TRF
+Permethrin_kidney	partial (10-50%)	DMR8:78636001	chr8	78636001	78637000	3	0.3	9.14e-05	-1.1138292	Tcf12	Transcription	-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR6:27145001	chr6	27145001	27146000	11	1.1	9.51e-05	0.7888977	Kcnk3	Transport	-	TRF,Simple_repeat
+Permethrin_kidney	partial (10-50%)	DMR13:110195001	chr13	110195001	110196000	16	1.6	9.56e-05	-0.462764			-	TRF

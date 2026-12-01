@@ -1,0 +1,328 @@
+=== Dioxin_prostate  (/home/aubnxn001/finalcoll/data/Dioxin/Within_Dioxin/BenMaamar2021_Dioxin_F3_prostate_DMRs.tsv)
+[23:15:17] loading genome index from /home/aubnxn001/finalcoll/ref/genome/rn6.fa.gz.idx.npz
+[23:15:18] reading RepeatMasker
+[23:15:36] reading simpleRepeat (TRF)
+[23:15:41] Ben Maamar 2021 dioxin F3 prostate vs none (p<1e-4): 177 DMRs read, 177 on canonical chromosomes
+[23:15:41] H2: sampling 1000 genome-wide matched sets
+[23:15:43]   Any repeat                   obs 0.401  null 0.283  fold 1.42  p_enr 0.0010
+[23:15:43]   rmsk: LINE                   obs 0.158  null 0.108  fold 1.46  p_enr 0.0250
+[23:15:43]   rmsk: SINE                   obs 0.000  null 0.013  fold 0.00  p_enr 1.0000
+[23:15:43]   rmsk: LTR                    obs 0.102  null 0.054  fold 1.88  p_enr 0.0070
+[23:15:43]   rmsk: DNA                    obs 0.000  null 0.002  fold 0.00  p_enr 1.0000
+[23:15:43]   rmsk: Satellite              obs 0.017  null 0.002  fold 7.44  p_enr 0.0080
+[23:15:43]   rmsk: Simple_repeat          obs 0.006  null 0.001  fold 4.00  p_enr 0.2138
+[23:15:43]   rmsk: Low_complexity         obs 0.000  null 0.000  fold 0.00  p_enr 1.0000
+[23:15:43]   family: ERVK                 obs 0.056  null 0.025  fold 2.26  p_enr 0.0180
+[23:15:44]   family: ERV1                 obs 0.028  null 0.008  fold 3.43  p_enr 0.0140
+[23:15:44]   family: ERVL                 obs 0.000  null 0.002  fold 0.00  p_enr 1.0000
+[23:15:44]   family: ERVL-MaLR            obs 0.017  null 0.010  fold 1.74  p_enr 0.2567
+[23:15:44]   family: L1                   obs 0.158  null 0.107  fold 1.48  p_enr 0.0220
+[23:15:44]   Tandem repeat (TRF)          obs 0.017  null 0.011  fold 1.59  p_enr 0.2987
+[23:15:44]   CpG island                   obs 0.000  null 0.008  fold 0.00  p_enr 1.0000
+[23:15:44]   Artifact-prone (union)       obs 0.034  null 0.013  fold 2.67  p_enr 0.0260
+[23:15:44] loading GD18 methylation
+[23:15:44]   reading GD18: GSM6801700_NS.1590.003.SSXT96_A07.1-_18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:15:48]   reading GD18: GSM6801701_NS.1590.003.SSXT96_B07.2-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:15:54]   reading GD18: GSM6801702_NS.1590.003.SSXT96_C07.3-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:15:58]   reading GD18: GSM6801703_NS.1590.003.SSXT96_D07.4-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:16:06]   GD18: 6,432,536 CpGs pass coverage >= 5
+[23:16:06]   reading sperm: GSM6801728_NS.1384.004.SSXT96_G06.78_SPZ_rat6.R1_bismark_bt2_pe.bismark.cov.gz
+[23:16:10]   reading sperm: GSM6801729_NS.1384.004.SSXT96_H01.89_SPZ_rat8.R1_bismark_bt2_pe.bismark.cov.gz
+[23:16:12]   reading sperm: GSM6801730_NS.1384.004.SSXT96_H03.56_SPZ_rat5.R1_bismark_bt2_pe.bismark.cov.gz
+[23:16:18]   reading sperm: GSM6801731_NS.1384.004.SSXT96_H06.84_SPZ_rat7.R1_bismark_bt2_pe.bismark.cov.gz
+[23:16:22]   sperm: 3,707,535 CpGs pass coverage >= 5
+[23:16:22] STEP 0 coverage: 75 / 177 DMRs (42.4%) have >= 3 covered CpGs
+[23:16:22] H1: sampling 1000 matched sets inside the covered universe
+[23:16:24]   Mean GD18 methylation                                obs 0.059  null 0.046  p2 0.1419
+[23:16:24]   Escaped (GD18 >= 30%)                                obs 0.040  null 0.017  p2 0.2458
+[23:16:24]   Escaped (GD18 >= 50%)                                obs 0.013  null 0.005  p2 0.6793
+[23:16:24]   Escaped (GD18 >= 70%)                                obs 0.000  null 0.002  p2 1.0000
+[23:16:24]   Erased then restored (GD18 < 10%, sperm >= 50%)      obs 0.560  null 0.468  p2 0.1259
+[23:16:25] done: robustness/overlap50/Dioxin/Dioxin_prostate
+=== Dioxin_kidney  (/home/aubnxn001/finalcoll/data/Dioxin/Within_Dioxin/BenMaamar2021_Dioxin_F3_kidney_DMRs.tsv)
+[23:16:26] loading genome index from /home/aubnxn001/finalcoll/ref/genome/rn6.fa.gz.idx.npz
+[23:16:27] reading RepeatMasker
+[23:16:46] reading simpleRepeat (TRF)
+[23:16:50] Ben Maamar 2021 dioxin F3 kidney vs none (p<1e-4): 130 DMRs read, 130 on canonical chromosomes
+[23:16:50] H2: sampling 1000 genome-wide matched sets
+[23:16:52]   Any repeat                   obs 0.338  null 0.303  fold 1.12  p_enr 0.2098
+[23:16:52]   rmsk: LINE                   obs 0.115  null 0.119  fold 0.97  p_enr 0.5934
+[23:16:52]   rmsk: SINE                   obs 0.008  null 0.013  fold 0.57  p_enr 0.8332
+[23:16:52]   rmsk: LTR                    obs 0.100  null 0.055  fold 1.83  p_enr 0.0220
+[23:16:52]   rmsk: DNA                    obs 0.000  null 0.002  fold 0.00  p_enr 1.0000
+[23:16:52]   rmsk: Satellite              obs 0.000  null 0.002  fold 0.00  p_enr 1.0000
+[23:16:52]   rmsk: Simple_repeat          obs 0.000  null 0.002  fold 0.00  p_enr 1.0000
+[23:16:52]   rmsk: Low_complexity         obs 0.000  null 0.000  fold 0.00  p_enr 1.0000
+[23:16:52]   family: ERVK                 obs 0.038  null 0.025  fold 1.51  p_enr 0.2168
+[23:16:52]   family: ERV1                 obs 0.015  null 0.007  fold 2.07  p_enr 0.2478
+[23:16:52]   family: ERVL                 obs 0.008  null 0.003  fold 3.02  p_enr 0.2867
+[23:16:52]   family: ERVL-MaLR            obs 0.023  null 0.011  fold 2.18  p_enr 0.1558
+[23:16:52]   family: L1                   obs 0.115  null 0.118  fold 0.98  p_enr 0.5744
+[23:16:52]   Tandem repeat (TRF)          obs 0.000  null 0.011  fold 0.00  p_enr 1.0000
+[23:16:52]   CpG island                   obs 0.000  null 0.005  fold 0.00  p_enr 1.0000
+[23:16:52]   Artifact-prone (union)       obs 0.000  null 0.013  fold 0.00  p_enr 1.0000
+[23:16:52] loading GD18 methylation
+[23:16:52]   reading GD18: GSM6801700_NS.1590.003.SSXT96_A07.1-_18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:16:57]   reading GD18: GSM6801701_NS.1590.003.SSXT96_B07.2-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:17:02]   reading GD18: GSM6801702_NS.1590.003.SSXT96_C07.3-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:17:06]   reading GD18: GSM6801703_NS.1590.003.SSXT96_D07.4-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:17:14]   GD18: 6,432,536 CpGs pass coverage >= 5
+[23:17:14]   reading sperm: GSM6801728_NS.1384.004.SSXT96_G06.78_SPZ_rat6.R1_bismark_bt2_pe.bismark.cov.gz
+[23:17:18]   reading sperm: GSM6801729_NS.1384.004.SSXT96_H01.89_SPZ_rat8.R1_bismark_bt2_pe.bismark.cov.gz
+[23:17:21]   reading sperm: GSM6801730_NS.1384.004.SSXT96_H03.56_SPZ_rat5.R1_bismark_bt2_pe.bismark.cov.gz
+[23:17:26]   reading sperm: GSM6801731_NS.1384.004.SSXT96_H06.84_SPZ_rat7.R1_bismark_bt2_pe.bismark.cov.gz
+[23:17:31]   sperm: 3,707,535 CpGs pass coverage >= 5
+[23:17:31] STEP 0 coverage: 60 / 130 DMRs (46.2%) have >= 3 covered CpGs
+[23:17:31] H1: sampling 1000 matched sets inside the covered universe
+[23:17:32]   Mean GD18 methylation                                obs 0.051  null 0.049  p2 0.7952
+[23:17:32]   Escaped (GD18 >= 30%)                                obs 0.050  null 0.024  p2 0.3516
+[23:17:32]   Escaped (GD18 >= 50%)                                obs 0.017  null 0.007  p2 0.7133
+[23:17:32]   Escaped (GD18 >= 70%)                                obs 0.000  null 0.002  p2 1.0000
+[23:17:32]   Erased then restored (GD18 < 10%, sperm >= 50%)      obs 0.450  null 0.473  p2 0.8072
+[23:17:33] done: robustness/overlap50/Dioxin/Dioxin_kidney
+=== Dioxin_obesity  (/home/aubnxn001/finalcoll/data/Dioxin/Within_Dioxin/BenMaamar2021_Dioxin_F3_obesity_DMRs.tsv)
+[23:17:34] loading genome index from /home/aubnxn001/finalcoll/ref/genome/rn6.fa.gz.idx.npz
+[23:17:34] reading RepeatMasker
+[23:17:53] reading simpleRepeat (TRF)
+[23:17:57] Ben Maamar 2021 dioxin F3 obesity vs none (p<1e-4): 165 DMRs read, 165 on canonical chromosomes
+[23:17:57] H2: sampling 1000 genome-wide matched sets
+[23:17:59]   Any repeat                   obs 0.303  null 0.297  fold 1.02  p_enr 0.4705
+[23:17:59]   rmsk: LINE                   obs 0.103  null 0.115  fold 0.90  p_enr 0.7073
+[23:18:00]   rmsk: SINE                   obs 0.006  null 0.014  fold 0.44  p_enr 0.8941
+[23:18:00]   rmsk: LTR                    obs 0.055  null 0.055  fold 1.00  p_enr 0.5514
+[23:18:00]   rmsk: DNA                    obs 0.000  null 0.002  fold 0.00  p_enr 1.0000
+[23:18:00]   rmsk: Satellite              obs 0.000  null 0.002  fold 0.00  p_enr 1.0000
+[23:18:00]   rmsk: Simple_repeat          obs 0.006  null 0.002  fold 3.80  p_enr 0.2288
+[23:18:00]   rmsk: Low_complexity         obs 0.000  null 0.000  fold 0.00  p_enr 1.0000
+[23:18:00]   family: ERVK                 obs 0.024  null 0.025  fold 0.96  p_enr 0.6254
+[23:18:00]   family: ERV1                 obs 0.012  null 0.007  fold 1.69  p_enr 0.3427
+[23:18:00]   family: ERVL                 obs 0.006  null 0.002  fold 2.60  p_enr 0.3217
+[23:18:00]   family: ERVL-MaLR            obs 0.006  null 0.010  fold 0.59  p_enr 0.8282
+[23:18:00]   family: L1                   obs 0.097  null 0.114  fold 0.85  p_enr 0.7722
+[23:18:00]   Tandem repeat (TRF)          obs 0.018  null 0.010  fold 1.74  p_enr 0.2677
+[23:18:00]   CpG island                   obs 0.000  null 0.005  fold 0.00  p_enr 1.0000
+[23:18:00]   Artifact-prone (union)       obs 0.024  null 0.012  fold 1.94  p_enr 0.1628
+[23:18:00] loading GD18 methylation
+[23:18:00]   reading GD18: GSM6801700_NS.1590.003.SSXT96_A07.1-_18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:18:05]   reading GD18: GSM6801701_NS.1590.003.SSXT96_B07.2-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:18:10]   reading GD18: GSM6801702_NS.1590.003.SSXT96_C07.3-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:18:15]   reading GD18: GSM6801703_NS.1590.003.SSXT96_D07.4-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:18:22]   GD18: 6,432,536 CpGs pass coverage >= 5
+[23:18:22]   reading sperm: GSM6801728_NS.1384.004.SSXT96_G06.78_SPZ_rat6.R1_bismark_bt2_pe.bismark.cov.gz
+[23:18:26]   reading sperm: GSM6801729_NS.1384.004.SSXT96_H01.89_SPZ_rat8.R1_bismark_bt2_pe.bismark.cov.gz
+[23:18:29]   reading sperm: GSM6801730_NS.1384.004.SSXT96_H03.56_SPZ_rat5.R1_bismark_bt2_pe.bismark.cov.gz
+[23:18:35]   reading sperm: GSM6801731_NS.1384.004.SSXT96_H06.84_SPZ_rat7.R1_bismark_bt2_pe.bismark.cov.gz
+[23:18:39]   sperm: 3,707,535 CpGs pass coverage >= 5
+[23:18:39] STEP 0 coverage: 68 / 165 DMRs (41.2%) have >= 3 covered CpGs
+[23:18:39] H1: sampling 1000 matched sets inside the covered universe
+[23:18:41]   Mean GD18 methylation                                obs 0.048  null 0.049  p2 0.9910
+[23:18:41]   Escaped (GD18 >= 30%)                                obs 0.015  null 0.022  p2 1.0000
+[23:18:41]   Escaped (GD18 >= 50%)                                obs 0.000  null 0.007  p2 1.0000
+[23:18:41]   Escaped (GD18 >= 70%)                                obs 0.000  null 0.003  p2 1.0000
+[23:18:41]   Erased then restored (GD18 < 10%, sperm >= 50%)      obs 0.603  null 0.472  p2 0.0320
+[23:18:42] done: robustness/overlap50/Dioxin/Dioxin_obesity
+=== Dioxin_testis  (/home/aubnxn001/finalcoll/data/Dioxin/Within_Dioxin/BenMaamar2021_Dioxin_F3_testis_DMRs.tsv)
+[23:18:43] loading genome index from /home/aubnxn001/finalcoll/ref/genome/rn6.fa.gz.idx.npz
+[23:18:44] reading RepeatMasker
+[23:19:02] reading simpleRepeat (TRF)
+[23:19:06] Ben Maamar 2021 dioxin F3 testis vs none (p<1e-4): 123 DMRs read, 123 on canonical chromosomes
+[23:19:06] H2: sampling 1000 genome-wide matched sets
+[23:19:07]   Any repeat                   obs 0.398  null 0.320  fold 1.24  p_enr 0.0380
+[23:19:07]   rmsk: LINE                   obs 0.195  null 0.143  fold 1.37  p_enr 0.0649
+[23:19:08]   rmsk: SINE                   obs 0.008  null 0.011  fold 0.75  p_enr 0.7502
+[23:19:08]   rmsk: LTR                    obs 0.033  null 0.055  fold 0.59  p_enr 0.9021
+[23:19:08]   rmsk: DNA                    obs 0.000  null 0.001  fold 0.00  p_enr 1.0000
+[23:19:08]   rmsk: Satellite              obs 0.000  null 0.002  fold 0.00  p_enr 1.0000
+[23:19:08]   rmsk: Simple_repeat          obs 0.000  null 0.001  fold 0.00  p_enr 1.0000
+[23:19:08]   rmsk: Low_complexity         obs 0.000  null 0.000  fold 0.00  p_enr 1.0000
+[23:19:08]   family: ERVK                 obs 0.008  null 0.025  fold 0.33  p_enr 0.9620
+[23:19:08]   family: ERV1                 obs 0.000  null 0.007  fold 0.00  p_enr 1.0000
+[23:19:08]   family: ERVL                 obs 0.008  null 0.003  fold 3.18  p_enr 0.2727
+[23:19:08]   family: ERVL-MaLR            obs 0.008  null 0.011  fold 0.73  p_enr 0.7433
+[23:19:08]   family: L1                   obs 0.195  null 0.142  fold 1.38  p_enr 0.0589
+[23:19:08]   Tandem repeat (TRF)          obs 0.000  null 0.010  fold 0.00  p_enr 1.0000
+[23:19:08]   CpG island                   obs 0.000  null 0.004  fold 0.00  p_enr 1.0000
+[23:19:08]   Artifact-prone (union)       obs 0.000  null 0.012  fold 0.00  p_enr 1.0000
+[23:19:08] loading GD18 methylation
+[23:19:08]   reading GD18: GSM6801700_NS.1590.003.SSXT96_A07.1-_18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:19:12]   reading GD18: GSM6801701_NS.1590.003.SSXT96_B07.2-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:19:17]   reading GD18: GSM6801702_NS.1590.003.SSXT96_C07.3-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:19:21]   reading GD18: GSM6801703_NS.1590.003.SSXT96_D07.4-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:19:29]   GD18: 6,432,536 CpGs pass coverage >= 5
+[23:19:29]   reading sperm: GSM6801728_NS.1384.004.SSXT96_G06.78_SPZ_rat6.R1_bismark_bt2_pe.bismark.cov.gz
+[23:19:33]   reading sperm: GSM6801729_NS.1384.004.SSXT96_H01.89_SPZ_rat8.R1_bismark_bt2_pe.bismark.cov.gz
+[23:19:36]   reading sperm: GSM6801730_NS.1384.004.SSXT96_H03.56_SPZ_rat5.R1_bismark_bt2_pe.bismark.cov.gz
+[23:19:41]   reading sperm: GSM6801731_NS.1384.004.SSXT96_H06.84_SPZ_rat7.R1_bismark_bt2_pe.bismark.cov.gz
+[23:19:46]   sperm: 3,707,535 CpGs pass coverage >= 5
+[23:19:46] STEP 0 coverage: 42 / 123 DMRs (34.1%) have >= 3 covered CpGs
+[23:19:46] H1: sampling 1000 matched sets inside the covered universe
+[23:19:47]   Mean GD18 methylation                                obs 0.057  null 0.047  p2 0.3836
+[23:19:47]   Escaped (GD18 >= 30%)                                obs 0.048  null 0.019  p2 0.3996
+[23:19:47]   Escaped (GD18 >= 50%)                                obs 0.024  null 0.006  p2 0.4336
+[23:19:47]   Escaped (GD18 >= 70%)                                obs 0.000  null 0.002  p2 1.0000
+[23:19:47]   Erased then restored (GD18 < 10%, sperm >= 50%)      obs 0.524  null 0.451  p2 0.4396
+[23:19:48] done: robustness/overlap50/Dioxin/Dioxin_testis
+=== Permethrin_prostate  (/home/aubnxn001/finalcoll/data/Permethrin/Within_Permethrin/Thorson2020_Permethrin_F3_prostate_DMRs.tsv)
+[23:19:49] loading genome index from /home/aubnxn001/finalcoll/ref/genome/rn6.fa.gz.idx.npz
+[23:19:49] reading RepeatMasker
+[23:20:07] reading simpleRepeat (TRF)
+[23:20:11] Thorson 2020 permethrin+DEET F3 prostate vs none (p<1e-4): 218 DMRs read, 218 on canonical chromosomes
+[23:20:11] H2: sampling 1000 genome-wide matched sets
+[23:20:14]   Any repeat                   obs 0.367  null 0.297  fold 1.23  p_enr 0.0130
+[23:20:14]   rmsk: LINE                   obs 0.156  null 0.119  fold 1.31  p_enr 0.0589
+[23:20:14]   rmsk: SINE                   obs 0.018  null 0.013  fold 1.44  p_enr 0.3067
+[23:20:14]   rmsk: LTR                    obs 0.083  null 0.056  fold 1.46  p_enr 0.0679
+[23:20:14]   rmsk: DNA                    obs 0.000  null 0.002  fold 0.00  p_enr 1.0000
+[23:20:14]   rmsk: Satellite              obs 0.005  null 0.003  fold 1.80  p_enr 0.4256
+[23:20:14]   rmsk: Simple_repeat          obs 0.009  null 0.001  fold 6.49  p_enr 0.0420
+[23:20:15]   rmsk: Low_complexity         obs 0.000  null 0.000  fold 0.00  p_enr 1.0000
+[23:20:15]   family: ERVK                 obs 0.041  null 0.027  fold 1.56  p_enr 0.1259
+[23:20:15]   family: ERV1                 obs 0.014  null 0.008  fold 1.77  p_enr 0.2268
+[23:20:15]   family: ERVL                 obs 0.005  null 0.003  fold 1.80  p_enr 0.4256
+[23:20:15]   family: ERVL-MaLR            obs 0.014  null 0.011  fold 1.31  p_enr 0.4076
+[23:20:15]   family: L1                   obs 0.142  null 0.118  fold 1.21  p_enr 0.1558
+[23:20:15]   Tandem repeat (TRF)          obs 0.037  null 0.011  fold 3.45  p_enr 0.0050
+[23:20:15]   CpG island                   obs 0.000  null 0.006  fold 0.00  p_enr 1.0000
+[23:20:15]   Artifact-prone (union)       obs 0.041  null 0.013  fold 3.24  p_enr 0.0030
+[23:20:15] loading GD18 methylation
+[23:20:15]   reading GD18: GSM6801700_NS.1590.003.SSXT96_A07.1-_18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:20:20]   reading GD18: GSM6801701_NS.1590.003.SSXT96_B07.2-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:20:25]   reading GD18: GSM6801702_NS.1590.003.SSXT96_C07.3-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:20:29]   reading GD18: GSM6801703_NS.1590.003.SSXT96_D07.4-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:20:37]   GD18: 6,432,536 CpGs pass coverage >= 5
+[23:20:37]   reading sperm: GSM6801728_NS.1384.004.SSXT96_G06.78_SPZ_rat6.R1_bismark_bt2_pe.bismark.cov.gz
+[23:20:41]   reading sperm: GSM6801729_NS.1384.004.SSXT96_H01.89_SPZ_rat8.R1_bismark_bt2_pe.bismark.cov.gz
+[23:20:44]   reading sperm: GSM6801730_NS.1384.004.SSXT96_H03.56_SPZ_rat5.R1_bismark_bt2_pe.bismark.cov.gz
+[23:20:49]   reading sperm: GSM6801731_NS.1384.004.SSXT96_H06.84_SPZ_rat7.R1_bismark_bt2_pe.bismark.cov.gz
+[23:20:53]   sperm: 3,707,535 CpGs pass coverage >= 5
+[23:20:53] STEP 0 coverage: 81 / 218 DMRs (37.2%) have >= 3 covered CpGs
+[23:20:53] H1: sampling 1000 matched sets inside the covered universe
+[23:20:55]   Mean GD18 methylation                                obs 0.046  null 0.049  p2 0.8212
+[23:20:55]   Escaped (GD18 >= 30%)                                obs 0.025  null 0.022  p2 1.0000
+[23:20:55]   Escaped (GD18 >= 50%)                                obs 0.012  null 0.007  p2 0.8671
+[23:20:55]   Escaped (GD18 >= 70%)                                obs 0.000  null 0.002  p2 1.0000
+[23:20:55]   Erased then restored (GD18 < 10%, sperm >= 50%)      obs 0.556  null 0.470  p2 0.1459
+[23:20:57] done: robustness/overlap50/Permethrin/Permethrin_prostate
+=== Permethrin_kidney  (/home/aubnxn001/finalcoll/data/Permethrin/Within_Permethrin/Thorson2020_Permethrin_F3_kidney_DMRs.tsv)
+[23:20:57] loading genome index from /home/aubnxn001/finalcoll/ref/genome/rn6.fa.gz.idx.npz
+[23:20:58] reading RepeatMasker
+[23:21:17] reading simpleRepeat (TRF)
+[23:21:21] Thorson 2020 permethrin+DEET F3 kidney vs none (p<1e-4): 463 DMRs read, 463 on canonical chromosomes
+[23:21:21] H2: sampling 1000 genome-wide matched sets
+[23:21:28]   Any repeat                   obs 0.361  null 0.273  fold 1.32  p_enr 0.0010
+[23:21:28]   rmsk: LINE                   obs 0.149  null 0.100  fold 1.48  p_enr 0.0020
+[23:21:28]   rmsk: SINE                   obs 0.017  null 0.012  fold 1.46  p_enr 0.1938
+[23:21:28]   rmsk: LTR                    obs 0.082  null 0.055  fold 1.48  p_enr 0.0120
+[23:21:28]   rmsk: DNA                    obs 0.004  null 0.001  fold 3.21  p_enr 0.1469
+[23:21:28]   rmsk: Satellite              obs 0.006  null 0.003  fold 2.40  p_enr 0.1369
+[23:21:29]   rmsk: Simple_repeat          obs 0.004  null 0.001  fold 3.25  p_enr 0.1289
+[23:21:29]   rmsk: Low_complexity         obs 0.000  null 0.000  fold 0.00  p_enr 1.0000
+[23:21:29]   family: ERVK                 obs 0.037  null 0.025  fold 1.44  p_enr 0.1009
+[23:21:29]   family: ERV1                 obs 0.026  null 0.010  fold 2.72  p_enr 0.0060
+[23:21:29]   family: ERVL                 obs 0.002  null 0.002  fold 1.01  p_enr 0.6194
+[23:21:29]   family: ERVL-MaLR            obs 0.004  null 0.009  fold 0.46  p_enr 0.9311
+[23:21:29]   family: L1                   obs 0.143  null 0.099  fold 1.43  p_enr 0.0030
+[23:21:29]   Tandem repeat (TRF)          obs 0.043  null 0.011  fold 3.81  p_enr 0.0010
+[23:21:29]   CpG island                   obs 0.006  null 0.010  fold 0.64  p_enr 0.8442
+[23:21:30]   Artifact-prone (union)       obs 0.048  null 0.013  fold 3.57  p_enr 0.0010
+[23:21:30] loading GD18 methylation
+[23:21:30]   reading GD18: GSM6801700_NS.1590.003.SSXT96_A07.1-_18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:21:34]   reading GD18: GSM6801701_NS.1590.003.SSXT96_B07.2-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:21:40]   reading GD18: GSM6801702_NS.1590.003.SSXT96_C07.3-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:21:44]   reading GD18: GSM6801703_NS.1590.003.SSXT96_D07.4-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:21:52]   GD18: 6,432,536 CpGs pass coverage >= 5
+[23:21:52]   reading sperm: GSM6801728_NS.1384.004.SSXT96_G06.78_SPZ_rat6.R1_bismark_bt2_pe.bismark.cov.gz
+[23:21:56]   reading sperm: GSM6801729_NS.1384.004.SSXT96_H01.89_SPZ_rat8.R1_bismark_bt2_pe.bismark.cov.gz
+[23:21:59]   reading sperm: GSM6801730_NS.1384.004.SSXT96_H03.56_SPZ_rat5.R1_bismark_bt2_pe.bismark.cov.gz
+[23:22:04]   reading sperm: GSM6801731_NS.1384.004.SSXT96_H06.84_SPZ_rat7.R1_bismark_bt2_pe.bismark.cov.gz
+[23:22:09]   sperm: 3,707,535 CpGs pass coverage >= 5
+[23:22:09] STEP 0 coverage: 182 / 463 DMRs (39.3%) have >= 3 covered CpGs
+[23:22:09] H1: sampling 1000 matched sets inside the covered universe
+[23:22:11]   Mean GD18 methylation                                obs 0.056  null 0.045  p2 0.0500
+[23:22:11]   Escaped (GD18 >= 30%)                                obs 0.027  null 0.016  p2 0.3357
+[23:22:11]   Escaped (GD18 >= 50%)                                obs 0.005  null 0.005  p2 1.0000
+[23:22:11]   Escaped (GD18 >= 70%)                                obs 0.000  null 0.002  p2 1.0000
+[23:22:11]   Erased then restored (GD18 < 10%, sperm >= 50%)      obs 0.582  null 0.467  p2 0.0020
+[23:22:13] done: robustness/overlap50/Permethrin/Permethrin_kidney
+=== Permethrin_testis  (/home/aubnxn001/finalcoll/data/Permethrin/Within_Permethrin/Thorson2020_Permethrin_F3_testis_DMRs.tsv)
+[23:22:14] loading genome index from /home/aubnxn001/finalcoll/ref/genome/rn6.fa.gz.idx.npz
+[23:22:14] reading RepeatMasker
+[23:22:39] reading simpleRepeat (TRF)
+[23:22:43] Thorson 2020 permethrin+DEET F3 testis vs none (p<1e-4): 163 DMRs read, 163 on canonical chromosomes
+[23:22:43] H2: sampling 1000 genome-wide matched sets
+[23:22:46]   Any repeat                   obs 0.460  null 0.316  fold 1.46  p_enr 0.0010
+[23:22:46]   rmsk: LINE                   obs 0.239  null 0.134  fold 1.78  p_enr 0.0010
+[23:22:46]   rmsk: SINE                   obs 0.006  null 0.012  fold 0.53  p_enr 0.8651
+[23:22:46]   rmsk: LTR                    obs 0.092  null 0.057  fold 1.62  p_enr 0.0350
+[23:22:46]   rmsk: DNA                    obs 0.000  null 0.001  fold 0.00  p_enr 1.0000
+[23:22:46]   rmsk: Satellite              obs 0.006  null 0.002  fold 2.51  p_enr 0.3347
+[23:22:46]   rmsk: Simple_repeat          obs 0.006  null 0.002  fold 3.68  p_enr 0.2308
+[23:22:46]   rmsk: Low_complexity         obs 0.000  null 0.000  fold 0.00  p_enr 1.0000
+[23:22:46]   family: ERVK                 obs 0.043  null 0.026  fold 1.65  p_enr 0.1429
+[23:22:46]   family: ERV1                 obs 0.006  null 0.007  fold 0.84  p_enr 0.7023
+[23:22:46]   family: ERVL                 obs 0.000  null 0.003  fold 0.00  p_enr 1.0000
+[23:22:46]   family: ERVL-MaLR            obs 0.025  null 0.011  fold 2.15  p_enr 0.1219
+[23:22:46]   family: L1                   obs 0.233  null 0.133  fold 1.75  p_enr 0.0020
+[23:22:46]   Tandem repeat (TRF)          obs 0.006  null 0.010  fold 0.59  p_enr 0.8372
+[23:22:46]   CpG island                   obs 0.000  null 0.004  fold 0.00  p_enr 1.0000
+[23:22:46]   Artifact-prone (union)       obs 0.018  null 0.013  fold 1.46  p_enr 0.3287
+[23:22:46] loading GD18 methylation
+[23:22:46]   reading GD18: GSM6801700_NS.1590.003.SSXT96_A07.1-_18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:22:54]   reading GD18: GSM6801701_NS.1590.003.SSXT96_B07.2-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:22:59]   reading GD18: GSM6801702_NS.1590.003.SSXT96_C07.3-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:23:03]   reading GD18: GSM6801703_NS.1590.003.SSXT96_D07.4-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:23:16]   GD18: 6,432,536 CpGs pass coverage >= 5
+[23:23:16]   reading sperm: GSM6801728_NS.1384.004.SSXT96_G06.78_SPZ_rat6.R1_bismark_bt2_pe.bismark.cov.gz
+[23:23:20]   reading sperm: GSM6801729_NS.1384.004.SSXT96_H01.89_SPZ_rat8.R1_bismark_bt2_pe.bismark.cov.gz
+[23:23:26]   reading sperm: GSM6801730_NS.1384.004.SSXT96_H03.56_SPZ_rat5.R1_bismark_bt2_pe.bismark.cov.gz
+[23:23:34]   reading sperm: GSM6801731_NS.1384.004.SSXT96_H06.84_SPZ_rat7.R1_bismark_bt2_pe.bismark.cov.gz
+[23:23:39]   sperm: 3,707,535 CpGs pass coverage >= 5
+[23:23:39] STEP 0 coverage: 50 / 163 DMRs (30.7%) have >= 3 covered CpGs
+[23:23:39] H1: sampling 1000 matched sets inside the covered universe
+[23:23:40]   Mean GD18 methylation                                obs 0.047  null 0.047  p2 0.9171
+[23:23:40]   Escaped (GD18 >= 30%)                                obs 0.020  null 0.021  p2 1.0000
+[23:23:40]   Escaped (GD18 >= 50%)                                obs 0.000  null 0.006  p2 1.0000
+[23:23:40]   Escaped (GD18 >= 70%)                                obs 0.000  null 0.002  p2 1.0000
+[23:23:40]   Erased then restored (GD18 < 10%, sperm >= 50%)      obs 0.480  null 0.448  p2 0.7672
+[23:23:42] done: robustness/overlap50/Permethrin/Permethrin_testis
+=== Permethrin_multiple  (/home/aubnxn001/finalcoll/data/Permethrin/Within_Permethrin/Thorson2020_Permethrin_F3_multiple_DMRs.tsv)
+[23:23:43] loading genome index from /home/aubnxn001/finalcoll/ref/genome/rn6.fa.gz.idx.npz
+[23:23:44] reading RepeatMasker
+[23:24:06] reading simpleRepeat (TRF)
+[23:24:11] Thorson 2020 permethrin+DEET F3 multiple vs none (p<1e-4): 2100 DMRs read, 2100 on canonical chromosomes
+[23:24:11] H2: sampling 1000 genome-wide matched sets
+[23:24:33]   Any repeat                   obs 0.438  null 0.311  fold 1.41  p_enr 0.0010
+[23:24:34]   rmsk: LINE                   obs 0.126  null 0.133  fold 0.95  p_enr 0.8392
+[23:24:35]   rmsk: SINE                   obs 0.005  null 0.010  fold 0.54  p_enr 0.9880
+[23:24:35]   rmsk: LTR                    obs 0.082  null 0.056  fold 1.46  p_enr 0.0010
+[23:24:36]   rmsk: DNA                    obs 0.000  null 0.001  fold 0.00  p_enr 1.0000
+[23:24:36]   rmsk: Satellite              obs 0.002  null 0.003  fold 0.73  p_enr 0.7992
+[23:24:37]   rmsk: Simple_repeat          obs 0.033  null 0.001  fold 22.56  p_enr 0.0010
+[23:24:37]   rmsk: Low_complexity         obs 0.008  null 0.000  fold 78.70  p_enr 0.0010
+[23:24:38]   family: ERVK                 obs 0.030  null 0.025  fold 1.19  p_enr 0.0839
+[23:24:38]   family: ERV1                 obs 0.034  null 0.009  fold 3.88  p_enr 0.0010
+[23:24:38]   family: ERVL                 obs 0.000  null 0.002  fold 0.20  p_enr 0.9940
+[23:24:39]   family: ERVL-MaLR            obs 0.010  null 0.010  fold 0.92  p_enr 0.6773
+[23:24:39]   family: L1                   obs 0.125  null 0.132  fold 0.95  p_enr 0.8462
+[23:24:40]   Tandem repeat (TRF)          obs 0.085  null 0.011  fold 8.02  p_enr 0.0010
+[23:24:40]   CpG island                   obs 0.004  null 0.008  fold 0.50  p_enr 0.9910
+[23:24:41]   Artifact-prone (union)       obs 0.094  null 0.013  fold 7.32  p_enr 0.0010
+[23:24:41] loading GD18 methylation
+[23:24:41]   reading GD18: GSM6801700_NS.1590.003.SSXT96_A07.1-_18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:24:47]   reading GD18: GSM6801701_NS.1590.003.SSXT96_B07.2-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:24:55]   reading GD18: GSM6801702_NS.1590.003.SSXT96_C07.3-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:25:02]   reading GD18: GSM6801703_NS.1590.003.SSXT96_D07.4-18dpc.R1_bismark_bt2_pe.bismark.cov.gz
+[23:25:10]   GD18: 6,432,536 CpGs pass coverage >= 5
+[23:25:11]   reading sperm: GSM6801728_NS.1384.004.SSXT96_G06.78_SPZ_rat6.R1_bismark_bt2_pe.bismark.cov.gz
+[23:25:19]   reading sperm: GSM6801729_NS.1384.004.SSXT96_H01.89_SPZ_rat8.R1_bismark_bt2_pe.bismark.cov.gz
+[23:25:22]   reading sperm: GSM6801730_NS.1384.004.SSXT96_H03.56_SPZ_rat5.R1_bismark_bt2_pe.bismark.cov.gz
+[23:25:30]   reading sperm: GSM6801731_NS.1384.004.SSXT96_H06.84_SPZ_rat7.R1_bismark_bt2_pe.bismark.cov.gz
+[23:25:35]   sperm: 3,707,535 CpGs pass coverage >= 5
+[23:25:35] STEP 0 coverage: 781 / 2100 DMRs (37.2%) have >= 3 covered CpGs
+[23:25:35] H1: sampling 1000 matched sets inside the covered universe
+[23:25:50]   Mean GD18 methylation                                obs 0.049  null 0.047  p2 0.3776
+[23:25:50]   Escaped (GD18 >= 30%)                                obs 0.020  null 0.020  p2 0.9510
+[23:25:50]   Escaped (GD18 >= 50%)                                obs 0.004  null 0.006  p2 0.7053
+[23:25:50]   Escaped (GD18 >= 70%)                                obs 0.000  null 0.002  p2 0.4915
+[23:25:50]   Erased then restored (GD18 < 10%, sperm >= 50%)      obs 0.567  null 0.464  p2 0.0020
+[23:25:52] done: robustness/overlap50/Permethrin/Permethrin_multiple

@@ -1,0 +1,20 @@
+set_id	gate	value	pass	date	who	note
+McBirney2017_F3	count	958 of 958	yes	2026-11-09	thr0012	after repairing 22 rows with glued names
+McBirney2017_F3	assembly	99.4% exact, 100% within 1 CpG	yes	2026-11-09	thr0012	03_check_dmr_assembly.py on rn6
+Nilsson2020_S2_prostate	count	190 of 190	yes	2026-11-30	thr0012	extract_skinner_table.py / 08b / 09
+Nilsson2020_S3_kidney	count	216 of 216	yes	2026-11-30	thr0012	extract_skinner_table.py / 08b / 09
+Nilsson2020_S4_obesity	count	180 of 180	yes	2026-11-30	thr0012	extract_skinner_table.py / 08b / 09
+Nilsson2020_S5_multiple	count	404 of 404; 1 stop recomputed from scientific notation	yes	2026-11-30	thr0012	extract_skinner_table.py / 08b / 09
+Nilsson2020_S2..S5	window_grid	all starts on the 1000 bp grid	yes	2026-11-30	thr0012	extract_skinner_table.py / 08b / 09
+Nilsson2020_S2..S5	duplicates	0	yes	2026-11-30	thr0012	extract_skinner_table.py / 08b / 09
+Kubsad2019_F1	count	264 of 264	yes	2026-11-30	thr0012	extract_skinner_table.py / 08b / 09
+Kubsad2019_F2	count	172 of 172	yes	2026-11-30	thr0012	extract_skinner_table.py / 08b / 09
+Kubsad2019_F3	count	378 of 378; 2 density/gene splits repaired	yes	2026-11-30	thr0012	extract_skinner_table.py / 08b / 09
+Kubsad2019_F1..F3	window_grid	all starts on the 100 bp grid (not 1000)	yes	2026-11-30	thr0012	extract_skinner_table.py / 08b / 09
+Thorson2020_subset	alignment	95.1 to 97.7% overall alignment rate, 10 libraries	yes	2026-11-30	thr0012	extract_skinner_table.py / 08b / 09
+Nilsson2020_subset	alignment	91.3 to 94.8% overall alignment rate, 10 libraries	yes	2026-11-30	thr0012	extract_skinner_table.py / 08b / 09
+Kubsad2019_subset	alignment	91.4 to 95.0% overall alignment rate, 12 libraries	yes	2026-11-30	thr0012	extract_skinner_table.py / 08b / 09
+BenMaamar2021_subset	alignment	85.5 to 92.2% overall alignment rate, 10 libraries	yes	2026-11-30	thr0012	extract_skinner_table.py / 08b / 09
+Thorson2020_1000bp	testable_windows	1,697,123 windows, 61.0% of canonical genome	yes	2026-11-30	thr0012	extract_skinner_table.py / 08b / 09
+Nilsson2020_1000bp	testable_windows	440,280 windows, 15.8% of canonical genome	yes	2026-11-30	thr0012	extract_skinner_table.py / 08b / 09
+McBirney2017_1000bp	testable_windows	973,285 windows, 35.0% (diagnostic recount of the 100 bp libraries)	yes	2026-11-30	thr0012	extract_skinner_table.py / 08b / 09

@@ -1,0 +1,19 @@
+{
+  "label": "Nilsson2020_S2_prostate, testable-fraction matched",
+  "n_dmrs_input": 190,
+  "n_dmrs_canonical": 190,
+  "n_dmrs_tested": 105,
+  "dmr_length_median": 1000.0,
+  "dmr_cpg_per_100bp_median": 1.15,
+  "cpg_density_bin_edges": [
+    0.68,
+    1.0,
+    1.3,
+    1.9
+  ],
+  "n_perm": 1000,
+  "testable_universe": "results_medip_mxc/testable_windows.bed.gz",
+  "coverage_matched": false,
+  "coverage_bin_edges": null,
+  "H2_dmrs_topped_up": 0
+}

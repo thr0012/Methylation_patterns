@@ -1,0 +1,24 @@
+{
+  "label": "Thorson S3_kidney, testable-fraction + coverage matched",
+  "n_dmrs_input": 261,
+  "n_dmrs_canonical": 261,
+  "n_dmrs_tested": 195,
+  "dmr_length_median": 1000.0,
+  "dmr_cpg_per_100bp_median": 1.0,
+  "cpg_density_bin_edges": [
+    0.6,
+    0.9,
+    1.1400000000000021,
+    1.5
+  ],
+  "n_perm": 1000,
+  "testable_universe": "results_medip_thorson/testable_windows.bed.gz",
+  "coverage_matched": true,
+  "coverage_bin_edges": [
+    10.779999999993015,
+    11.199999999953434,
+    11.569999999983702,
+    12.400000000023283
+  ],
+  "H2_dmrs_topped_up": 0
+}

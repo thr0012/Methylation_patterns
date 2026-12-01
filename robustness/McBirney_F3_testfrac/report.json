@@ -1,0 +1,19 @@
+{
+  "label": "McBirney F3, testable-fraction matched",
+  "n_dmrs_input": 958,
+  "n_dmrs_canonical": 958,
+  "n_dmrs_tested": 876,
+  "dmr_length_median": 2300.0,
+  "dmr_cpg_per_100bp_median": 0.75,
+  "cpg_density_bin_edges": [
+    0.4,
+    0.6363636363636364,
+    0.8750000000000003,
+    1.186046511627907
+  ],
+  "n_perm": 1000,
+  "testable_universe": "results_medip/testable_windows.bed.gz",
+  "coverage_matched": false,
+  "coverage_bin_edges": null,
+  "H2_dmrs_topped_up": 27
+}

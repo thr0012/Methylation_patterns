@@ -1,0 +1,24 @@
+{
+  "label": "Nilsson2020_S4_obesity, testable-fraction + coverage matched",
+  "n_dmrs_input": 180,
+  "n_dmrs_canonical": 180,
+  "n_dmrs_tested": 95,
+  "dmr_length_median": 1000.0,
+  "dmr_cpg_per_100bp_median": 1.3,
+  "cpg_density_bin_edges": [
+    0.7773333333333333,
+    1.0,
+    1.4,
+    2.0200000000000005
+  ],
+  "n_perm": 1000,
+  "testable_universe": "results_medip_mxc/testable_windows.bed.gz",
+  "coverage_matched": true,
+  "coverage_bin_edges": [
+    11.299999999988358,
+    13.520000000006986,
+    15.5,
+    19.020000000001165
+  ],
+  "H2_dmrs_topped_up": 0
+}

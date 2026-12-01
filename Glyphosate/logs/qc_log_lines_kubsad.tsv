@@ -1,0 +1,8 @@
+Kubsad2019_F1	count	264 of 264	yes	2026-12-01	samitha	Suppl Table S4; multi-window DMRs 40, matches the paper
+Kubsad2019_F2	count	172 of 172 in the table	yes	2026-12-01	samitha	paper text states 174; the published table contains 172 rows, 0 unparsed. Thais's README also records 172
+Kubsad2019_F3	count	378 of 378	yes	2026-12-01	samitha	Suppl Table S6; multi-window DMRs 31, matches the paper
+Kubsad2019_all	coords	start mod 100 == 1 for every row; all lengths multiples of 100	yes	2026-12-01	samitha	confirms 100 bp MEDIPS windows, as stated in the paper text
+Kubsad2019_all	density	max |cpg_num/length*100 - published density| = 0.0001	yes	2026-12-01	samitha	column alignment check
+Kubsad2019_F1	non_canonical	1 DMR on chrMT (DMRMT:1, 1-16300, 4 sig windows)	note	2026-12-01	samitha	the whole mitochondrial genome called as one DMR; dropped by dmr_escape.py (chr1-20,X,Y only). Report as a copy-number artifact example
+Kubsad2019_F2	annotation	gene list of DMR14:46643401 wraps across PDF lines	note	2026-12-01	samitha	only the final fragment is captured in gene_annotation_and_category; coordinates unaffected
+Kubsad2019_all	assembly	PENDING	-	2026-12-01	samitha	run 03_check_dmr_assembly.py against rn6 before these enter integrated results

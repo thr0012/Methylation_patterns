@@ -1,0 +1,15 @@
+{
+  "label": "Ben Maamar 2021 S4_kidney (glyphosate)",
+  "n_dmrs_input": 180,
+  "n_dmrs_canonical": 180,
+  "dmr_length_median": 1000.0,
+  "dmr_cpg_per_100bp_median": 1.0,
+  "cpg_density_bin_edges": [
+    0.6800000000000004,
+    0.9,
+    1.2,
+    1.7
+  ],
+  "n_perm": 1000,
+  "H2_dmrs_topped_up": 0
+}

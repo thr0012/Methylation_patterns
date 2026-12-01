@@ -1,0 +1,7 @@
+BenMaamar2021_S2_lineage	count	340 of 340	yes	2026-12-01	samitha	between-lineage set, glyphosate vs control, p<1e-05, 1000 bp windows
+BenMaamar2021_S2_lineage	coords	stop-start+1==length all rows; start mod 1000 == 1 all rows	yes	2026-12-01	samitha	1-based inclusive, consistent with 1 kb MEDIPS windows
+BenMaamar2021_S3_prostate	count	242 of 242	yes	2026-12-01	samitha	1 stop recomputed from scientific notation (DMR19:29999001 printed 3.00E+07)
+BenMaamar2021_S4_kidney	count	180 of 180	yes	2026-12-01	samitha	
+BenMaamar2021_S5_obesity	count	250 of 250	yes	2026-12-01	samitha	
+BenMaamar2021_S6_multiple	count	345 of 345	yes	2026-12-01	samitha	includes chrY
+BenMaamar2021_all	assembly	PENDING	-	2026-12-01	samitha	run 03_check_dmr_assembly.py against rn6 before these enter integrated results

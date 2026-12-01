@@ -95,7 +95,7 @@ same size in both: **1.70** (atrazine) and **1.76** (methoxychlor). Multiple dis
 
 ![Fold enrichment under three backgrounds](robustness/fold_by_background.png)
 
-Full numbers: `robustness/union_summary.tsv`. Methods and results write-up: `docs/methods_results.md`.
+Full numbers: `robustness/union_summary.tsv`. 
 
 ## Data
 
@@ -113,7 +113,7 @@ All public, all coordinates on rn6 (Rnor_6.0). One row per DMR set in `metadata/
 
 DMR tables were published as PDF supplements and are extracted by script, never edited by hand
 (`scripts/extract_pdf_tables/extract_skinner_table.py` handles both table layouts used by these papers,
-and PDF, XLSX or CSV input). Every table passes the QC gates logged in `qc/qc_log.tsv`.
+and PDF, XLSX or CSV input). 
 
 ## Method
 
@@ -156,14 +156,12 @@ scripts/
   collect_for_github.sh     stage the study folders into this repository layout
   extract_pdf_tables/       one extractor per paper, plus the generic one
 data/dmrs/                  extracted DMR tables (rn6, 1-based)
-metadata/studies.tsv        one row per DMR set: design, window, thresholds, accessions, owner
-metadata/medip_subsets/     which libraries were realigned per study
-qc/qc_log.tsv               one line per QC gate
+data/dmrs/medip_subsets/     which libraries were realigned per study
+data/qc_logs/qc_log.tsv               one line per QC gate
 results/<set>/              genome-wide enrichment, annotated DMRs, report, figures
 robustness/<set>_testfrac[_cov]/   restricted-background runs
 robustness/union_summary.tsv       all sets, all three backgrounds
 results_medip/<study>/      testable-window summaries, untestable-DMR checks
-docs/                       framing, plan, environment, how to run a new study, methods and results
 tests/make_test_data.py     synthetic data with planted signal
 ```
 

@@ -1,0 +1,23 @@
+{
+  "label": "Nilsson2020_S3_kidney",
+  "n_dmrs_input": 216,
+  "n_dmrs_canonical": 216,
+  "n_dmrs_tested": 216,
+  "dmr_length_median": 1000.0,
+  "dmr_cpg_per_100bp_median": 1.1,
+  "cpg_density_bin_edges": [
+    0.6,
+    1.0,
+    1.300000000000003,
+    1.9
+  ],
+  "n_perm": 1000,
+  "testable_universe": null,
+  "coverage_matched": false,
+  "coverage_bin_edges": null,
+  "H2_dmrs_topped_up": 0,
+  "n_dmrs_covered": 84,
+  "pct_dmrs_covered": 38.89,
+  "gd18_cpgs": 6432536,
+  "H1_dmrs_topped_up": 0
+}

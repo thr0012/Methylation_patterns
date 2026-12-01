@@ -1,0 +1,19 @@
+{
+  "label": "Thorson S5_puberty, testable-fraction matched",
+  "n_dmrs_input": 322,
+  "n_dmrs_canonical": 322,
+  "n_dmrs_tested": 240,
+  "dmr_length_median": 1000.0,
+  "dmr_cpg_per_100bp_median": 0.8,
+  "cpg_density_bin_edges": [
+    0.4,
+    0.7,
+    0.9,
+    1.310000000000001
+  ],
+  "n_perm": 1000,
+  "testable_universe": "results_medip_thorson/testable_windows.bed.gz",
+  "coverage_matched": false,
+  "coverage_bin_edges": null,
+  "H2_dmrs_topped_up": 0
+}

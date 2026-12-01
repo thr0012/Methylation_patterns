@@ -49,3 +49,18 @@ Job 129154 (my own submission of `01_check_assembly.py` without arguments) faile
 - `summary.tsv` files append a row per run; delete them before re-running a batch to avoid duplicates.
 - Gene columns are not comparable across papers (Beck 2022 names a gene for every DMR; Ben Maamar 2021 and Thorson 2020 only when one overlaps).
 - Not yet done: rerun with `NPERM=10000` for p below 0.002; mappability or bisulfite checks of core flagged DMRs.
+
+---
+
+## Session 2: 2026-12-01
+
+### Requests and what the agent did
+
+| # | My request | What the agent did | Files created or changed |
+| --- | --- | --- | --- |
+| 1 | The new folder is not pushed to github.com/thr0012/Methylation_patterns | Found the cause: `Permethrin_Dioxin/` in the clone was empty (git does not track empty folders) and `finalcoll/` is not a git repository. Copied the work into `Permethrin_Dioxin/` using the Glyphosate layout, leaving out the large `gd18_meth_distributions.npz` files (up to 78 MB) and the publishers' PDFs/ZIPs. Committed on a new branch `permethrin-dioxin` and pushed over SSH (HTTPS had no stored login). Switched the clone's `origin` to the SSH address. | `Methylation_patterns/Permethrin_Dioxin/` (184 files, 36 MB): `README.md` (the write-up, paths adjusted), `scripts/`, `data/dmrs/`, `results/`, `robustness/`, `logs/`, `CLAUDE_USAGE_LOG.md` |
+
+### Notes
+
+- The branch is pushed but not merged; `main` is unchanged until a pull request is opened and merged: https://github.com/thr0012/Methylation_patterns/pull/new/permethrin-dioxin
+- `scripts/run_easley.sh` in the repo still points at the `finalcoll/` paths and folder layout.

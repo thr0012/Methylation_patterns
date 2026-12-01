@@ -59,8 +59,9 @@ Job 129154 (my own submission of `01_check_assembly.py` without arguments) faile
 | # | My request | What the agent did | Files created or changed |
 | --- | --- | --- | --- |
 | 1 | The new folder is not pushed to github.com/thr0012/Methylation_patterns | Found the cause: `Permethrin_Dioxin/` in the clone was empty (git does not track empty folders) and `finalcoll/` is not a git repository. Copied the work into `Permethrin_Dioxin/` using the Glyphosate layout, leaving out the large `gd18_meth_distributions.npz` files (up to 78 MB) and the publishers' PDFs/ZIPs. Committed on a new branch `permethrin-dioxin` and pushed over SSH (HTTPS had no stored login). Switched the clone's `origin` to the SSH address. | `Methylation_patterns/Permethrin_Dioxin/` (184 files, 36 MB): `README.md` (the write-up, paths adjusted), `scripts/`, `data/dmrs/`, `results/`, `robustness/`, `logs/`, `CLAUDE_USAGE_LOG.md` |
+| 2 | Remove Claude as co-author on GitHub | Rewrote the two branch commits without the `Co-Authored-By: Claude` line and force-pushed the branch. PR #2 had already merged the old commits into `main`, so the folder page still showed "and claude"; added this follow-up commit (no co-author) so the page shows only my account. The old commits remain in `main`'s history. | `README.md` (date line), this log |
 
 ### Notes
 
-- The branch is pushed but not merged; `main` is unchanged until a pull request is opened and merged: https://github.com/thr0012/Methylation_patterns/pull/new/permethrin-dioxin
+- The branch was merged into `main` through PR #2 (old commits) and PR #3 (cleaned commits).
 - `scripts/run_easley.sh` in the repo still points at the `finalcoll/` paths and folder layout.

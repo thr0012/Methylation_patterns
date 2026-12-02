@@ -1,0 +1,20 @@
+{
+  "label": "Kubsad 2019 Kubsad2019_F2 (glyphosate vs control)",
+  "n_dmrs_input": 172,
+  "n_dmrs_canonical": 172,
+  "n_dmrs_tested": 172,
+  "testable_universe": null,
+  "coverage_matched": false,
+  "coverage_bin_edges": null,
+  "testable_fraction_bin_edges": null,
+  "dmr_length_median": 700.0,
+  "dmr_cpg_per_100bp_median": 1.75,
+  "cpg_density_bin_edges": [
+    1.0,
+    1.5181818181818185,
+    2.0,
+    2.472811059907835
+  ],
+  "n_perm": 1000,
+  "H2_dmrs_topped_up": 0
+}

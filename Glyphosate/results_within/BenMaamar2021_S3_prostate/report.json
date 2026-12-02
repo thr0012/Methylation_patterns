@@ -1,0 +1,15 @@
+{
+  "label": "Ben Maamar 2021 S3_prostate (glyphosate)",
+  "n_dmrs_input": 242,
+  "n_dmrs_canonical": 242,
+  "dmr_length_median": 1000.0,
+  "dmr_cpg_per_100bp_median": 1.1,
+  "cpg_density_bin_edges": [
+    0.6100000000000001,
+    0.9700000000000003,
+    1.2,
+    1.6
+  ],
+  "n_perm": 1000,
+  "H2_dmrs_topped_up": 0
+}
